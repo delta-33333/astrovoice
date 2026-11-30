@@ -1,0 +1,189 @@
+{
+  "date": "2026-11-30",
+  "sky": {
+    "date": "2026-11-30",
+    "computedAt": "08:00 Europe/Paris",
+    "phase": {
+      "id": "lastQuarter",
+      "illumination": 61,
+      "waxing": false
+    },
+    "bodies": [
+      {
+        "name": "Soleil",
+        "sign": "Sagittaire",
+        "degree": 8,
+        "retrograde": false
+      },
+      {
+        "name": "Lune",
+        "sign": "Lion",
+        "degree": 25,
+        "retrograde": false
+      },
+      {
+        "name": "Mercure",
+        "sign": "Scorpion",
+        "degree": 21,
+        "retrograde": false
+      },
+      {
+        "name": "Vénus",
+        "sign": "Balance",
+        "degree": 27,
+        "retrograde": false
+      },
+      {
+        "name": "Mars",
+        "sign": "Vierge",
+        "degree": 1,
+        "retrograde": false
+      },
+      {
+        "name": "Jupiter",
+        "sign": "Lion",
+        "degree": 26,
+        "retrograde": false
+      },
+      {
+        "name": "Saturne",
+        "sign": "Bélier",
+        "degree": 8,
+        "retrograde": true
+      },
+      {
+        "name": "Uranus",
+        "sign": "Gémeaux",
+        "degree": 3,
+        "retrograde": true
+      },
+      {
+        "name": "Neptune",
+        "sign": "Bélier",
+        "degree": 1,
+        "retrograde": true
+      },
+      {
+        "name": "Pluton",
+        "sign": "Verseau",
+        "degree": 3,
+        "retrograde": false
+      },
+      {
+        "name": "Nœud nord",
+        "sign": "Verseau",
+        "degree": 24,
+        "retrograde": true
+      }
+    ],
+    "ingresses": [
+      {
+        "name": "Lune",
+        "from": "Lion",
+        "to": "Vierge"
+      }
+    ],
+    "aspects": [
+      {
+        "a": "Soleil",
+        "b": "Saturne",
+        "aspect": "trine",
+        "orb": 0
+      },
+      {
+        "a": "Vénus",
+        "b": "Jupiter",
+        "aspect": "sextile",
+        "orb": 0.8
+      },
+      {
+        "a": "Lune",
+        "b": "Jupiter",
+        "aspect": "conjunction",
+        "orb": 0.9
+      },
+      {
+        "a": "Lune",
+        "b": "Nœud nord",
+        "aspect": "opposition",
+        "orb": 1.3
+      },
+      {
+        "a": "Lune",
+        "b": "Vénus",
+        "aspect": "sextile",
+        "orb": 1.8
+      },
+      {
+        "a": "Mars",
+        "b": "Uranus",
+        "aspect": "square",
+        "orb": 1.8
+      },
+      {
+        "a": "Vénus",
+        "b": "Nœud nord",
+        "aspect": "trine",
+        "orb": 3.1
+      },
+      {
+        "a": "Mercure",
+        "b": "Nœud nord",
+        "aspect": "square",
+        "orb": 3.5
+      },
+      {
+        "a": "Soleil",
+        "b": "Uranus",
+        "aspect": "opposition",
+        "orb": 4.6
+      },
+      {
+        "a": "Mars",
+        "b": "Jupiter",
+        "aspect": "conjunction",
+        "orb": 4.9
+      },
+      {
+        "a": "Lune",
+        "b": "Mars",
+        "aspect": "conjunction",
+        "orb": 5.8
+      }
+    ]
+  },
+  "en": {
+    "summary": "Monday 30 November 2026: the waning Moon, about 61% lit, starts the day at 25° Leo conjunct Jupiter, opposite the North Node and sextile Venus, then enters Virgo in the afternoon, around 15:40 Paris time. The Last Quarter Moon follows on the morning of 1 December. The Sun at 8° Sagittarius forms an exact trine to Saturn retrograde at 8° Aries, a steady aspect for commitments, while it still opposes Uranus in Gemini within five degrees. Mars, newly in Virgo at 1°, squares Uranus retrograde at 3° Gemini, so plans can change at short notice. Venus at 27° Libra sextiles Jupiter and trines the Node, and Mercury at 21° Scorpio squares the Node. Saturn, Uranus and Neptune are retrograde.",
+    "signs": {
+      "belier": "Aries, this Monday turns toward daily work, health and routines. Work and health respond to method, and listing the three tasks that really count stops the week from scattering.\n\nThis morning the Moon is still in Leo, in your sector of love, pleasure and creativity, alongside Jupiter, which makes it a generous moment to encourage someone or to be encouraged. The Sun in your domain of travel, study and the beliefs that guide you forms an exact trine to Saturn in your area of identity, body and first impressions: a good day to commit to something you can keep. Mars entering Virgo squares Uranus in your sector of conversations, messages and short trips, so leave a margin in your schedule for surprises. As the Moon wanes toward its Last Quarter tomorrow, it suits finishing rather than starting.\n\nTake what helps and leave the rest; your choices stay yours.",
+      "taureau": "Taurus, the week opens with a focus on love, pleasure and creativity. Pleasure grows from care rather than excess, and a creative task or a quiet moment with someone you love feels rewarding.\n\nThis morning the Moon is still in Leo, in your sector of home, family and private roots, alongside Jupiter, which makes it a generous moment to encourage someone or to be encouraged. The Sun in your domain of shared money, intimacy and deep bonds forms an exact trine to Saturn in your area of rest, the inner world and what you keep hidden: a good day to commit to something you can keep. Mars entering Virgo squares Uranus in your sector of money, possessions and self-worth, so leave a margin in your schedule for surprises. As the Moon wanes toward its Last Quarter tomorrow, it suits finishing rather than starting.\n\nThe sky sets a tone, and you decide what to do with it.",
+      "gemeaux": "Gemini, once the Moon enters Virgo this afternoon, home, family and private roots takes the lead. Home needs a little order, and tidying one corner or settling one family plan makes the whole week feel lighter.\n\nThis morning the Moon is still in Leo, in your sector of conversations, messages and short trips, alongside Jupiter, which makes it a generous moment to encourage someone or to be encouraged. The Sun in your domain of partnerships and one-to-one relationships forms an exact trine to Saturn in your area of friends, groups and long-term plans: a good day to commit to something you can keep. Mars entering Virgo squares Uranus in your sector of identity, body and first impressions, so leave a margin in your schedule for surprises. As the Moon wanes toward its Last Quarter tomorrow, it suits finishing rather than starting.\n\nTreat this as a prompt for reflection, not a verdict.",
+      "cancer": "Cancer, today’s key theme is conversations, messages and short trips. Precise words serve you well, and rereading a message once before sending it avoids a needless misunderstanding.\n\nThis morning the Moon is still in Leo, in your sector of money, possessions and self-worth, alongside Jupiter, which makes it a generous moment to encourage someone or to be encouraged. The Sun in your domain of daily work, health and routines forms an exact trine to Saturn in your area of career, reputation and public goals: a good day to commit to something you can keep. Mars entering Virgo squares Uranus in your sector of rest, the inner world and what you keep hidden, so leave a margin in your schedule for surprises. As the Moon wanes toward its Last Quarter tomorrow, it suits finishing rather than starting.\n\nYour own judgement remains the best guide.",
+      "lion": "Leo, Monday puts money, possessions and self-worth at the centre. Practical money questions are easier to sort out this week, and checking one subscription or expense gives you a clear answer.\n\nThis morning the Moon is still in Leo, in your sector of identity, body and first impressions, alongside Jupiter, which makes it a generous moment to encourage someone or to be encouraged. The Sun in your domain of love, pleasure and creativity forms an exact trine to Saturn in your area of travel, study and the beliefs that guide you: a good day to commit to something you can keep. Mars entering Virgo squares Uranus in your sector of friends, groups and long-term plans, so leave a margin in your schedule for surprises. As the Moon wanes toward its Last Quarter tomorrow, it suits finishing rather than starting.\n\nTake what helps and leave the rest; your choices stay yours.",
+      "vierge": "Virgo, the practical Virgo Moon highlights identity, body and first impressions. Details about your own body and pace matter more than usual, and a small adjustment to sleep, food or posture pays off quickly.\n\nThis morning the Moon is still in Leo, in your sector of rest, the inner world and what you keep hidden, alongside Jupiter, which makes it a generous moment to encourage someone or to be encouraged. The Sun in your domain of home, family and private roots forms an exact trine to Saturn in your area of shared money, intimacy and deep bonds: a good day to commit to something you can keep. Mars entering Virgo squares Uranus in your sector of career, reputation and public goals, so leave a margin in your schedule for surprises. As the Moon wanes toward its Last Quarter tomorrow, it suits finishing rather than starting.\n\nThe sky sets a tone, and you decide what to do with it.",
+      "balance": "Libra, the first day of the week is about rest, the inner world and what you keep hidden. You need a quieter rhythm, and an evening with fewer screens helps you notice what is really tiring you.\n\nThis morning the Moon is still in Leo, in your sector of friends, groups and long-term plans, alongside Jupiter, which makes it a generous moment to encourage someone or to be encouraged. The Sun in your domain of conversations, messages and short trips forms an exact trine to Saturn in your area of partnerships and one-to-one relationships: a good day to commit to something you can keep. Mars entering Virgo squares Uranus in your sector of travel, study and the beliefs that guide you, so leave a margin in your schedule for surprises. As the Moon wanes toward its Last Quarter tomorrow, it suits finishing rather than starting.\n\nTreat this as a prompt for reflection, not a verdict.",
+      "scorpion": "Scorpio, from mid-afternoon the sky points to friends, groups and long-term plans. Friends and groups can help in concrete ways, and asking one person for specific advice moves a project forward.\n\nThis morning the Moon is still in Leo, in your sector of career, reputation and public goals, alongside Jupiter, which makes it a generous moment to encourage someone or to be encouraged. The Sun in your domain of money, possessions and self-worth forms an exact trine to Saturn in your area of daily work, health and routines: a good day to commit to something you can keep. Mars entering Virgo squares Uranus in your sector of shared money, intimacy and deep bonds, so leave a margin in your schedule for surprises. As the Moon wanes toward its Last Quarter tomorrow, it suits finishing rather than starting.\n\nYour own judgement remains the best guide.",
+      "sagittaire": "Sagittarius, this Monday asks for attention to career, reputation and public goals. Your reliability is visible at work, and finishing one task cleanly does more for your reputation than taking on several.\n\nThis morning the Moon is still in Leo, in your sector of travel, study and the beliefs that guide you, alongside Jupiter, which makes it a generous moment to encourage someone or to be encouraged. The Sun in your domain of identity, body and first impressions forms an exact trine to Saturn in your area of love, pleasure and creativity: a good day to commit to something you can keep. Mars entering Virgo squares Uranus in your sector of partnerships and one-to-one relationships, so leave a margin in your schedule for surprises. As the Moon wanes toward its Last Quarter tomorrow, it suits finishing rather than starting.\n\nTake what helps and leave the rest; your choices stay yours.",
+      "capricorne": "Capricorn, your week starts by sorting out travel, study and the beliefs that guide you. Learning and long-term plans gain from structure, and booking one concrete step makes a distant goal feel reachable.\n\nThis morning the Moon is still in Leo, in your sector of shared money, intimacy and deep bonds, alongside Jupiter, which makes it a generous moment to encourage someone or to be encouraged. The Sun in your domain of rest, the inner world and what you keep hidden forms an exact trine to Saturn in your area of home, family and private roots: a good day to commit to something you can keep. Mars entering Virgo squares Uranus in your sector of daily work, health and routines, so leave a margin in your schedule for surprises. As the Moon wanes toward its Last Quarter tomorrow, it suits finishing rather than starting.\n\nThe sky sets a tone, and you decide what to do with it.",
+      "verseau": "Aquarius, the main story today is shared money, intimacy and deep bonds. Shared money and trust benefit from facts, and an honest look at who carries what in a relationship eases tension.\n\nThis morning the Moon is still in Leo, in your sector of partnerships and one-to-one relationships, alongside Jupiter, which makes it a generous moment to encourage someone or to be encouraged. The Sun in your domain of friends, groups and long-term plans forms an exact trine to Saturn in your area of conversations, messages and short trips: a good day to commit to something you can keep. Mars entering Virgo squares Uranus in your sector of love, pleasure and creativity, so leave a margin in your schedule for surprises. As the Moon wanes toward its Last Quarter tomorrow, it suits finishing rather than starting.\n\nTreat this as a prompt for reflection, not a verdict.",
+      "poissons": "Pisces, the Moon in Virgo brings partnerships and one-to-one relationships into view. A partner or close contact appreciates practical help, and doing one useful thing for them speaks louder than promises.\n\nThis morning the Moon is still in Leo, in your sector of daily work, health and routines, alongside Jupiter, which makes it a generous moment to encourage someone or to be encouraged. The Sun in your domain of career, reputation and public goals forms an exact trine to Saturn in your area of money, possessions and self-worth: a good day to commit to something you can keep. Mars entering Virgo squares Uranus in your sector of home, family and private roots, so leave a margin in your schedule for surprises. As the Moon wanes toward its Last Quarter tomorrow, it suits finishing rather than starting.\n\nYour own judgement remains the best guide."
+    }
+  },
+  "fr": {
+    "summary": "Lundi 30 novembre 2026 : la Lune décroissante, éclairée à environ 61 %, commence la journée à 25° du Lion conjointe à Jupiter, opposée au Nœud nord et sextile à Vénus, puis entre en Vierge dans l’après-midi, vers 15 h 40 heure de Paris. Le dernier quartier suit le matin du 1er décembre. Le Soleil à 8° du Sagittaire forme un trigone exact avec Saturne rétrograde à 8° du Bélier, un aspect stable pour les engagements, tout en restant opposé à Uranus en Gémeaux à moins de cinq degrés. Mars, tout juste entré en Vierge à 1°, est au carré d’Uranus rétrograde à 3° des Gémeaux : des projets peuvent changer au dernier moment. Vénus à 27° de la Balance fait sextile à Jupiter et trigone au Nœud, et Mercure à 21° du Scorpion est au carré du Nœud. Saturne, Uranus et Neptune sont rétrogrades.",
+    "signs": {
+      "belier": "Bélier, ce lundi se tourne vers le domaine du travail quotidien, de la santé et des routines. Le travail et la santé répondent à la méthode, et lister les trois tâches qui comptent vraiment empêche la semaine de s’éparpiller.\n\nCe matin, la Lune est encore en Lion, dans votre secteur de l’amour, du plaisir et de la créativité, aux côtés de Jupiter : un moment généreux pour encourager quelqu’un ou se laisser encourager. Le Soleil, dans votre domaine des voyages, des études et des convictions, forme un trigone exact avec Saturne dans votre secteur de l’identité, du corps et de l’image que vous donnez : une bonne journée pour vous engager sur ce que vous pouvez tenir. Mars, qui vient d’entrer en Vierge, est au carré d’Uranus dans votre secteur des échanges, des messages et des petits trajets, alors gardez une marge dans votre agenda pour les imprévus. La Lune décroît vers son dernier quartier de demain, ce qui favorise les fins de chantier plutôt que les débuts.\n\nPrenez ce qui vous aide et laissez le reste : vos choix restent les vôtres.",
+      "taureau": "Taureau, la semaine s’ouvre sur le domaine de l’amour, du plaisir et de la créativité. Le plaisir naît du soin plutôt que de l’excès, et une tâche créative ou un moment calme avec quelqu’un que vous aimez vous fait du bien.\n\nCe matin, la Lune est encore en Lion, dans votre secteur du foyer, de la famille et des racines, aux côtés de Jupiter : un moment généreux pour encourager quelqu’un ou se laisser encourager. Le Soleil, dans votre domaine de l’argent partagé, de l’intimité et des liens profonds, forme un trigone exact avec Saturne dans votre secteur du repos, du monde intérieur et de ce que vous gardez pour vous : une bonne journée pour vous engager sur ce que vous pouvez tenir. Mars, qui vient d’entrer en Vierge, est au carré d’Uranus dans votre secteur de l’argent, des biens et de l’estime de soi, alors gardez une marge dans votre agenda pour les imprévus. La Lune décroît vers son dernier quartier de demain, ce qui favorise les fins de chantier plutôt que les débuts.\n\nLe ciel donne un ton, et c’est vous qui décidez quoi en faire.",
+      "gemeaux": "Gémeaux, dès que la Lune entre en Vierge cet après-midi, le domaine du foyer, de la famille et des racines passe au premier plan. Le foyer demande un peu d’ordre, et ranger un coin ou fixer un projet familial allège toute la semaine.\n\nCe matin, la Lune est encore en Lion, dans votre secteur des échanges, des messages et des petits trajets, aux côtés de Jupiter : un moment généreux pour encourager quelqu’un ou se laisser encourager. Le Soleil, dans votre domaine du couple et des relations en face à face, forme un trigone exact avec Saturne dans votre secteur des amis, des groupes et des projets à long terme : une bonne journée pour vous engager sur ce que vous pouvez tenir. Mars, qui vient d’entrer en Vierge, est au carré d’Uranus dans votre secteur de l’identité, du corps et de l’image que vous donnez, alors gardez une marge dans votre agenda pour les imprévus. La Lune décroît vers son dernier quartier de demain, ce qui favorise les fins de chantier plutôt que les débuts.\n\nVoyez cela comme une invitation à réfléchir, pas comme un verdict.",
+      "cancer": "Cancer, le thème clé du jour est celui des échanges, des messages et des petits trajets. Des mots précis vous servent bien, et relire une fois un message avant de l’envoyer évite un malentendu inutile.\n\nCe matin, la Lune est encore en Lion, dans votre secteur de l’argent, des biens et de l’estime de soi, aux côtés de Jupiter : un moment généreux pour encourager quelqu’un ou se laisser encourager. Le Soleil, dans votre domaine du travail quotidien, de la santé et des routines, forme un trigone exact avec Saturne dans votre secteur de la carrière, de la réputation et des objectifs publics : une bonne journée pour vous engager sur ce que vous pouvez tenir. Mars, qui vient d’entrer en Vierge, est au carré d’Uranus dans votre secteur du repos, du monde intérieur et de ce que vous gardez pour vous, alors gardez une marge dans votre agenda pour les imprévus. La Lune décroît vers son dernier quartier de demain, ce qui favorise les fins de chantier plutôt que les débuts.\n\nVotre propre jugement reste le meilleur guide.",
+      "lion": "Lion, ce lundi place au centre le domaine de l’argent, des biens et de l’estime de soi. Les questions d’argent concrètes se règlent plus facilement cette semaine, et vérifier un abonnement ou une dépense vous donne une réponse claire.\n\nCe matin, la Lune est encore en Lion, dans votre secteur de l’identité, du corps et de l’image que vous donnez, aux côtés de Jupiter : un moment généreux pour encourager quelqu’un ou se laisser encourager. Le Soleil, dans votre domaine de l’amour, du plaisir et de la créativité, forme un trigone exact avec Saturne dans votre secteur des voyages, des études et des convictions : une bonne journée pour vous engager sur ce que vous pouvez tenir. Mars, qui vient d’entrer en Vierge, est au carré d’Uranus dans votre secteur des amis, des groupes et des projets à long terme, alors gardez une marge dans votre agenda pour les imprévus. La Lune décroît vers son dernier quartier de demain, ce qui favorise les fins de chantier plutôt que les débuts.\n\nPrenez ce qui vous aide et laissez le reste : vos choix restent les vôtres.",
+      "vierge": "Vierge, la Lune pratique de la Vierge éclaire le domaine de l’identité, du corps et de l’image que vous donnez. Les détails qui concernent votre corps et votre rythme comptent plus que d’habitude, et un petit ajustement du sommeil, de l’alimentation ou de la posture se ressent vite.\n\nCe matin, la Lune est encore en Lion, dans votre secteur du repos, du monde intérieur et de ce que vous gardez pour vous, aux côtés de Jupiter : un moment généreux pour encourager quelqu’un ou se laisser encourager. Le Soleil, dans votre domaine du foyer, de la famille et des racines, forme un trigone exact avec Saturne dans votre secteur de l’argent partagé, de l’intimité et des liens profonds : une bonne journée pour vous engager sur ce que vous pouvez tenir. Mars, qui vient d’entrer en Vierge, est au carré d’Uranus dans votre secteur de la carrière, de la réputation et des objectifs publics, alors gardez une marge dans votre agenda pour les imprévus. La Lune décroît vers son dernier quartier de demain, ce qui favorise les fins de chantier plutôt que les débuts.\n\nLe ciel donne un ton, et c’est vous qui décidez quoi en faire.",
+      "balance": "Balance, ce premier jour de la semaine parle du domaine du repos, du monde intérieur et de ce que vous gardez pour vous. Vous avez besoin d’un rythme plus calme, et une soirée avec moins d’écrans vous aide à repérer ce qui vous fatigue vraiment.\n\nCe matin, la Lune est encore en Lion, dans votre secteur des amis, des groupes et des projets à long terme, aux côtés de Jupiter : un moment généreux pour encourager quelqu’un ou se laisser encourager. Le Soleil, dans votre domaine des échanges, des messages et des petits trajets, forme un trigone exact avec Saturne dans votre secteur du couple et des relations en face à face : une bonne journée pour vous engager sur ce que vous pouvez tenir. Mars, qui vient d’entrer en Vierge, est au carré d’Uranus dans votre secteur des voyages, des études et des convictions, alors gardez une marge dans votre agenda pour les imprévus. La Lune décroît vers son dernier quartier de demain, ce qui favorise les fins de chantier plutôt que les débuts.\n\nVoyez cela comme une invitation à réfléchir, pas comme un verdict.",
+      "scorpion": "Scorpion, à partir du milieu d’après-midi, le ciel désigne le domaine des amis, des groupes et des projets à long terme. Amis et groupes peuvent vous aider concrètement, et demander un conseil précis à une personne fait avancer un projet.\n\nCe matin, la Lune est encore en Lion, dans votre secteur de la carrière, de la réputation et des objectifs publics, aux côtés de Jupiter : un moment généreux pour encourager quelqu’un ou se laisser encourager. Le Soleil, dans votre domaine de l’argent, des biens et de l’estime de soi, forme un trigone exact avec Saturne dans votre secteur du travail quotidien, de la santé et des routines : une bonne journée pour vous engager sur ce que vous pouvez tenir. Mars, qui vient d’entrer en Vierge, est au carré d’Uranus dans votre secteur de l’argent partagé, de l’intimité et des liens profonds, alors gardez une marge dans votre agenda pour les imprévus. La Lune décroît vers son dernier quartier de demain, ce qui favorise les fins de chantier plutôt que les débuts.\n\nVotre propre jugement reste le meilleur guide.",
+      "sagittaire": "Sagittaire, ce lundi demande de l’attention pour le domaine de la carrière, de la réputation et des objectifs publics. Votre fiabilité se voit au travail, et terminer proprement une tâche sert davantage votre réputation que d’en accepter plusieurs.\n\nCe matin, la Lune est encore en Lion, dans votre secteur des voyages, des études et des convictions, aux côtés de Jupiter : un moment généreux pour encourager quelqu’un ou se laisser encourager. Le Soleil, dans votre domaine de l’identité, du corps et de l’image que vous donnez, forme un trigone exact avec Saturne dans votre secteur de l’amour, du plaisir et de la créativité : une bonne journée pour vous engager sur ce que vous pouvez tenir. Mars, qui vient d’entrer en Vierge, est au carré d’Uranus dans votre secteur du couple et des relations en face à face, alors gardez une marge dans votre agenda pour les imprévus. La Lune décroît vers son dernier quartier de demain, ce qui favorise les fins de chantier plutôt que les débuts.\n\nPrenez ce qui vous aide et laissez le reste : vos choix restent les vôtres.",
+      "capricorne": "Capricorne, votre semaine commence par une mise en ordre du domaine des voyages, des études et des convictions. Les études et les projets à long terme gagnent à être structurés, et réserver une étape concrète rend un objectif lointain atteignable.\n\nCe matin, la Lune est encore en Lion, dans votre secteur de l’argent partagé, de l’intimité et des liens profonds, aux côtés de Jupiter : un moment généreux pour encourager quelqu’un ou se laisser encourager. Le Soleil, dans votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous, forme un trigone exact avec Saturne dans votre secteur du foyer, de la famille et des racines : une bonne journée pour vous engager sur ce que vous pouvez tenir. Mars, qui vient d’entrer en Vierge, est au carré d’Uranus dans votre secteur du travail quotidien, de la santé et des routines, alors gardez une marge dans votre agenda pour les imprévus. La Lune décroît vers son dernier quartier de demain, ce qui favorise les fins de chantier plutôt que les débuts.\n\nLe ciel donne un ton, et c’est vous qui décidez quoi en faire.",
+      "verseau": "Verseau, l’histoire principale du jour se joue dans le domaine de l’argent partagé, de l’intimité et des liens profonds. L’argent partagé et la confiance gagnent à s’appuyer sur des faits, et regarder honnêtement qui porte quoi dans une relation apaise les tensions.\n\nCe matin, la Lune est encore en Lion, dans votre secteur du couple et des relations en face à face, aux côtés de Jupiter : un moment généreux pour encourager quelqu’un ou se laisser encourager. Le Soleil, dans votre domaine des amis, des groupes et des projets à long terme, forme un trigone exact avec Saturne dans votre secteur des échanges, des messages et des petits trajets : une bonne journée pour vous engager sur ce que vous pouvez tenir. Mars, qui vient d’entrer en Vierge, est au carré d’Uranus dans votre secteur de l’amour, du plaisir et de la créativité, alors gardez une marge dans votre agenda pour les imprévus. La Lune décroît vers son dernier quartier de demain, ce qui favorise les fins de chantier plutôt que les débuts.\n\nVoyez cela comme une invitation à réfléchir, pas comme un verdict.",
+      "poissons": "Poissons, la Lune en Vierge met en lumière le domaine du couple et des relations en face à face. Un partenaire ou un proche apprécie une aide concrète, et rendre un service utile parle plus fort que des promesses.\n\nCe matin, la Lune est encore en Lion, dans votre secteur du travail quotidien, de la santé et des routines, aux côtés de Jupiter : un moment généreux pour encourager quelqu’un ou se laisser encourager. Le Soleil, dans votre domaine de la carrière, de la réputation et des objectifs publics, forme un trigone exact avec Saturne dans votre secteur de l’argent, des biens et de l’estime de soi : une bonne journée pour vous engager sur ce que vous pouvez tenir. Mars, qui vient d’entrer en Vierge, est au carré d’Uranus dans votre secteur du foyer, de la famille et des racines, alors gardez une marge dans votre agenda pour les imprévus. La Lune décroît vers son dernier quartier de demain, ce qui favorise les fins de chantier plutôt que les débuts.\n\nVotre propre jugement reste le meilleur guide."
+    }
+  }
+}
