@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-01",
+  "sky": {
+    "date": "2026-12-01",
+    "computedAt": "08:00 Europe/Paris",
+    "phase": {
+      "id": "lastQuarter",
+      "illumination": 50,
+      "waxing": false
+    },
+    "bodies": [
+      {
+        "name": "Soleil",
+        "sign": "Sagittaire",
+        "degree": 9,
+        "retrograde": false
+      },
+      {
+        "name": "Lune",
+        "sign": "Vierge",
+        "degree": 9,
+        "retrograde": false
+      },
+      {
+        "name": "Mercure",
+        "sign": "Scorpion",
+        "degree": 22,
+        "retrograde": false
+      },
+      {
+        "name": "Vénus",
+        "sign": "Balance",
+        "degree": 28,
+        "retrograde": false
+      },
+      {
+        "name": "Mars",
+        "sign": "Vierge",
+        "degree": 2,
+        "retrograde": false
+      },
+      {
+        "name": "Jupiter",
+        "sign": "Lion",
+        "degree": 26,
+        "retrograde": false
+      },
+      {
+        "name": "Saturne",
+        "sign": "Bélier",
+        "degree": 8,
+        "retrograde": true
+      },
+      {
+        "name": "Uranus",
+        "sign": "Gémeaux",
+        "degree": 3,
+        "retrograde": true
+      },
+      {
+        "name": "Neptune",
+        "sign": "Bélier",
+        "degree": 1,
+        "retrograde": true
+      },
+      {
+        "name": "Pluton",
+        "sign": "Verseau",
+        "degree": 3,
+        "retrograde": false
+      },
+      {
+        "name": "Nœud nord",
+        "sign": "Verseau",
+        "degree": 24,
+        "retrograde": true
+      }
+    ],
+    "ingresses": [],
+    "aspects": [
+      {
+        "a": "Soleil",
+        "b": "Lune",
+        "aspect": "square",
+        "orb": 0.4
+      },
+      {
+        "a": "Soleil",
+        "b": "Saturne",
+        "aspect": "trine",
+        "orb": 1.1
+      },
+      {
+        "a": "Vénus",
+        "b": "Jupiter",
+        "aspect": "sextile",
+        "orb": 1.4
+      },
+      {
+        "a": "Mars",
+        "b": "Uranus",
+        "aspect": "square",
+        "orb": 1.4
+      },
+      {
+        "a": "Mercure",
+        "b": "Nœud nord",
+        "aspect": "square",
+        "orb": 2
+      },
+      {
+        "a": "Vénus",
+        "b": "Nœud nord",
+        "aspect": "trine",
+        "orb": 3.7
+      },
+      {
+        "a": "Mars",
+        "b": "Jupiter",
+        "aspect": "conjunction",
+        "orb": 5.2
+      }
+    ]
+  },
+  "en": {
+    "summary": "Tuesday 1 December 2026: the Moon reaches its Last Quarter this morning, half lit and waning at 9° Virgo, in an exact square to the Sun at 9° Sagittarius. It stays in Virgo all day, a few degrees past Mars. The Sun keeps its trine to Saturn retrograde at 8° Aries, good for commitments you can honour. Mars at 2° Virgo squares Uranus retrograde at 3° Gemini, so schedules may shift without warning. Venus at 28° Libra sextiles Jupiter at 26° Leo and trines the North Node in Aquarius, while Mercury at 22° Scorpio squares the Node. Saturn, Uranus and Neptune are retrograde.",
+    "signs": {
+      "belier": "Aries, this Tuesday's main theme is daily work, health and routines. Your daily workload becomes manageable once you sort it, and closing two small pending tasks frees your head for the rest.\n\nThe Last Quarter Moon squares the Sun in your sector of travel, study and the beliefs that guide you, a classic moment to drop what no longer works there and keep what does. The Sun's trine to Saturn in your area of identity, body and first impressions rewards patience and a promise you can actually keep. Mars squaring Uranus in your domain of conversations, messages and short trips can bring a last-minute change, so keep a little slack in the day. Venus in your sector of partnerships and one-to-one relationships makes friendly gestures easy, which helps if a discussion needs softening.\n\nYou stay free to read this your own way.",
+      "taureau": "Taurus, the Last Quarter Moon puts love, pleasure and creativity under review. Joy comes through craft and attention, and spending an hour on something you make with your hands or your mind restores you.\n\nThe Last Quarter Moon squares the Sun in your sector of shared money, intimacy and deep bonds, a classic moment to drop what no longer works there and keep what does. The Sun's trine to Saturn in your area of rest, the inner world and what you keep hidden rewards patience and a promise you can actually keep. Mars squaring Uranus in your domain of money, possessions and self-worth can bring a last-minute change, so keep a little slack in the day. Venus in your sector of daily work, health and routines makes friendly gestures easy, which helps if a discussion needs softening.\n\nUse what resonates and let the rest go.",
+      "gemeaux": "Gemini, today the spotlight falls on home, family and private roots. Domestic matters ask for a plan, and agreeing on who does what at home removes a recurring friction.\n\nThe Last Quarter Moon squares the Sun in your sector of partnerships and one-to-one relationships, a classic moment to drop what no longer works there and keep what does. The Sun's trine to Saturn in your area of friends, groups and long-term plans rewards patience and a promise you can actually keep. Mars squaring Uranus in your domain of identity, body and first impressions can bring a last-minute change, so keep a little slack in the day. Venus in your sector of love, pleasure and creativity makes friendly gestures easy, which helps if a discussion needs softening.\n\nA horoscope offers a lens, not a rule.",
+      "cancer": "Cancer, Tuesday brings conversations, messages and short trips to the front. Conversations benefit from facts, and asking one direct question clears up something you have been guessing about.\n\nThe Last Quarter Moon squares the Sun in your sector of daily work, health and routines, a classic moment to drop what no longer works there and keep what does. The Sun's trine to Saturn in your area of career, reputation and public goals rewards patience and a promise you can actually keep. Mars squaring Uranus in your domain of rest, the inner world and what you keep hidden can bring a last-minute change, so keep a little slack in the day. Venus in your sector of home, family and private roots makes friendly gestures easy, which helps if a discussion needs softening.\n\nTrust your own sense of timing.",
+      "lion": "Leo, the Moon in Virgo sharpens your view of money, possessions and self-worth. A clear look at your budget brings relief, and settling one bill or comparing two prices turns vague worry into a decision.\n\nThe Last Quarter Moon squares the Sun in your sector of love, pleasure and creativity, a classic moment to drop what no longer works there and keep what does. The Sun's trine to Saturn in your area of travel, study and the beliefs that guide you rewards patience and a promise you can actually keep. Mars squaring Uranus in your domain of friends, groups and long-term plans can bring a last-minute change, so keep a little slack in the day. Venus in your sector of conversations, messages and short trips makes friendly gestures easy, which helps if a discussion needs softening.\n\nYou stay free to read this your own way.",
+      "vierge": "Virgo, the day is mostly about identity, body and first impressions. Your energy responds best to a simple routine today, so pick one healthy habit and keep it all day rather than overhauling everything.\n\nThe Last Quarter Moon squares the Sun in your sector of home, family and private roots, a classic moment to drop what no longer works there and keep what does. The Sun's trine to Saturn in your area of shared money, intimacy and deep bonds rewards patience and a promise you can actually keep. Mars squaring Uranus in your domain of career, reputation and public goals can bring a last-minute change, so keep a little slack in the day. Venus in your sector of money, possessions and self-worth makes friendly gestures easy, which helps if a discussion needs softening.\n\nUse what resonates and let the rest go.",
+      "balance": "Libra, this Last Quarter asks you to sort out rest, the inner world and what you keep hidden. Rest and inner work matter, and giving yourself a quiet half hour helps you sort what you feel from what you fear.\n\nThe Last Quarter Moon squares the Sun in your sector of conversations, messages and short trips, a classic moment to drop what no longer works there and keep what does. The Sun's trine to Saturn in your area of partnerships and one-to-one relationships rewards patience and a promise you can actually keep. Mars squaring Uranus in your domain of travel, study and the beliefs that guide you can bring a last-minute change, so keep a little slack in the day. Venus in your sector of identity, body and first impressions makes friendly gestures easy, which helps if a discussion needs softening.\n\nA horoscope offers a lens, not a rule.",
+      "scorpion": "Scorpio, the key area for you today is friends, groups and long-term plans. A friend or a group offers practical support, and replying to the invitation you have left waiting reconnects you.\n\nThe Last Quarter Moon squares the Sun in your sector of money, possessions and self-worth, a classic moment to drop what no longer works there and keep what does. The Sun's trine to Saturn in your area of daily work, health and routines rewards patience and a promise you can actually keep. Mars squaring Uranus in your domain of shared money, intimacy and deep bonds can bring a last-minute change, so keep a little slack in the day. Venus in your sector of rest, the inner world and what you keep hidden makes friendly gestures easy, which helps if a discussion needs softening.\n\nTrust your own sense of timing.",
+      "sagittaire": "Sagittarius, Tuesday invites a practical look at career, reputation and public goals. Your professional image rests on precision today, and a carefully prepared document or meeting gets noticed.\n\nThe Last Quarter Moon squares the Sun in your sector of identity, body and first impressions, a classic moment to drop what no longer works there and keep what does. The Sun's trine to Saturn in your area of love, pleasure and creativity rewards patience and a promise you can actually keep. Mars squaring Uranus in your domain of partnerships and one-to-one relationships can bring a last-minute change, so keep a little slack in the day. Venus in your sector of friends, groups and long-term plans makes friendly gestures easy, which helps if a discussion needs softening.\n\nYou stay free to read this your own way.",
+      "capricorne": "Capricorn, the Virgo Moon keeps travel, study and the beliefs that guide you in focus all day. A study plan, a trip or a belief gets clearer when you write it down, and one concrete booking or enrolment moves it forward.\n\nThe Last Quarter Moon squares the Sun in your sector of rest, the inner world and what you keep hidden, a classic moment to drop what no longer works there and keep what does. The Sun's trine to Saturn in your area of home, family and private roots rewards patience and a promise you can actually keep. Mars squaring Uranus in your domain of daily work, health and routines can bring a last-minute change, so keep a little slack in the day. Venus in your sector of career, reputation and public goals makes friendly gestures easy, which helps if a discussion needs softening.\n\nUse what resonates and let the rest go.",
+      "verseau": "Aquarius, today’s sky turns your attention to shared money, intimacy and deep bonds. Questions of shared resources and intimacy call for honesty, and naming one expectation out loud lowers the pressure.\n\nThe Last Quarter Moon squares the Sun in your sector of friends, groups and long-term plans, a classic moment to drop what no longer works there and keep what does. The Sun's trine to Saturn in your area of conversations, messages and short trips rewards patience and a promise you can actually keep. Mars squaring Uranus in your domain of love, pleasure and creativity can bring a last-minute change, so keep a little slack in the day. Venus in your sector of travel, study and the beliefs that guide you makes friendly gestures easy, which helps if a discussion needs softening.\n\nA horoscope offers a lens, not a rule.",
+      "poissons": "Pisces, the first day of December centres on partnerships and one-to-one relationships. A partnership improves through practical gestures, and listening carefully before offering a solution makes the difference.\n\nThe Last Quarter Moon squares the Sun in your sector of career, reputation and public goals, a classic moment to drop what no longer works there and keep what does. The Sun's trine to Saturn in your area of money, possessions and self-worth rewards patience and a promise you can actually keep. Mars squaring Uranus in your domain of home, family and private roots can bring a last-minute change, so keep a little slack in the day. Venus in your sector of shared money, intimacy and deep bonds makes friendly gestures easy, which helps if a discussion needs softening.\n\nTrust your own sense of timing."
+    }
+  },
+  "fr": {
+    "summary": "Mardi 1er décembre 2026 : la Lune atteint son dernier quartier ce matin, éclairée à moitié et décroissante à 9° de la Vierge, en carré exact au Soleil à 9° du Sagittaire. Elle reste en Vierge toute la journée, quelques degrés après Mars. Le Soleil garde son trigone à Saturne rétrograde à 8° du Bélier, favorable aux engagements que vous pouvez tenir. Mars à 2° de la Vierge est au carré d’Uranus rétrograde à 3° des Gémeaux : les plannings peuvent bouger sans prévenir. Vénus à 28° de la Balance fait sextile à Jupiter à 26° du Lion et trigone au Nœud nord en Verseau, tandis que Mercure à 22° du Scorpion est au carré du Nœud. Saturne, Uranus et Neptune sont rétrogrades.",
+    "signs": {
+      "belier": "Bélier, le thème principal de ce mardi est le domaine du travail quotidien, de la santé et des routines. Votre charge quotidienne devient gérable une fois triée, et boucler deux petites tâches en attente libère votre tête pour le reste.\n\nLe dernier quartier de Lune est au carré du Soleil dans votre secteur des voyages, des études et des convictions : un moment typique pour lâcher ce qui ne fonctionne plus et garder ce qui marche. Le trigone du Soleil à Saturne, dans votre domaine de l’identité, du corps et de l’image que vous donnez, récompense la patience et une promesse que vous pouvez vraiment tenir. Le carré de Mars à Uranus, dans votre secteur des échanges, des messages et des petits trajets, peut amener un changement de dernière minute, alors gardez un peu de souplesse dans la journée. Vénus, dans votre domaine du couple et des relations en face à face, rend les gestes aimables faciles, ce qui aide si une discussion a besoin d’être adoucie.\n\nVous restez libre de lire cela à votre manière.",
+      "taureau": "Taureau, le dernier quartier de Lune passe en revue le domaine de l’amour, du plaisir et de la créativité. La joie passe par le savoir-faire et l’attention, et consacrer une heure à quelque chose que vous fabriquez, des mains ou de l’esprit, vous ressource.\n\nLe dernier quartier de Lune est au carré du Soleil dans votre secteur de l’argent partagé, de l’intimité et des liens profonds : un moment typique pour lâcher ce qui ne fonctionne plus et garder ce qui marche. Le trigone du Soleil à Saturne, dans votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous, récompense la patience et une promesse que vous pouvez vraiment tenir. Le carré de Mars à Uranus, dans votre secteur de l’argent, des biens et de l’estime de soi, peut amener un changement de dernière minute, alors gardez un peu de souplesse dans la journée. Vénus, dans votre domaine du travail quotidien, de la santé et des routines, rend les gestes aimables faciles, ce qui aide si une discussion a besoin d’être adoucie.\n\nGardez ce qui résonne et laissez le reste.",
+      "gemeaux": "Gémeaux, aujourd’hui, les projecteurs sont sur le domaine du foyer, de la famille et des racines. Les affaires du foyer demandent un plan, et convenir de qui fait quoi à la maison supprime une friction récurrente.\n\nLe dernier quartier de Lune est au carré du Soleil dans votre secteur du couple et des relations en face à face : un moment typique pour lâcher ce qui ne fonctionne plus et garder ce qui marche. Le trigone du Soleil à Saturne, dans votre domaine des amis, des groupes et des projets à long terme, récompense la patience et une promesse que vous pouvez vraiment tenir. Le carré de Mars à Uranus, dans votre secteur de l’identité, du corps et de l’image que vous donnez, peut amener un changement de dernière minute, alors gardez un peu de souplesse dans la journée. Vénus, dans votre domaine de l’amour, du plaisir et de la créativité, rend les gestes aimables faciles, ce qui aide si une discussion a besoin d’être adoucie.\n\nUn horoscope offre un éclairage, pas une règle.",
+      "cancer": "Cancer, ce mardi met au premier plan le domaine des échanges, des messages et des petits trajets. Les échanges gagnent à s’appuyer sur des faits, et poser une question directe éclaircit ce que vous deviniez jusqu’ici.\n\nLe dernier quartier de Lune est au carré du Soleil dans votre secteur du travail quotidien, de la santé et des routines : un moment typique pour lâcher ce qui ne fonctionne plus et garder ce qui marche. Le trigone du Soleil à Saturne, dans votre domaine de la carrière, de la réputation et des objectifs publics, récompense la patience et une promesse que vous pouvez vraiment tenir. Le carré de Mars à Uranus, dans votre secteur du repos, du monde intérieur et de ce que vous gardez pour vous, peut amener un changement de dernière minute, alors gardez un peu de souplesse dans la journée. Vénus, dans votre domaine du foyer, de la famille et des racines, rend les gestes aimables faciles, ce qui aide si une discussion a besoin d’être adoucie.\n\nFiez-vous à votre propre sens du moment.",
+      "lion": "Lion, la Lune en Vierge aiguise votre regard sur le domaine de l’argent, des biens et de l’estime de soi. Un regard clair sur votre budget soulage, et régler une facture ou comparer deux prix transforme une inquiétude floue en décision.\n\nLe dernier quartier de Lune est au carré du Soleil dans votre secteur de l’amour, du plaisir et de la créativité : un moment typique pour lâcher ce qui ne fonctionne plus et garder ce qui marche. Le trigone du Soleil à Saturne, dans votre domaine des voyages, des études et des convictions, récompense la patience et une promesse que vous pouvez vraiment tenir. Le carré de Mars à Uranus, dans votre secteur des amis, des groupes et des projets à long terme, peut amener un changement de dernière minute, alors gardez un peu de souplesse dans la journée. Vénus, dans votre domaine des échanges, des messages et des petits trajets, rend les gestes aimables faciles, ce qui aide si une discussion a besoin d’être adoucie.\n\nVous restez libre de lire cela à votre manière.",
+      "vierge": "Vierge, la journée concerne surtout le domaine de l’identité, du corps et de l’image que vous donnez. Votre énergie répond mieux à une routine simple aujourd’hui : choisissez une bonne habitude et tenez-la toute la journée plutôt que de tout changer.\n\nLe dernier quartier de Lune est au carré du Soleil dans votre secteur du foyer, de la famille et des racines : un moment typique pour lâcher ce qui ne fonctionne plus et garder ce qui marche. Le trigone du Soleil à Saturne, dans votre domaine de l’argent partagé, de l’intimité et des liens profonds, récompense la patience et une promesse que vous pouvez vraiment tenir. Le carré de Mars à Uranus, dans votre secteur de la carrière, de la réputation et des objectifs publics, peut amener un changement de dernière minute, alors gardez un peu de souplesse dans la journée. Vénus, dans votre domaine de l’argent, des biens et de l’estime de soi, rend les gestes aimables faciles, ce qui aide si une discussion a besoin d’être adoucie.\n\nGardez ce qui résonne et laissez le reste.",
+      "balance": "Balance, ce dernier quartier vous invite à mettre de l’ordre dans le domaine du repos, du monde intérieur et de ce que vous gardez pour vous. Le repos et le travail intérieur comptent, et vous accorder une demi-heure de calme aide à distinguer ce que vous ressentez de ce que vous craignez.\n\nLe dernier quartier de Lune est au carré du Soleil dans votre secteur des échanges, des messages et des petits trajets : un moment typique pour lâcher ce qui ne fonctionne plus et garder ce qui marche. Le trigone du Soleil à Saturne, dans votre domaine du couple et des relations en face à face, récompense la patience et une promesse que vous pouvez vraiment tenir. Le carré de Mars à Uranus, dans votre secteur des voyages, des études et des convictions, peut amener un changement de dernière minute, alors gardez un peu de souplesse dans la journée. Vénus, dans votre domaine de l’identité, du corps et de l’image que vous donnez, rend les gestes aimables faciles, ce qui aide si une discussion a besoin d’être adoucie.\n\nUn horoscope offre un éclairage, pas une règle.",
+      "scorpion": "Scorpion, le secteur clé pour vous aujourd’hui est celui des amis, des groupes et des projets à long terme. Un ami ou un groupe vous offre un soutien concret, et répondre à l’invitation laissée en attente renoue le lien.\n\nLe dernier quartier de Lune est au carré du Soleil dans votre secteur de l’argent, des biens et de l’estime de soi : un moment typique pour lâcher ce qui ne fonctionne plus et garder ce qui marche. Le trigone du Soleil à Saturne, dans votre domaine du travail quotidien, de la santé et des routines, récompense la patience et une promesse que vous pouvez vraiment tenir. Le carré de Mars à Uranus, dans votre secteur de l’argent partagé, de l’intimité et des liens profonds, peut amener un changement de dernière minute, alors gardez un peu de souplesse dans la journée. Vénus, dans votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous, rend les gestes aimables faciles, ce qui aide si une discussion a besoin d’être adoucie.\n\nFiez-vous à votre propre sens du moment.",
+      "sagittaire": "Sagittaire, ce mardi invite à un regard pratique sur le domaine de la carrière, de la réputation et des objectifs publics. Votre image professionnelle repose aujourd’hui sur la précision, et un document ou une réunion soigneusement préparés se remarquent.\n\nLe dernier quartier de Lune est au carré du Soleil dans votre secteur de l’identité, du corps et de l’image que vous donnez : un moment typique pour lâcher ce qui ne fonctionne plus et garder ce qui marche. Le trigone du Soleil à Saturne, dans votre domaine de l’amour, du plaisir et de la créativité, récompense la patience et une promesse que vous pouvez vraiment tenir. Le carré de Mars à Uranus, dans votre secteur du couple et des relations en face à face, peut amener un changement de dernière minute, alors gardez un peu de souplesse dans la journée. Vénus, dans votre domaine des amis, des groupes et des projets à long terme, rend les gestes aimables faciles, ce qui aide si une discussion a besoin d’être adoucie.\n\nVous restez libre de lire cela à votre manière.",
+      "capricorne": "Capricorne, la Lune en Vierge garde le domaine des voyages, des études et des convictions en ligne de mire toute la journée. Un projet d’études, un voyage ou une conviction s’éclaircit quand vous l’écrivez, et une réservation ou une inscription concrète le fait avancer.\n\nLe dernier quartier de Lune est au carré du Soleil dans votre secteur du repos, du monde intérieur et de ce que vous gardez pour vous : un moment typique pour lâcher ce qui ne fonctionne plus et garder ce qui marche. Le trigone du Soleil à Saturne, dans votre domaine du foyer, de la famille et des racines, récompense la patience et une promesse que vous pouvez vraiment tenir. Le carré de Mars à Uranus, dans votre secteur du travail quotidien, de la santé et des routines, peut amener un changement de dernière minute, alors gardez un peu de souplesse dans la journée. Vénus, dans votre domaine de la carrière, de la réputation et des objectifs publics, rend les gestes aimables faciles, ce qui aide si une discussion a besoin d’être adoucie.\n\nGardez ce qui résonne et laissez le reste.",
+      "verseau": "Verseau, le ciel du jour attire votre attention sur le domaine de l’argent partagé, de l’intimité et des liens profonds. Les questions de ressources partagées et d’intimité demandent de l’honnêteté, et dire une attente à voix haute fait baisser la pression.\n\nLe dernier quartier de Lune est au carré du Soleil dans votre secteur des amis, des groupes et des projets à long terme : un moment typique pour lâcher ce qui ne fonctionne plus et garder ce qui marche. Le trigone du Soleil à Saturne, dans votre domaine des échanges, des messages et des petits trajets, récompense la patience et une promesse que vous pouvez vraiment tenir. Le carré de Mars à Uranus, dans votre secteur de l’amour, du plaisir et de la créativité, peut amener un changement de dernière minute, alors gardez un peu de souplesse dans la journée. Vénus, dans votre domaine des voyages, des études et des convictions, rend les gestes aimables faciles, ce qui aide si une discussion a besoin d’être adoucie.\n\nUn horoscope offre un éclairage, pas une règle.",
+      "poissons": "Poissons, ce premier jour de décembre tourne autour du domaine du couple et des relations en face à face. Une relation s’améliore grâce à des gestes concrets, et écouter attentivement avant de proposer une solution fait la différence.\n\nLe dernier quartier de Lune est au carré du Soleil dans votre secteur de la carrière, de la réputation et des objectifs publics : un moment typique pour lâcher ce qui ne fonctionne plus et garder ce qui marche. Le trigone du Soleil à Saturne, dans votre domaine de l’argent, des biens et de l’estime de soi, récompense la patience et une promesse que vous pouvez vraiment tenir. Le carré de Mars à Uranus, dans votre secteur du foyer, de la famille et des racines, peut amener un changement de dernière minute, alors gardez un peu de souplesse dans la journée. Vénus, dans votre domaine de l’argent partagé, de l’intimité et des liens profonds, rend les gestes aimables faciles, ce qui aide si une discussion a besoin d’être adoucie.\n\nFiez-vous à votre propre sens du moment."
+    }
+  }
+}
