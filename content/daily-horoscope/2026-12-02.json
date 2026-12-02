@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-02",
+  "sky": {
+    "date": "2026-12-02",
+    "computedAt": "08:00 Europe/Paris",
+    "phase": {
+      "id": "lastQuarter",
+      "illumination": 39,
+      "waxing": false
+    },
+    "bodies": [
+      {
+        "name": "Soleil",
+        "sign": "Sagittaire",
+        "degree": 10,
+        "retrograde": false
+      },
+      {
+        "name": "Lune",
+        "sign": "Vierge",
+        "degree": 22,
+        "retrograde": false
+      },
+      {
+        "name": "Mercure",
+        "sign": "Scorpion",
+        "degree": 23,
+        "retrograde": false
+      },
+      {
+        "name": "Vénus",
+        "sign": "Balance",
+        "degree": 28,
+        "retrograde": false
+      },
+      {
+        "name": "Mars",
+        "sign": "Vierge",
+        "degree": 2,
+        "retrograde": false
+      },
+      {
+        "name": "Jupiter",
+        "sign": "Lion",
+        "degree": 26,
+        "retrograde": false
+      },
+      {
+        "name": "Saturne",
+        "sign": "Bélier",
+        "degree": 8,
+        "retrograde": true
+      },
+      {
+        "name": "Uranus",
+        "sign": "Gémeaux",
+        "degree": 3,
+        "retrograde": true
+      },
+      {
+        "name": "Neptune",
+        "sign": "Bélier",
+        "degree": 1,
+        "retrograde": true
+      },
+      {
+        "name": "Pluton",
+        "sign": "Verseau",
+        "degree": 3,
+        "retrograde": false
+      },
+      {
+        "name": "Nœud nord",
+        "sign": "Verseau",
+        "degree": 24,
+        "retrograde": true
+      }
+    ],
+    "ingresses": [
+      {
+        "name": "Lune",
+        "from": "Vierge",
+        "to": "Balance"
+      }
+    ],
+    "aspects": [
+      {
+        "a": "Mercure",
+        "b": "Nœud nord",
+        "aspect": "square",
+        "orb": 0.5
+      },
+      {
+        "a": "Mars",
+        "b": "Uranus",
+        "aspect": "square",
+        "orb": 1
+      },
+      {
+        "a": "Lune",
+        "b": "Mercure",
+        "aspect": "sextile",
+        "orb": 1.1
+      },
+      {
+        "a": "Vénus",
+        "b": "Jupiter",
+        "aspect": "sextile",
+        "orb": 1.9
+      },
+      {
+        "a": "Soleil",
+        "b": "Saturne",
+        "aspect": "trine",
+        "orb": 2.1
+      },
+      {
+        "a": "Mercure",
+        "b": "Jupiter",
+        "aspect": "square",
+        "orb": 2.9
+      },
+      {
+        "a": "Mars",
+        "b": "Jupiter",
+        "aspect": "conjunction",
+        "orb": 5.6
+      }
+    ]
+  },
+  "en": {
+    "summary": "Wednesday 2 December 2026: the Moon is waning just after its Last Quarter, about 39% lit at 22° Virgo, sextile Mercury, and it enters Libra late in the day. Mercury at 23° Scorpio squares the North Node in Aquarius and Jupiter at 26° Leo, a mix of sharp insight and a tendency to exaggerate. The Sun at 10° Sagittarius stays in trine to Saturn retrograde at 8° Aries. Mars at 2° Virgo squares Uranus retrograde at 3° Gemini, so plans can change at short notice. Venus at 28° Libra sextiles Jupiter. Saturn, Uranus and Neptune are retrograde.",
+    "signs": {
+      "belier": "Aries, this Wednesday's main theme is shared money, intimacy and deep bonds. Money shared with others or a private worry is easier to face with clear figures, so gather them before you decide.\n\nThe Virgo Moon, in your sector of daily work, health and routines, favours tidying up and finishing rather than starting, and its sextile to Mercury makes practical talks easier. Tonight it moves into your area of partnerships and one-to-one relationships, where Venus already softens contacts and invites a kinder tone. The Sun's trine to Saturn in your domain of identity, body and first impressions still rewards steady effort. Mars squaring Uranus in your sector of conversations, messages and short trips can upset a schedule, so leave some room for the unexpected.\n\nTake what helps and leave the rest.",
+      "taureau": "Taurus, Mercury in Scorpio sharpens your focus on partnerships and one-to-one relationships. A partner or close contact wants a real exchange, and listening for what is not said tells you the most.\n\nThe Virgo Moon, in your sector of love, pleasure and creativity, favours tidying up and finishing rather than starting, and its sextile to Mercury makes practical talks easier. Tonight it moves into your area of daily work, health and routines, where Venus already softens contacts and invites a kinder tone. The Sun's trine to Saturn in your domain of rest, the inner world and what you keep hidden still rewards steady effort. Mars squaring Uranus in your sector of money, possessions and self-worth can upset a schedule, so leave some room for the unexpected.\n\nA horoscope offers a lens, not a verdict.",
+      "gemeaux": "Gemini, today the key word for daily work, health and routines is depth. Research pays off at work, and a quiet check of the details catches an error before it costs you time.\n\nThe Virgo Moon, in your sector of home, family and private roots, favours tidying up and finishing rather than starting, and its sextile to Mercury makes practical talks easier. Tonight it moves into your area of love, pleasure and creativity, where Venus already softens contacts and invites a kinder tone. The Sun's trine to Saturn in your domain of friends, groups and long-term plans still rewards steady effort. Mars squaring Uranus in your sector of identity, body and first impressions can upset a schedule, so leave some room for the unexpected.\n\nYou remain the best judge of your timing.",
+      "cancer": "Cancer, Wednesday puts love, pleasure and creativity at the centre. Your curiosity is sharp, so dig into a creative idea or a feeling about someone instead of skimming the surface.\n\nThe Virgo Moon, in your sector of conversations, messages and short trips, favours tidying up and finishing rather than starting, and its sextile to Mercury makes practical talks easier. Tonight it moves into your area of home, family and private roots, where Venus already softens contacts and invites a kinder tone. The Sun's trine to Saturn in your domain of career, reputation and public goals still rewards steady effort. Mars squaring Uranus in your sector of rest, the inner world and what you keep hidden can upset a schedule, so leave some room for the unexpected.\n\nRead this as an invitation, not an order.",
+      "lion": "Leo, the waning Moon helps you review home, family and private roots. A family topic you usually avoid can be discussed calmly now, as long as you keep to one subject at a time.\n\nThe Virgo Moon, in your sector of money, possessions and self-worth, favours tidying up and finishing rather than starting, and its sextile to Mercury makes practical talks easier. Tonight it moves into your area of conversations, messages and short trips, where Venus already softens contacts and invites a kinder tone. The Sun's trine to Saturn in your domain of travel, study and the beliefs that guide you still rewards steady effort. Mars squaring Uranus in your sector of friends, groups and long-term plans can upset a schedule, so leave some room for the unexpected.\n\nTake what helps and leave the rest.",
+      "vierge": "Virgo, the day mostly concerns conversations, messages and short trips. A conversation goes deeper than expected, and a direct question gets you a more honest answer than small talk would.\n\nThe Virgo Moon, in your sector of identity, body and first impressions, favours tidying up and finishing rather than starting, and its sextile to Mercury makes practical talks easier. Tonight it moves into your area of money, possessions and self-worth, where Venus already softens contacts and invites a kinder tone. The Sun's trine to Saturn in your domain of shared money, intimacy and deep bonds still rewards steady effort. Mars squaring Uranus in your sector of career, reputation and public goals can upset a schedule, so leave some room for the unexpected.\n\nA horoscope offers a lens, not a verdict.",
+      "balance": "Libra, Mercury asks you to look beneath the surface of money, possessions and self-worth. Look closely at one number in your accounts, since a careful reading reveals a saving or a cost you had missed.\n\nThe Virgo Moon, in your sector of rest, the inner world and what you keep hidden, favours tidying up and finishing rather than starting, and its sextile to Mercury makes practical talks easier. Tonight it moves into your area of identity, body and first impressions, where Venus already softens contacts and invites a kinder tone. The Sun's trine to Saturn in your domain of partnerships and one-to-one relationships still rewards steady effort. Mars squaring Uranus in your sector of travel, study and the beliefs that guide you can upset a schedule, so leave some room for the unexpected.\n\nYou remain the best judge of your timing.",
+      "scorpion": "Scorpio, your priority today is identity, body and first impressions. Say what you really think about a personal choice, but check your facts first, because the urge to overstate is strong today.\n\nThe Virgo Moon, in your sector of friends, groups and long-term plans, favours tidying up and finishing rather than starting, and its sextile to Mercury makes practical talks easier. Tonight it moves into your area of rest, the inner world and what you keep hidden, where Venus already softens contacts and invites a kinder tone. The Sun's trine to Saturn in your domain of daily work, health and routines still rewards steady effort. Mars squaring Uranus in your sector of shared money, intimacy and deep bonds can upset a schedule, so leave some room for the unexpected.\n\nRead this as an invitation, not an order.",
+      "sagittaire": "Sagittarius, Wednesday invites an honest look at rest, the inner world and what you keep hidden. Your intuition works quietly in the background, and writing down a dream or a hunch helps you see it clearly.\n\nThe Virgo Moon, in your sector of career, reputation and public goals, favours tidying up and finishing rather than starting, and its sextile to Mercury makes practical talks easier. Tonight it moves into your area of friends, groups and long-term plans, where Venus already softens contacts and invites a kinder tone. The Sun's trine to Saturn in your domain of love, pleasure and creativity still rewards steady effort. Mars squaring Uranus in your sector of partnerships and one-to-one relationships can upset a schedule, so leave some room for the unexpected.\n\nTake what helps and leave the rest.",
+      "capricorne": "Capricorn, today's sky directs your attention to friends, groups and long-term plans. A friend or network brings useful information, and asking one precise question saves you a long detour.\n\nThe Virgo Moon, in your sector of travel, study and the beliefs that guide you, favours tidying up and finishing rather than starting, and its sextile to Mercury makes practical talks easier. Tonight it moves into your area of career, reputation and public goals, where Venus already softens contacts and invites a kinder tone. The Sun's trine to Saturn in your domain of home, family and private roots still rewards steady effort. Mars squaring Uranus in your sector of daily work, health and routines can upset a schedule, so leave some room for the unexpected.\n\nA horoscope offers a lens, not a verdict.",
+      "verseau": "Aquarius, the main story of the day is career, reputation and public goals. A work discussion carries weight, so prepare your argument and resist promising more than you can deliver.\n\nThe Virgo Moon, in your sector of shared money, intimacy and deep bonds, favours tidying up and finishing rather than starting, and its sextile to Mercury makes practical talks easier. Tonight it moves into your area of travel, study and the beliefs that guide you, where Venus already softens contacts and invites a kinder tone. The Sun's trine to Saturn in your domain of conversations, messages and short trips still rewards steady effort. Mars squaring Uranus in your sector of love, pleasure and creativity can upset a schedule, so leave some room for the unexpected.\n\nYou remain the best judge of your timing.",
+      "poissons": "Pisces, this second day of December centres on travel, study and the beliefs that guide you. Reading, learning or planning a trip feels absorbing, and one well chosen source teaches you more than ten quick ones.\n\nThe Virgo Moon, in your sector of partnerships and one-to-one relationships, favours tidying up and finishing rather than starting, and its sextile to Mercury makes practical talks easier. Tonight it moves into your area of shared money, intimacy and deep bonds, where Venus already softens contacts and invites a kinder tone. The Sun's trine to Saturn in your domain of money, possessions and self-worth still rewards steady effort. Mars squaring Uranus in your sector of home, family and private roots can upset a schedule, so leave some room for the unexpected.\n\nRead this as an invitation, not an order."
+    }
+  },
+  "fr": {
+    "summary": "Mercredi 2 décembre 2026 : la Lune décroît juste après son dernier quartier, éclairée à environ 39 % à 22° de la Vierge, en sextile à Mercure, et elle entre en Balance en fin de journée. Mercure à 23° du Scorpion est au carré du Nœud nord en Verseau et de Jupiter à 26° du Lion : un mélange de lucidité et de tendance à exagérer. Le Soleil à 10° du Sagittaire reste en trigone à Saturne rétrograde à 8° du Bélier. Mars à 2° de la Vierge est au carré d’Uranus rétrograde à 3° des Gémeaux, donc les plans peuvent changer au dernier moment. Vénus à 28° de la Balance fait sextile à Jupiter. Saturne, Uranus et Neptune sont rétrogrades.",
+    "signs": {
+      "belier": "Bélier, le thème principal de ce mercredi est le domaine de l’argent partagé, de l’intimité et des liens profonds. L’argent partagé ou une inquiétude intime s’affronte mieux avec des chiffres clairs, alors rassemblez-les avant de trancher.\n\nLa Lune en Vierge, dans votre secteur du travail quotidien, de la santé et des routines, favorise le rangement et la finition plutôt que les débuts, et son sextile à Mercure facilite les échanges pratiques. Ce soir, elle passe dans votre domaine du couple et des relations en face à face, où Vénus adoucit déjà les contacts et invite à un ton plus bienveillant. Le trigone du Soleil à Saturne, dans votre domaine de l’identité, du corps et de l’image que vous donnez, récompense toujours l’effort régulier. Le carré de Mars à Uranus, dans votre secteur des échanges, des messages et des petits trajets, peut bousculer un planning : gardez de la place pour l’imprévu.\n\nPrenez ce qui aide et laissez le reste.",
+      "taureau": "Taureau, Mercure en Scorpion aiguise votre attention sur le domaine du couple et des relations en face à face. Un partenaire ou un proche attend un vrai échange, et écouter ce qui n’est pas dit vous en apprend le plus.\n\nLa Lune en Vierge, dans votre secteur de l’amour, du plaisir et de la créativité, favorise le rangement et la finition plutôt que les débuts, et son sextile à Mercure facilite les échanges pratiques. Ce soir, elle passe dans votre domaine du travail quotidien, de la santé et des routines, où Vénus adoucit déjà les contacts et invite à un ton plus bienveillant. Le trigone du Soleil à Saturne, dans votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous, récompense toujours l’effort régulier. Le carré de Mars à Uranus, dans votre secteur de l’argent, des biens et de l’estime de soi, peut bousculer un planning : gardez de la place pour l’imprévu.\n\nUn horoscope offre un éclairage, pas un verdict.",
+      "gemeaux": "Gémeaux, aujourd’hui, le mot clé pour le domaine du travail quotidien, de la santé et des routines est la profondeur. La recherche paie au travail, et une vérification discrète des détails repère une erreur avant qu’elle ne vous fasse perdre du temps.\n\nLa Lune en Vierge, dans votre secteur du foyer, de la famille et des racines, favorise le rangement et la finition plutôt que les débuts, et son sextile à Mercure facilite les échanges pratiques. Ce soir, elle passe dans votre domaine de l’amour, du plaisir et de la créativité, où Vénus adoucit déjà les contacts et invite à un ton plus bienveillant. Le trigone du Soleil à Saturne, dans votre domaine des amis, des groupes et des projets à long terme, récompense toujours l’effort régulier. Le carré de Mars à Uranus, dans votre secteur de l’identité, du corps et de l’image que vous donnez, peut bousculer un planning : gardez de la place pour l’imprévu.\n\nVous restez le meilleur juge de votre rythme.",
+      "cancer": "Cancer, ce mercredi place au centre le domaine de l’amour, du plaisir et de la créativité. Votre curiosité est vive : creusez une idée créative ou un ressenti envers quelqu’un au lieu de rester en surface.\n\nLa Lune en Vierge, dans votre secteur des échanges, des messages et des petits trajets, favorise le rangement et la finition plutôt que les débuts, et son sextile à Mercure facilite les échanges pratiques. Ce soir, elle passe dans votre domaine du foyer, de la famille et des racines, où Vénus adoucit déjà les contacts et invite à un ton plus bienveillant. Le trigone du Soleil à Saturne, dans votre domaine de la carrière, de la réputation et des objectifs publics, récompense toujours l’effort régulier. Le carré de Mars à Uranus, dans votre secteur du repos, du monde intérieur et de ce que vous gardez pour vous, peut bousculer un planning : gardez de la place pour l’imprévu.\n\nLisez cela comme une invitation, pas comme un ordre.",
+      "lion": "Lion, la Lune décroissante vous aide à faire le point sur le domaine du foyer, de la famille et des racines. Un sujet de famille que vous évitez d’habitude peut s’aborder calmement, tant que vous traitez un seul point à la fois.\n\nLa Lune en Vierge, dans votre secteur de l’argent, des biens et de l’estime de soi, favorise le rangement et la finition plutôt que les débuts, et son sextile à Mercure facilite les échanges pratiques. Ce soir, elle passe dans votre domaine des échanges, des messages et des petits trajets, où Vénus adoucit déjà les contacts et invite à un ton plus bienveillant. Le trigone du Soleil à Saturne, dans votre domaine des voyages, des études et des convictions, récompense toujours l’effort régulier. Le carré de Mars à Uranus, dans votre secteur des amis, des groupes et des projets à long terme, peut bousculer un planning : gardez de la place pour l’imprévu.\n\nPrenez ce qui aide et laissez le reste.",
+      "vierge": "Vierge, la journée concerne surtout le domaine des échanges, des messages et des petits trajets. Une conversation va plus loin que prévu, et une question directe vous vaut une réponse plus franche que les banalités.\n\nLa Lune en Vierge, dans votre secteur de l’identité, du corps et de l’image que vous donnez, favorise le rangement et la finition plutôt que les débuts, et son sextile à Mercure facilite les échanges pratiques. Ce soir, elle passe dans votre domaine de l’argent, des biens et de l’estime de soi, où Vénus adoucit déjà les contacts et invite à un ton plus bienveillant. Le trigone du Soleil à Saturne, dans votre domaine de l’argent partagé, de l’intimité et des liens profonds, récompense toujours l’effort régulier. Le carré de Mars à Uranus, dans votre secteur de la carrière, de la réputation et des objectifs publics, peut bousculer un planning : gardez de la place pour l’imprévu.\n\nUn horoscope offre un éclairage, pas un verdict.",
+      "balance": "Balance, Mercure vous invite à regarder sous la surface du domaine de l’argent, des biens et de l’estime de soi. Regardez de près un chiffre de vos comptes : une lecture attentive révèle une économie ou un coût qui vous avait échappé.\n\nLa Lune en Vierge, dans votre secteur du repos, du monde intérieur et de ce que vous gardez pour vous, favorise le rangement et la finition plutôt que les débuts, et son sextile à Mercure facilite les échanges pratiques. Ce soir, elle passe dans votre domaine de l’identité, du corps et de l’image que vous donnez, où Vénus adoucit déjà les contacts et invite à un ton plus bienveillant. Le trigone du Soleil à Saturne, dans votre domaine du couple et des relations en face à face, récompense toujours l’effort régulier. Le carré de Mars à Uranus, dans votre secteur des voyages, des études et des convictions, peut bousculer un planning : gardez de la place pour l’imprévu.\n\nVous restez le meilleur juge de votre rythme.",
+      "scorpion": "Scorpion, votre priorité aujourd’hui touche le domaine de l’identité, du corps et de l’image que vous donnez. Dites ce que vous pensez vraiment d’un choix personnel, mais vérifiez vos faits d’abord, car l’envie d’en rajouter est forte aujourd’hui.\n\nLa Lune en Vierge, dans votre secteur des amis, des groupes et des projets à long terme, favorise le rangement et la finition plutôt que les débuts, et son sextile à Mercure facilite les échanges pratiques. Ce soir, elle passe dans votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous, où Vénus adoucit déjà les contacts et invite à un ton plus bienveillant. Le trigone du Soleil à Saturne, dans votre domaine du travail quotidien, de la santé et des routines, récompense toujours l’effort régulier. Le carré de Mars à Uranus, dans votre secteur de l’argent partagé, de l’intimité et des liens profonds, peut bousculer un planning : gardez de la place pour l’imprévu.\n\nLisez cela comme une invitation, pas comme un ordre.",
+      "sagittaire": "Sagittaire, ce mercredi invite à un regard honnête sur le domaine du repos, du monde intérieur et de ce que vous gardez pour vous. Votre intuition travaille en silence, et noter un rêve ou une impression vous aide à y voir clair.\n\nLa Lune en Vierge, dans votre secteur de la carrière, de la réputation et des objectifs publics, favorise le rangement et la finition plutôt que les débuts, et son sextile à Mercure facilite les échanges pratiques. Ce soir, elle passe dans votre domaine des amis, des groupes et des projets à long terme, où Vénus adoucit déjà les contacts et invite à un ton plus bienveillant. Le trigone du Soleil à Saturne, dans votre domaine de l’amour, du plaisir et de la créativité, récompense toujours l’effort régulier. Le carré de Mars à Uranus, dans votre secteur du couple et des relations en face à face, peut bousculer un planning : gardez de la place pour l’imprévu.\n\nPrenez ce qui aide et laissez le reste.",
+      "capricorne": "Capricorne, le ciel du jour attire votre attention sur le domaine des amis, des groupes et des projets à long terme. Un ami ou votre réseau apporte une information utile, et poser une question précise vous évite un long détour.\n\nLa Lune en Vierge, dans votre secteur des voyages, des études et des convictions, favorise le rangement et la finition plutôt que les débuts, et son sextile à Mercure facilite les échanges pratiques. Ce soir, elle passe dans votre domaine de la carrière, de la réputation et des objectifs publics, où Vénus adoucit déjà les contacts et invite à un ton plus bienveillant. Le trigone du Soleil à Saturne, dans votre domaine du foyer, de la famille et des racines, récompense toujours l’effort régulier. Le carré de Mars à Uranus, dans votre secteur du travail quotidien, de la santé et des routines, peut bousculer un planning : gardez de la place pour l’imprévu.\n\nUn horoscope offre un éclairage, pas un verdict.",
+      "verseau": "Verseau, l’histoire principale de la journée tient au domaine de la carrière, de la réputation et des objectifs publics. Une discussion professionnelle pèse, alors préparez votre argument et ne promettez pas plus que vous ne pouvez tenir.\n\nLa Lune en Vierge, dans votre secteur de l’argent partagé, de l’intimité et des liens profonds, favorise le rangement et la finition plutôt que les débuts, et son sextile à Mercure facilite les échanges pratiques. Ce soir, elle passe dans votre domaine des voyages, des études et des convictions, où Vénus adoucit déjà les contacts et invite à un ton plus bienveillant. Le trigone du Soleil à Saturne, dans votre domaine des échanges, des messages et des petits trajets, récompense toujours l’effort régulier. Le carré de Mars à Uranus, dans votre secteur de l’amour, du plaisir et de la créativité, peut bousculer un planning : gardez de la place pour l’imprévu.\n\nVous restez le meilleur juge de votre rythme.",
+      "poissons": "Poissons, ce deux décembre tourne autour du domaine des voyages, des études et des convictions. Lire, apprendre ou préparer un voyage vous absorbe, et une source bien choisie vous en apprend plus que dix lectures rapides.\n\nLa Lune en Vierge, dans votre secteur du couple et des relations en face à face, favorise le rangement et la finition plutôt que les débuts, et son sextile à Mercure facilite les échanges pratiques. Ce soir, elle passe dans votre domaine de l’argent partagé, de l’intimité et des liens profonds, où Vénus adoucit déjà les contacts et invite à un ton plus bienveillant. Le trigone du Soleil à Saturne, dans votre domaine de l’argent, des biens et de l’estime de soi, récompense toujours l’effort régulier. Le carré de Mars à Uranus, dans votre secteur du foyer, de la famille et des racines, peut bousculer un planning : gardez de la place pour l’imprévu.\n\nLisez cela comme une invitation, pas comme un ordre."
+    }
+  }
+}

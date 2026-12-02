@@ -49,6 +49,12 @@ export async function loadDailyDay(date: string): Promise<DailyDay | null> {
       return (await import('../content/daily-horoscope/2026-11-21.json')).default as unknown as DailyDay;
     case '2026-11-22':
       return (await import('../content/daily-horoscope/2026-11-22.json')).default as unknown as DailyDay;
+    case '2026-11-30':
+      return (await import('../content/daily-horoscope/2026-11-30.json')).default as unknown as DailyDay;
+    case '2026-12-01':
+      return (await import('../content/daily-horoscope/2026-12-01.json')).default as unknown as DailyDay;
+    case '2026-12-02':
+      return (await import('../content/daily-horoscope/2026-12-02.json')).default as unknown as DailyDay;
     default:
       return null;
   }
