@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-03",
+  "sky": {
+    "date": "2026-12-03",
+    "computedAt": "08:00 Europe/Paris",
+    "phase": {
+      "id": "waningCrescent",
+      "illumination": 29,
+      "waxing": false
+    },
+    "bodies": [
+      {
+        "name": "Soleil",
+        "sign": "Sagittaire",
+        "degree": 11,
+        "retrograde": false
+      },
+      {
+        "name": "Lune",
+        "sign": "Balance",
+        "degree": 5,
+        "retrograde": false
+      },
+      {
+        "name": "Mercure",
+        "sign": "Scorpion",
+        "degree": 25,
+        "retrograde": false
+      },
+      {
+        "name": "Vénus",
+        "sign": "Balance",
+        "degree": 29,
+        "retrograde": false
+      },
+      {
+        "name": "Mars",
+        "sign": "Vierge",
+        "degree": 2,
+        "retrograde": false
+      },
+      {
+        "name": "Jupiter",
+        "sign": "Lion",
+        "degree": 26,
+        "retrograde": false
+      },
+      {
+        "name": "Saturne",
+        "sign": "Bélier",
+        "degree": 7,
+        "retrograde": true
+      },
+      {
+        "name": "Uranus",
+        "sign": "Gémeaux",
+        "degree": 3,
+        "retrograde": true
+      },
+      {
+        "name": "Neptune",
+        "sign": "Bélier",
+        "degree": 1,
+        "retrograde": true
+      },
+      {
+        "name": "Pluton",
+        "sign": "Verseau",
+        "degree": 3,
+        "retrograde": false
+      },
+      {
+        "name": "Nœud nord",
+        "sign": "Verseau",
+        "degree": 24,
+        "retrograde": true
+      }
+    ],
+    "ingresses": [],
+    "aspects": [
+      {
+        "a": "Mars",
+        "b": "Uranus",
+        "aspect": "square",
+        "orb": 0.6
+      },
+      {
+        "a": "Mercure",
+        "b": "Nœud nord",
+        "aspect": "square",
+        "orb": 1
+      },
+      {
+        "a": "Mercure",
+        "b": "Jupiter",
+        "aspect": "square",
+        "orb": 1.5
+      },
+      {
+        "a": "Lune",
+        "b": "Saturne",
+        "aspect": "opposition",
+        "orb": 2.1
+      },
+      {
+        "a": "Lune",
+        "b": "Pluton",
+        "aspect": "trine",
+        "orb": 2.3
+      },
+      {
+        "a": "Lune",
+        "b": "Uranus",
+        "aspect": "trine",
+        "orb": 2.5
+      },
+      {
+        "a": "Vénus",
+        "b": "Jupiter",
+        "aspect": "sextile",
+        "orb": 2.5
+      },
+      {
+        "a": "Soleil",
+        "b": "Saturne",
+        "aspect": "trine",
+        "orb": 3.1
+      },
+      {
+        "a": "Lune",
+        "b": "Neptune",
+        "aspect": "opposition",
+        "orb": 4.3
+      },
+      {
+        "a": "Mars",
+        "b": "Jupiter",
+        "aspect": "conjunction",
+        "orb": 5.9
+      }
+    ]
+  },
+  "en": {
+    "summary": "Thursday 3 December 2026: the Moon is a waning crescent, about 29% lit, at 5° Libra all day. It opposes Saturn retrograde in Aries, a reminder of duties, while it trines Uranus in Gemini and Pluto in Aquarius, which helps you adapt. Mars at 2° Virgo squares Uranus almost exactly, so expect sudden changes of plan. Mercury at 25° Scorpio squares the North Node and Jupiter in Leo, sharp insight with a tendency to overstate. The Sun at 11° Sagittarius stays trine Saturn, and Venus at 29° Libra, in the last degree of the sign, sextiles Jupiter. Saturn, Uranus and Neptune are retrograde.",
+    "signs": {
+      "belier": "Aries, this Thursday's main theme is partnerships and one-to-one relationships. A partner, client or close friend takes centre stage, and meeting them halfway works better than keeping score.\n\nThe Moon's opposition to Saturn, which sits in your domain of identity, body and first impressions, asks you to respect a limit or a commitment before you indulge, while its trine to Uranus brings a welcome flexibility. Mercury in your sector of shared money, intimacy and deep bonds sees clearly, but its square to Jupiter can push you to exaggerate, so check a claim before repeating it. Mars in your area of daily work, health and routines squares Uranus in your sector of conversations, messages and short trips: a plan may shift without warning, so keep a margin in your timetable.\n\nKeep what resonates and let the rest go.",
+      "taureau": "Taurus, the Libra Moon turns your attention to daily work, health and routines. Your daily routine benefits from order, and fixing one small irritant at work frees more energy than a big plan would.\n\nThe Moon's opposition to Saturn, which sits in your domain of rest, the inner world and what you keep hidden, asks you to respect a limit or a commitment before you indulge, while its trine to Uranus brings a welcome flexibility. Mercury in your sector of partnerships and one-to-one relationships sees clearly, but its square to Jupiter can push you to exaggerate, so check a claim before repeating it. Mars in your area of love, pleasure and creativity squares Uranus in your sector of money, possessions and self-worth: a plan may shift without warning, so keep a margin in your timetable.\n\nTreat this as a lens, not a forecast set in stone.",
+      "gemeaux": "Gemini, today the key word for love, pleasure and creativity is balance. Pleasure and romance feel within reach, as long as you do not expect perfection from yourself or from the other person.\n\nThe Moon's opposition to Saturn, which sits in your domain of friends, groups and long-term plans, asks you to respect a limit or a commitment before you indulge, while its trine to Uranus brings a welcome flexibility. Mercury in your sector of daily work, health and routines sees clearly, but its square to Jupiter can push you to exaggerate, so check a claim before repeating it. Mars in your area of home, family and private roots squares Uranus in your sector of identity, body and first impressions: a plan may shift without warning, so keep a margin in your timetable.\n\nYour own judgement stays the final word.",
+      "cancer": "Cancer, Thursday puts home, family and private roots in the spotlight. Home life needs harmony, and one honest talk about who does what lightens the atmosphere around you.\n\nThe Moon's opposition to Saturn, which sits in your domain of career, reputation and public goals, asks you to respect a limit or a commitment before you indulge, while its trine to Uranus brings a welcome flexibility. Mercury in your sector of love, pleasure and creativity sees clearly, but its square to Jupiter can push you to exaggerate, so check a claim before repeating it. Mars in your area of conversations, messages and short trips squares Uranus in your sector of rest, the inner world and what you keep hidden: a plan may shift without warning, so keep a margin in your timetable.\n\nSee it as a suggestion rather than a rule.",
+      "lion": "Leo, the waning crescent Moon asks you to smooth out conversations, messages and short trips. A short exchange with a neighbour, sibling or colleague settles a small misunderstanding if you choose kind words.\n\nThe Moon's opposition to Saturn, which sits in your domain of travel, study and the beliefs that guide you, asks you to respect a limit or a commitment before you indulge, while its trine to Uranus brings a welcome flexibility. Mercury in your sector of home, family and private roots sees clearly, but its square to Jupiter can push you to exaggerate, so check a claim before repeating it. Mars in your area of money, possessions and self-worth squares Uranus in your sector of friends, groups and long-term plans: a plan may shift without warning, so keep a margin in your timetable.\n\nKeep what resonates and let the rest go.",
+      "vierge": "Virgo, the day is mostly about money, possessions and self-worth. A purchase or a fee deserves a second look, because a balanced budget matters more today than a quick pleasure.\n\nThe Moon's opposition to Saturn, which sits in your domain of shared money, intimacy and deep bonds, asks you to respect a limit or a commitment before you indulge, while its trine to Uranus brings a welcome flexibility. Mercury in your sector of conversations, messages and short trips sees clearly, but its square to Jupiter can push you to exaggerate, so check a claim before repeating it. Mars in your area of identity, body and first impressions squares Uranus in your sector of career, reputation and public goals: a plan may shift without warning, so keep a margin in your timetable.\n\nTreat this as a lens, not a forecast set in stone.",
+      "balance": "Libra, the Moon in your own sign highlights identity, body and first impressions. You want to feel good in your own skin, yet a duty you put off asks to be dealt with before you can relax.\n\nThe Moon's opposition to Saturn, which sits in your domain of partnerships and one-to-one relationships, asks you to respect a limit or a commitment before you indulge, while its trine to Uranus brings a welcome flexibility. Mercury in your sector of money, possessions and self-worth sees clearly, but its square to Jupiter can push you to exaggerate, so check a claim before repeating it. Mars in your area of rest, the inner world and what you keep hidden squares Uranus in your sector of travel, study and the beliefs that guide you: a plan may shift without warning, so keep a margin in your timetable.\n\nYour own judgement stays the final word.",
+      "scorpion": "Scorpio, your focus today falls on rest, the inner world and what you keep hidden. You need a quiet pause, and a little time alone helps you sort out a feeling you have not yet put into words.\n\nThe Moon's opposition to Saturn, which sits in your domain of daily work, health and routines, asks you to respect a limit or a commitment before you indulge, while its trine to Uranus brings a welcome flexibility. Mercury in your sector of identity, body and first impressions sees clearly, but its square to Jupiter can push you to exaggerate, so check a claim before repeating it. Mars in your area of friends, groups and long-term plans squares Uranus in your sector of shared money, intimacy and deep bonds: a plan may shift without warning, so keep a margin in your timetable.\n\nSee it as a suggestion rather than a rule.",
+      "sagittaire": "Sagittarius, Thursday invites a fair look at friends, groups and long-term plans. Friends and groups bring good company, and saying clearly what you can offer avoids an awkward commitment.\n\nThe Moon's opposition to Saturn, which sits in your domain of love, pleasure and creativity, asks you to respect a limit or a commitment before you indulge, while its trine to Uranus brings a welcome flexibility. Mercury in your sector of rest, the inner world and what you keep hidden sees clearly, but its square to Jupiter can push you to exaggerate, so check a claim before repeating it. Mars in your area of career, reputation and public goals squares Uranus in your sector of partnerships and one-to-one relationships: a plan may shift without warning, so keep a margin in your timetable.\n\nKeep what resonates and let the rest go.",
+      "capricorne": "Capricorn, today's sky points you towards career, reputation and public goals. Your public image matters today, so a diplomatic word with a manager or client carries more weight than usual.\n\nThe Moon's opposition to Saturn, which sits in your domain of home, family and private roots, asks you to respect a limit or a commitment before you indulge, while its trine to Uranus brings a welcome flexibility. Mercury in your sector of friends, groups and long-term plans sees clearly, but its square to Jupiter can push you to exaggerate, so check a claim before repeating it. Mars in your area of travel, study and the beliefs that guide you squares Uranus in your sector of daily work, health and routines: a plan may shift without warning, so keep a margin in your timetable.\n\nTreat this as a lens, not a forecast set in stone.",
+      "verseau": "Aquarius, the central story of the day is travel, study and the beliefs that guide you. A trip, a course or a new viewpoint attracts you, and comparing two opinions helps you form your own.\n\nThe Moon's opposition to Saturn, which sits in your domain of conversations, messages and short trips, asks you to respect a limit or a commitment before you indulge, while its trine to Uranus brings a welcome flexibility. Mercury in your sector of career, reputation and public goals sees clearly, but its square to Jupiter can push you to exaggerate, so check a claim before repeating it. Mars in your area of shared money, intimacy and deep bonds squares Uranus in your sector of love, pleasure and creativity: a plan may shift without warning, so keep a margin in your timetable.\n\nYour own judgement stays the final word.",
+      "poissons": "Pisces, this third day of December revolves around shared money, intimacy and deep bonds. Shared money or an intimate subject comes up, and fairness on both sides keeps the discussion calm.\n\nThe Moon's opposition to Saturn, which sits in your domain of money, possessions and self-worth, asks you to respect a limit or a commitment before you indulge, while its trine to Uranus brings a welcome flexibility. Mercury in your sector of travel, study and the beliefs that guide you sees clearly, but its square to Jupiter can push you to exaggerate, so check a claim before repeating it. Mars in your area of partnerships and one-to-one relationships squares Uranus in your sector of home, family and private roots: a plan may shift without warning, so keep a margin in your timetable.\n\nSee it as a suggestion rather than a rule."
+    }
+  },
+  "fr": {
+    "summary": "Jeudi 3 décembre 2026 : la Lune est un dernier croissant, éclairée à environ 29 %, à 5° de la Balance toute la journée. Elle s’oppose à Saturne rétrograde en Bélier, rappel des obligations, tout en formant un trigone à Uranus en Gémeaux et à Pluton en Verseau, ce qui aide à s’adapter. Mars à 2° de la Vierge est au carré presque exact d’Uranus : attendez-vous à des changements de programme soudains. Mercure à 25° du Scorpion est au carré du Nœud nord et de Jupiter en Lion : lucidité vive, mais tendance à exagérer. Le Soleil à 11° du Sagittaire reste en trigone à Saturne, et Vénus à 29° de la Balance, dans le dernier degré du signe, fait sextile à Jupiter. Saturne, Uranus et Neptune sont rétrogrades.",
+    "signs": {
+      "belier": "Bélier, le thème principal de ce jeudi est le domaine du couple et des relations en face à face. Un partenaire, un client ou un ami proche occupe le devant de la scène, et faire un pas vers lui vaut mieux que compter les points.\n\nL’opposition de la Lune à Saturne, placée dans votre domaine de l’identité, du corps et de l’image que vous donnez, vous demande de respecter une limite ou un engagement avant de vous faire plaisir, tandis que son trigone à Uranus apporte une souplesse bienvenue. Mercure, dans votre secteur de l’argent partagé, de l’intimité et des liens profonds, voit juste, mais son carré à Jupiter peut pousser à exagérer : vérifiez une affirmation avant de la répéter. Mars, dans votre domaine du travail quotidien, de la santé et des routines, est au carré d’Uranus, dans votre secteur des échanges, des messages et des petits trajets : un projet peut changer sans prévenir, alors gardez de la marge dans votre emploi du temps.\n\nGardez ce qui résonne et laissez filer le reste.",
+      "taureau": "Taureau, la Lune en Balance oriente votre attention vers le domaine du travail quotidien, de la santé et des routines. Votre quotidien gagne à être ordonné, et régler une petite source d’agacement au travail libère plus d’énergie qu’un grand projet.\n\nL’opposition de la Lune à Saturne, placée dans votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous, vous demande de respecter une limite ou un engagement avant de vous faire plaisir, tandis que son trigone à Uranus apporte une souplesse bienvenue. Mercure, dans votre secteur du couple et des relations en face à face, voit juste, mais son carré à Jupiter peut pousser à exagérer : vérifiez une affirmation avant de la répéter. Mars, dans votre domaine de l’amour, du plaisir et de la créativité, est au carré d’Uranus, dans votre secteur de l’argent, des biens et de l’estime de soi : un projet peut changer sans prévenir, alors gardez de la marge dans votre emploi du temps.\n\nVoyez cela comme un éclairage, pas comme une prédiction gravée dans le marbre.",
+      "gemeaux": "Gémeaux, aujourd’hui, le mot clé pour le domaine de l’amour, du plaisir et de la créativité est l’équilibre. Le plaisir et la romance semblent à portée de main, tant que vous n’attendez la perfection ni de vous ni de l’autre.\n\nL’opposition de la Lune à Saturne, placée dans votre domaine des amis, des groupes et des projets à long terme, vous demande de respecter une limite ou un engagement avant de vous faire plaisir, tandis que son trigone à Uranus apporte une souplesse bienvenue. Mercure, dans votre secteur du travail quotidien, de la santé et des routines, voit juste, mais son carré à Jupiter peut pousser à exagérer : vérifiez une affirmation avant de la répéter. Mars, dans votre domaine du foyer, de la famille et des racines, est au carré d’Uranus, dans votre secteur de l’identité, du corps et de l’image que vous donnez : un projet peut changer sans prévenir, alors gardez de la marge dans votre emploi du temps.\n\nVotre propre jugement garde le dernier mot.",
+      "cancer": "Cancer, ce jeudi met en lumière le domaine du foyer, de la famille et des racines. La vie à la maison a besoin d’harmonie, et une discussion honnête sur la répartition des tâches allège l’ambiance.\n\nL’opposition de la Lune à Saturne, placée dans votre domaine de la carrière, de la réputation et des objectifs publics, vous demande de respecter une limite ou un engagement avant de vous faire plaisir, tandis que son trigone à Uranus apporte une souplesse bienvenue. Mercure, dans votre secteur de l’amour, du plaisir et de la créativité, voit juste, mais son carré à Jupiter peut pousser à exagérer : vérifiez une affirmation avant de la répéter. Mars, dans votre domaine des échanges, des messages et des petits trajets, est au carré d’Uranus, dans votre secteur du repos, du monde intérieur et de ce que vous gardez pour vous : un projet peut changer sans prévenir, alors gardez de la marge dans votre emploi du temps.\n\nPrenez-le comme une suggestion plutôt qu’une règle.",
+      "lion": "Lion, le dernier croissant de Lune vous invite à apaiser le domaine des échanges, des messages et des petits trajets. Un court échange avec un voisin, un proche ou un collègue dissipe un petit malentendu si vous choisissez des mots bienveillants.\n\nL’opposition de la Lune à Saturne, placée dans votre domaine des voyages, des études et des convictions, vous demande de respecter une limite ou un engagement avant de vous faire plaisir, tandis que son trigone à Uranus apporte une souplesse bienvenue. Mercure, dans votre secteur du foyer, de la famille et des racines, voit juste, mais son carré à Jupiter peut pousser à exagérer : vérifiez une affirmation avant de la répéter. Mars, dans votre domaine de l’argent, des biens et de l’estime de soi, est au carré d’Uranus, dans votre secteur des amis, des groupes et des projets à long terme : un projet peut changer sans prévenir, alors gardez de la marge dans votre emploi du temps.\n\nGardez ce qui résonne et laissez filer le reste.",
+      "vierge": "Vierge, la journée porte surtout sur le domaine de l’argent, des biens et de l’estime de soi. Un achat ou des frais méritent un second regard, car un budget équilibré compte plus aujourd’hui qu’un plaisir rapide.\n\nL’opposition de la Lune à Saturne, placée dans votre domaine de l’argent partagé, de l’intimité et des liens profonds, vous demande de respecter une limite ou un engagement avant de vous faire plaisir, tandis que son trigone à Uranus apporte une souplesse bienvenue. Mercure, dans votre secteur des échanges, des messages et des petits trajets, voit juste, mais son carré à Jupiter peut pousser à exagérer : vérifiez une affirmation avant de la répéter. Mars, dans votre domaine de l’identité, du corps et de l’image que vous donnez, est au carré d’Uranus, dans votre secteur de la carrière, de la réputation et des objectifs publics : un projet peut changer sans prévenir, alors gardez de la marge dans votre emploi du temps.\n\nVoyez cela comme un éclairage, pas comme une prédiction gravée dans le marbre.",
+      "balance": "Balance, la Lune dans votre signe éclaire le domaine de l’identité, du corps et de l’image que vous donnez. Vous avez envie de vous sentir bien dans votre peau, mais une obligation repoussée demande à être réglée avant de vous détendre.\n\nL’opposition de la Lune à Saturne, placée dans votre domaine du couple et des relations en face à face, vous demande de respecter une limite ou un engagement avant de vous faire plaisir, tandis que son trigone à Uranus apporte une souplesse bienvenue. Mercure, dans votre secteur de l’argent, des biens et de l’estime de soi, voit juste, mais son carré à Jupiter peut pousser à exagérer : vérifiez une affirmation avant de la répéter. Mars, dans votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous, est au carré d’Uranus, dans votre secteur des voyages, des études et des convictions : un projet peut changer sans prévenir, alors gardez de la marge dans votre emploi du temps.\n\nVotre propre jugement garde le dernier mot.",
+      "scorpion": "Scorpion, votre attention se porte aujourd’hui sur le domaine du repos, du monde intérieur et de ce que vous gardez pour vous. Vous avez besoin d’une pause tranquille, et un peu de temps seul vous aide à démêler un ressenti encore difficile à nommer.\n\nL’opposition de la Lune à Saturne, placée dans votre domaine du travail quotidien, de la santé et des routines, vous demande de respecter une limite ou un engagement avant de vous faire plaisir, tandis que son trigone à Uranus apporte une souplesse bienvenue. Mercure, dans votre secteur de l’identité, du corps et de l’image que vous donnez, voit juste, mais son carré à Jupiter peut pousser à exagérer : vérifiez une affirmation avant de la répéter. Mars, dans votre domaine des amis, des groupes et des projets à long terme, est au carré d’Uranus, dans votre secteur de l’argent partagé, de l’intimité et des liens profonds : un projet peut changer sans prévenir, alors gardez de la marge dans votre emploi du temps.\n\nPrenez-le comme une suggestion plutôt qu’une règle.",
+      "sagittaire": "Sagittaire, ce jeudi invite à un regard juste sur le domaine des amis, des groupes et des projets à long terme. Amis et groupes offrent une bonne compagnie, et dire clairement ce que vous pouvez donner évite un engagement gênant.\n\nL’opposition de la Lune à Saturne, placée dans votre domaine de l’amour, du plaisir et de la créativité, vous demande de respecter une limite ou un engagement avant de vous faire plaisir, tandis que son trigone à Uranus apporte une souplesse bienvenue. Mercure, dans votre secteur du repos, du monde intérieur et de ce que vous gardez pour vous, voit juste, mais son carré à Jupiter peut pousser à exagérer : vérifiez une affirmation avant de la répéter. Mars, dans votre domaine de la carrière, de la réputation et des objectifs publics, est au carré d’Uranus, dans votre secteur du couple et des relations en face à face : un projet peut changer sans prévenir, alors gardez de la marge dans votre emploi du temps.\n\nGardez ce qui résonne et laissez filer le reste.",
+      "capricorne": "Capricorne, le ciel du jour vous oriente vers le domaine de la carrière, de la réputation et des objectifs publics. Votre image publique compte aujourd’hui, donc un mot diplomate auprès d’un responsable ou d’un client pèse plus que d’habitude.\n\nL’opposition de la Lune à Saturne, placée dans votre domaine du foyer, de la famille et des racines, vous demande de respecter une limite ou un engagement avant de vous faire plaisir, tandis que son trigone à Uranus apporte une souplesse bienvenue. Mercure, dans votre secteur des amis, des groupes et des projets à long terme, voit juste, mais son carré à Jupiter peut pousser à exagérer : vérifiez une affirmation avant de la répéter. Mars, dans votre domaine des voyages, des études et des convictions, est au carré d’Uranus, dans votre secteur du travail quotidien, de la santé et des routines : un projet peut changer sans prévenir, alors gardez de la marge dans votre emploi du temps.\n\nVoyez cela comme un éclairage, pas comme une prédiction gravée dans le marbre.",
+      "verseau": "Verseau, l’histoire centrale de la journée tient au domaine des voyages, des études et des convictions. Un voyage, une formation ou un nouveau point de vue vous attire, et comparer deux avis vous aide à forger le vôtre.\n\nL’opposition de la Lune à Saturne, placée dans votre domaine des échanges, des messages et des petits trajets, vous demande de respecter une limite ou un engagement avant de vous faire plaisir, tandis que son trigone à Uranus apporte une souplesse bienvenue. Mercure, dans votre secteur de la carrière, de la réputation et des objectifs publics, voit juste, mais son carré à Jupiter peut pousser à exagérer : vérifiez une affirmation avant de la répéter. Mars, dans votre domaine de l’argent partagé, de l’intimité et des liens profonds, est au carré d’Uranus, dans votre secteur de l’amour, du plaisir et de la créativité : un projet peut changer sans prévenir, alors gardez de la marge dans votre emploi du temps.\n\nVotre propre jugement garde le dernier mot.",
+      "poissons": "Poissons, ce trois décembre tourne autour du domaine de l’argent partagé, de l’intimité et des liens profonds. L’argent partagé ou un sujet intime revient sur la table, et l’équité des deux côtés garde la discussion sereine.\n\nL’opposition de la Lune à Saturne, placée dans votre domaine de l’argent, des biens et de l’estime de soi, vous demande de respecter une limite ou un engagement avant de vous faire plaisir, tandis que son trigone à Uranus apporte une souplesse bienvenue. Mercure, dans votre secteur des voyages, des études et des convictions, voit juste, mais son carré à Jupiter peut pousser à exagérer : vérifiez une affirmation avant de la répéter. Mars, dans votre domaine du couple et des relations en face à face, est au carré d’Uranus, dans votre secteur du foyer, de la famille et des racines : un projet peut changer sans prévenir, alors gardez de la marge dans votre emploi du temps.\n\nPrenez-le comme une suggestion plutôt qu’une règle."
+    }
+  }
+}
