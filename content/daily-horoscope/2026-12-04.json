@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-04",
+  "sky": {
+    "date": "2026-12-04",
+    "computedAt": "08:00 Europe/Paris",
+    "phase": {
+      "id": "waningCrescent",
+      "illumination": 20,
+      "waxing": false
+    },
+    "bodies": [
+      {
+        "name": "Soleil",
+        "sign": "Sagittaire",
+        "degree": 12,
+        "retrograde": false
+      },
+      {
+        "name": "Lune",
+        "sign": "Balance",
+        "degree": 18,
+        "retrograde": false
+      },
+      {
+        "name": "Mercure",
+        "sign": "Scorpion",
+        "degree": 26,
+        "retrograde": false
+      },
+      {
+        "name": "Vénus",
+        "sign": "Balance",
+        "degree": 29,
+        "retrograde": false
+      },
+      {
+        "name": "Mars",
+        "sign": "Vierge",
+        "degree": 3,
+        "retrograde": false
+      },
+      {
+        "name": "Jupiter",
+        "sign": "Lion",
+        "degree": 26,
+        "retrograde": false
+      },
+      {
+        "name": "Saturne",
+        "sign": "Bélier",
+        "degree": 7,
+        "retrograde": true
+      },
+      {
+        "name": "Uranus",
+        "sign": "Gémeaux",
+        "degree": 3,
+        "retrograde": true
+      },
+      {
+        "name": "Neptune",
+        "sign": "Bélier",
+        "degree": 1,
+        "retrograde": true
+      },
+      {
+        "name": "Pluton",
+        "sign": "Verseau",
+        "degree": 3,
+        "retrograde": false
+      },
+      {
+        "name": "Nœud nord",
+        "sign": "Verseau",
+        "degree": 24,
+        "retrograde": true
+      }
+    ],
+    "ingresses": [
+      {
+        "name": "Vénus",
+        "from": "Balance",
+        "to": "Scorpion"
+      }
+    ],
+    "aspects": [
+      {
+        "a": "Mercure",
+        "b": "Jupiter",
+        "aspect": "square",
+        "orb": 0
+      },
+      {
+        "a": "Mars",
+        "b": "Uranus",
+        "aspect": "square",
+        "orb": 0.2
+      },
+      {
+        "a": "Mercure",
+        "b": "Nœud nord",
+        "aspect": "square",
+        "orb": 2.6
+      },
+      {
+        "a": "Vénus",
+        "b": "Pluton",
+        "aspect": "square",
+        "orb": 3.7
+      }
+    ]
+  },
+  "en": {
+    "summary": "Friday 4 December 2026: the Moon is a waning crescent, about 20% lit, in Libra (around 18°) all day, a good backdrop for diplomacy. Venus leaves Libra and enters Scorpio, where it squares Pluto in Aquarius, so feelings and desires deepen and can turn possessive. Mercury at 26° Scorpio forms an exact square to Jupiter in Leo and squares the North Node: sharp ideas, but a strong temptation to overstate. Mars at 3° Virgo stays in an exact square to Uranus in Gemini, so plans can change suddenly. The Sun is at 12° Sagittarius. Saturn, Uranus and Neptune are retrograde.",
+    "signs": {
+      "belier": "Aries, this Friday's key theme is partnerships and one-to-one relationships. A relationship needs attention, and listening before answering helps both of you feel respected.\n\nVenus enters your sector of shared money, intimacy and deep bonds today, where it squares Pluto: what you value there becomes more intense, so name a need instead of testing someone. Mercury in the same sector squares Jupiter in your area of love, pleasure and creativity exactly, which makes it easy to promise or claim too much; sleep on a big yes. Mars in your domain of daily work, health and routines still squares Uranus in your sector of conversations, messages and short trips, so leave room in your schedule for a last-minute change.\n\nTake what helps you and leave the rest.",
+      "taureau": "Taurus, the Libra Moon draws you towards daily work, health and routines. Work runs better with a tidy plan, and sharing one task with a colleague keeps the end of the week light.\n\nVenus enters your sector of partnerships and one-to-one relationships today, where it squares Pluto: what you value there becomes more intense, so name a need instead of testing someone. Mercury in the same sector squares Jupiter in your area of home, family and private roots exactly, which makes it easy to promise or claim too much; sleep on a big yes. Mars in your domain of love, pleasure and creativity still squares Uranus in your sector of money, possessions and self-worth, so leave room in your schedule for a last-minute change.\n\nRead this as a mood of the day, not a fixed prediction.",
+      "gemeaux": "Gemini, the end of the week puts love, pleasure and creativity first. Creativity and flirting come naturally, provided you enjoy the moment without trying to control the outcome.\n\nVenus enters your sector of daily work, health and routines today, where it squares Pluto: what you value there becomes more intense, so name a need instead of testing someone. Mercury in the same sector squares Jupiter in your area of conversations, messages and short trips exactly, which makes it easy to promise or claim too much; sleep on a big yes. Mars in your domain of home, family and private roots still squares Uranus in your sector of identity, body and first impressions, so leave room in your schedule for a last-minute change.\n\nYou remain the one who decides.",
+      "cancer": "Cancer, Friday shines a light on home, family and private roots. Home is where you recharge today, and a quiet evening with people you trust does more good than another outing.\n\nVenus enters your sector of love, pleasure and creativity today, where it squares Pluto: what you value there becomes more intense, so name a need instead of testing someone. Mercury in the same sector squares Jupiter in your area of money, possessions and self-worth exactly, which makes it easy to promise or claim too much; sleep on a big yes. Mars in your domain of conversations, messages and short trips still squares Uranus in your sector of rest, the inner world and what you keep hidden, so leave room in your schedule for a last-minute change.\n\nUse it as a hint, not a rule.",
+      "lion": "Leo, the fading crescent Moon asks you to settle conversations, messages and short trips. Conversations flow more easily, and a message you have been drafting in your head finally finds the right tone.\n\nVenus enters your sector of home, family and private roots today, where it squares Pluto: what you value there becomes more intense, so name a need instead of testing someone. Mercury in the same sector squares Jupiter in your area of identity, body and first impressions exactly, which makes it easy to promise or claim too much; sleep on a big yes. Mars in your domain of money, possessions and self-worth still squares Uranus in your sector of friends, groups and long-term plans, so leave room in your schedule for a last-minute change.\n\nTake what helps you and leave the rest.",
+      "vierge": "Virgo, today mostly concerns money, possessions and self-worth. Money choices ask for calm, because comparing two options before paying saves you from a regret next week.\n\nVenus enters your sector of conversations, messages and short trips today, where it squares Pluto: what you value there becomes more intense, so name a need instead of testing someone. Mercury in the same sector squares Jupiter in your area of rest, the inner world and what you keep hidden exactly, which makes it easy to promise or claim too much; sleep on a big yes. Mars in your domain of identity, body and first impressions still squares Uranus in your sector of career, reputation and public goals, so leave room in your schedule for a last-minute change.\n\nRead this as a mood of the day, not a fixed prediction.",
+      "balance": "Libra, the Moon in your sign brings identity, body and first impressions to the fore. Your appearance and the way you come across get a small refresh, and a simple gesture of courtesy opens more doors than effort alone.\n\nVenus enters your sector of money, possessions and self-worth today, where it squares Pluto: what you value there becomes more intense, so name a need instead of testing someone. Mercury in the same sector squares Jupiter in your area of friends, groups and long-term plans exactly, which makes it easy to promise or claim too much; sleep on a big yes. Mars in your domain of rest, the inner world and what you keep hidden still squares Uranus in your sector of travel, study and the beliefs that guide you, so leave room in your schedule for a last-minute change.\n\nYou remain the one who decides.",
+      "scorpion": "Scorpio, the day's priority is rest, the inner world and what you keep hidden. Rest and reflection serve you best, and letting a worry sit overnight shows you how small it really is.\n\nVenus enters your sector of identity, body and first impressions today, where it squares Pluto: what you value there becomes more intense, so name a need instead of testing someone. Mercury in the same sector squares Jupiter in your area of career, reputation and public goals exactly, which makes it easy to promise or claim too much; sleep on a big yes. Mars in your domain of friends, groups and long-term plans still squares Uranus in your sector of shared money, intimacy and deep bonds, so leave room in your schedule for a last-minute change.\n\nUse it as a hint, not a rule.",
+      "sagittaire": "Sagittarius, Friday invites a gentle look at friends, groups and long-term plans. Friendship and teamwork carry you, and a shared plan for the weekend comes together without much effort.\n\nVenus enters your sector of rest, the inner world and what you keep hidden today, where it squares Pluto: what you value there becomes more intense, so name a need instead of testing someone. Mercury in the same sector squares Jupiter in your area of travel, study and the beliefs that guide you exactly, which makes it easy to promise or claim too much; sleep on a big yes. Mars in your domain of career, reputation and public goals still squares Uranus in your sector of partnerships and one-to-one relationships, so leave room in your schedule for a last-minute change.\n\nTake what helps you and leave the rest.",
+      "capricorne": "Capricorn, the sky today steers you towards career, reputation and public goals. Your career gets noticed, and polite persistence with a decision-maker works better than pressure.\n\nVenus enters your sector of friends, groups and long-term plans today, where it squares Pluto: what you value there becomes more intense, so name a need instead of testing someone. Mercury in the same sector squares Jupiter in your area of shared money, intimacy and deep bonds exactly, which makes it easy to promise or claim too much; sleep on a big yes. Mars in your domain of travel, study and the beliefs that guide you still squares Uranus in your sector of daily work, health and routines, so leave room in your schedule for a last-minute change.\n\nRead this as a mood of the day, not a fixed prediction.",
+      "verseau": "Aquarius, the heart of the day is travel, study and the beliefs that guide you. Your curiosity wants space, and reading, planning a trip or asking an expert broadens a view that felt narrow.\n\nVenus enters your sector of career, reputation and public goals today, where it squares Pluto: what you value there becomes more intense, so name a need instead of testing someone. Mercury in the same sector squares Jupiter in your area of partnerships and one-to-one relationships exactly, which makes it easy to promise or claim too much; sleep on a big yes. Mars in your domain of shared money, intimacy and deep bonds still squares Uranus in your sector of love, pleasure and creativity, so leave room in your schedule for a last-minute change.\n\nYou remain the one who decides.",
+      "poissons": "Pisces, this fourth of December centres on shared money, intimacy and deep bonds. Intimacy and shared resources come into focus, and a frank but gentle word clears the air.\n\nVenus enters your sector of travel, study and the beliefs that guide you today, where it squares Pluto: what you value there becomes more intense, so name a need instead of testing someone. Mercury in the same sector squares Jupiter in your area of daily work, health and routines exactly, which makes it easy to promise or claim too much; sleep on a big yes. Mars in your domain of partnerships and one-to-one relationships still squares Uranus in your sector of home, family and private roots, so leave room in your schedule for a last-minute change.\n\nUse it as a hint, not a rule."
+    }
+  },
+  "fr": {
+    "summary": "Vendredi 4 décembre 2026 : la Lune est un dernier croissant, éclairée à environ 20 %, en Balance (vers 18°) toute la journée, un bon décor pour la diplomatie. Vénus quitte la Balance et entre en Scorpion, où elle forme un carré à Pluton en Verseau : sentiments et désirs gagnent en profondeur et peuvent devenir possessifs. Mercure à 26° du Scorpion forme un carré exact à Jupiter en Lion et un carré au Nœud nord : idées vives, mais forte tentation d’exagérer. Mars à 3° de la Vierge reste au carré exact d’Uranus en Gémeaux : les projets peuvent changer brusquement. Le Soleil est à 12° du Sagittaire. Saturne, Uranus et Neptune sont rétrogrades.",
+    "signs": {
+      "belier": "Bélier, le thème clé de ce vendredi est le domaine du couple et des relations en face à face. Une relation demande de l’attention, et écouter avant de répondre aide chacun de vous à se sentir respecté.\n\nVénus entre aujourd’hui dans votre secteur de l’argent partagé, de l’intimité et des liens profonds, où elle forme un carré à Pluton : ce qui compte pour vous dans ce domaine devient plus intense, alors exprimez un besoin plutôt que de tester quelqu’un. Mercure, dans ce même secteur, est au carré exact de Jupiter, dans votre domaine de l’amour, du plaisir et de la créativité, ce qui pousse à trop promettre ou trop affirmer : laissez passer une nuit avant un grand oui. Mars, dans votre domaine du travail quotidien, de la santé et des routines, reste au carré d’Uranus, dans votre secteur des échanges, des messages et des petits trajets : gardez de la place dans votre agenda pour un changement de dernière minute.\n\nPrenez ce qui vous aide et laissez le reste.",
+      "taureau": "Taureau, la Lune en Balance vous attire vers le domaine du travail quotidien, de la santé et des routines. Le travail avance mieux avec un plan clair, et partager une tâche avec un collègue allège la fin de semaine.\n\nVénus entre aujourd’hui dans votre secteur du couple et des relations en face à face, où elle forme un carré à Pluton : ce qui compte pour vous dans ce domaine devient plus intense, alors exprimez un besoin plutôt que de tester quelqu’un. Mercure, dans ce même secteur, est au carré exact de Jupiter, dans votre domaine du foyer, de la famille et des racines, ce qui pousse à trop promettre ou trop affirmer : laissez passer une nuit avant un grand oui. Mars, dans votre domaine de l’amour, du plaisir et de la créativité, reste au carré d’Uranus, dans votre secteur de l’argent, des biens et de l’estime de soi : gardez de la place dans votre agenda pour un changement de dernière minute.\n\nLisez cela comme une ambiance du jour, pas comme une prédiction figée.",
+      "gemeaux": "Gémeaux, la fin de semaine place en premier le domaine de l’amour, du plaisir et de la créativité. La créativité et la séduction viennent naturellement, à condition de profiter du moment sans vouloir en contrôler l’issue.\n\nVénus entre aujourd’hui dans votre secteur du travail quotidien, de la santé et des routines, où elle forme un carré à Pluton : ce qui compte pour vous dans ce domaine devient plus intense, alors exprimez un besoin plutôt que de tester quelqu’un. Mercure, dans ce même secteur, est au carré exact de Jupiter, dans votre domaine des échanges, des messages et des petits trajets, ce qui pousse à trop promettre ou trop affirmer : laissez passer une nuit avant un grand oui. Mars, dans votre domaine du foyer, de la famille et des racines, reste au carré d’Uranus, dans votre secteur de l’identité, du corps et de l’image que vous donnez : gardez de la place dans votre agenda pour un changement de dernière minute.\n\nC’est vous qui décidez, au final.",
+      "cancer": "Cancer, ce vendredi éclaire le domaine du foyer, de la famille et des racines. La maison est l’endroit où vous rechargez vos batteries aujourd’hui, et une soirée calme avec des proches de confiance vous fait plus de bien qu’une sortie de plus.\n\nVénus entre aujourd’hui dans votre secteur de l’amour, du plaisir et de la créativité, où elle forme un carré à Pluton : ce qui compte pour vous dans ce domaine devient plus intense, alors exprimez un besoin plutôt que de tester quelqu’un. Mercure, dans ce même secteur, est au carré exact de Jupiter, dans votre domaine de l’argent, des biens et de l’estime de soi, ce qui pousse à trop promettre ou trop affirmer : laissez passer une nuit avant un grand oui. Mars, dans votre domaine des échanges, des messages et des petits trajets, reste au carré d’Uranus, dans votre secteur du repos, du monde intérieur et de ce que vous gardez pour vous : gardez de la place dans votre agenda pour un changement de dernière minute.\n\nServez-vous-en comme d’un indice, pas d’une règle.",
+      "lion": "Lion, le dernier croissant de Lune vous demande d’apaiser le domaine des échanges, des messages et des petits trajets. Les conversations coulent plus facilement, et un message que vous rédigez dans votre tête depuis des jours trouve enfin le bon ton.\n\nVénus entre aujourd’hui dans votre secteur du foyer, de la famille et des racines, où elle forme un carré à Pluton : ce qui compte pour vous dans ce domaine devient plus intense, alors exprimez un besoin plutôt que de tester quelqu’un. Mercure, dans ce même secteur, est au carré exact de Jupiter, dans votre domaine de l’identité, du corps et de l’image que vous donnez, ce qui pousse à trop promettre ou trop affirmer : laissez passer une nuit avant un grand oui. Mars, dans votre domaine de l’argent, des biens et de l’estime de soi, reste au carré d’Uranus, dans votre secteur des amis, des groupes et des projets à long terme : gardez de la place dans votre agenda pour un changement de dernière minute.\n\nPrenez ce qui vous aide et laissez le reste.",
+      "vierge": "Vierge, la journée concerne surtout le domaine de l’argent, des biens et de l’estime de soi. Les choix d’argent demandent du calme, car comparer deux options avant de payer vous évite un regret la semaine prochaine.\n\nVénus entre aujourd’hui dans votre secteur des échanges, des messages et des petits trajets, où elle forme un carré à Pluton : ce qui compte pour vous dans ce domaine devient plus intense, alors exprimez un besoin plutôt que de tester quelqu’un. Mercure, dans ce même secteur, est au carré exact de Jupiter, dans votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous, ce qui pousse à trop promettre ou trop affirmer : laissez passer une nuit avant un grand oui. Mars, dans votre domaine de l’identité, du corps et de l’image que vous donnez, reste au carré d’Uranus, dans votre secteur de la carrière, de la réputation et des objectifs publics : gardez de la place dans votre agenda pour un changement de dernière minute.\n\nLisez cela comme une ambiance du jour, pas comme une prédiction figée.",
+      "balance": "Balance, la Lune dans votre signe met en avant le domaine de l’identité, du corps et de l’image que vous donnez. Votre apparence et votre manière de vous présenter gagnent un petit coup de neuf, et un simple geste de courtoisie ouvre plus de portes que l’effort seul.\n\nVénus entre aujourd’hui dans votre secteur de l’argent, des biens et de l’estime de soi, où elle forme un carré à Pluton : ce qui compte pour vous dans ce domaine devient plus intense, alors exprimez un besoin plutôt que de tester quelqu’un. Mercure, dans ce même secteur, est au carré exact de Jupiter, dans votre domaine des amis, des groupes et des projets à long terme, ce qui pousse à trop promettre ou trop affirmer : laissez passer une nuit avant un grand oui. Mars, dans votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous, reste au carré d’Uranus, dans votre secteur des voyages, des études et des convictions : gardez de la place dans votre agenda pour un changement de dernière minute.\n\nC’est vous qui décidez, au final.",
+      "scorpion": "Scorpion, la priorité du jour est le domaine du repos, du monde intérieur et de ce que vous gardez pour vous. Le repos et la réflexion vous servent le mieux, et laisser reposer une inquiétude jusqu’au lendemain montre à quel point elle est petite.\n\nVénus entre aujourd’hui dans votre secteur de l’identité, du corps et de l’image que vous donnez, où elle forme un carré à Pluton : ce qui compte pour vous dans ce domaine devient plus intense, alors exprimez un besoin plutôt que de tester quelqu’un. Mercure, dans ce même secteur, est au carré exact de Jupiter, dans votre domaine de la carrière, de la réputation et des objectifs publics, ce qui pousse à trop promettre ou trop affirmer : laissez passer une nuit avant un grand oui. Mars, dans votre domaine des amis, des groupes et des projets à long terme, reste au carré d’Uranus, dans votre secteur de l’argent partagé, de l’intimité et des liens profonds : gardez de la place dans votre agenda pour un changement de dernière minute.\n\nServez-vous-en comme d’un indice, pas d’une règle.",
+      "sagittaire": "Sagittaire, ce vendredi invite à un regard doux sur le domaine des amis, des groupes et des projets à long terme. L’amitié et le travail d’équipe vous portent, et un projet commun pour le week-end se met en place sans grand effort.\n\nVénus entre aujourd’hui dans votre secteur du repos, du monde intérieur et de ce que vous gardez pour vous, où elle forme un carré à Pluton : ce qui compte pour vous dans ce domaine devient plus intense, alors exprimez un besoin plutôt que de tester quelqu’un. Mercure, dans ce même secteur, est au carré exact de Jupiter, dans votre domaine des voyages, des études et des convictions, ce qui pousse à trop promettre ou trop affirmer : laissez passer une nuit avant un grand oui. Mars, dans votre domaine de la carrière, de la réputation et des objectifs publics, reste au carré d’Uranus, dans votre secteur du couple et des relations en face à face : gardez de la place dans votre agenda pour un changement de dernière minute.\n\nPrenez ce qui vous aide et laissez le reste.",
+      "capricorne": "Capricorne, le ciel du jour vous oriente vers le domaine de la carrière, de la réputation et des objectifs publics. Votre carrière se fait remarquer, et une persévérance polie auprès d’un décideur fonctionne mieux que la pression.\n\nVénus entre aujourd’hui dans votre secteur des amis, des groupes et des projets à long terme, où elle forme un carré à Pluton : ce qui compte pour vous dans ce domaine devient plus intense, alors exprimez un besoin plutôt que de tester quelqu’un. Mercure, dans ce même secteur, est au carré exact de Jupiter, dans votre domaine de l’argent partagé, de l’intimité et des liens profonds, ce qui pousse à trop promettre ou trop affirmer : laissez passer une nuit avant un grand oui. Mars, dans votre domaine des voyages, des études et des convictions, reste au carré d’Uranus, dans votre secteur du travail quotidien, de la santé et des routines : gardez de la place dans votre agenda pour un changement de dernière minute.\n\nLisez cela comme une ambiance du jour, pas comme une prédiction figée.",
+      "verseau": "Verseau, le cœur de la journée est le domaine des voyages, des études et des convictions. Votre curiosité réclame de l’espace, et lire, préparer un voyage ou consulter quelqu’un de compétent élargit une vision devenue étroite.\n\nVénus entre aujourd’hui dans votre secteur de la carrière, de la réputation et des objectifs publics, où elle forme un carré à Pluton : ce qui compte pour vous dans ce domaine devient plus intense, alors exprimez un besoin plutôt que de tester quelqu’un. Mercure, dans ce même secteur, est au carré exact de Jupiter, dans votre domaine du couple et des relations en face à face, ce qui pousse à trop promettre ou trop affirmer : laissez passer une nuit avant un grand oui. Mars, dans votre domaine de l’argent partagé, de l’intimité et des liens profonds, reste au carré d’Uranus, dans votre secteur de l’amour, du plaisir et de la créativité : gardez de la place dans votre agenda pour un changement de dernière minute.\n\nC’est vous qui décidez, au final.",
+      "poissons": "Poissons, ce quatre décembre se concentre sur le domaine de l’argent partagé, de l’intimité et des liens profonds. L’intimité et les ressources partagées passent au premier plan, et un mot franc mais doux assainit l’ambiance.\n\nVénus entre aujourd’hui dans votre secteur des voyages, des études et des convictions, où elle forme un carré à Pluton : ce qui compte pour vous dans ce domaine devient plus intense, alors exprimez un besoin plutôt que de tester quelqu’un. Mercure, dans ce même secteur, est au carré exact de Jupiter, dans votre domaine du travail quotidien, de la santé et des routines, ce qui pousse à trop promettre ou trop affirmer : laissez passer une nuit avant un grand oui. Mars, dans votre domaine du couple et des relations en face à face, reste au carré d’Uranus, dans votre secteur du foyer, de la famille et des racines : gardez de la place dans votre agenda pour un changement de dernière minute.\n\nServez-vous-en comme d’un indice, pas d’une règle."
+    }
+  }
+}
