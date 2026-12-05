@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-05",
+  "sky": {
+    "date": "2026-12-05",
+    "computedAt": "08:00 Europe/Paris",
+    "phase": {
+      "id": "waningCrescent",
+      "illumination": 13,
+      "waxing": false
+    },
+    "bodies": [
+      {
+        "name": "Soleil",
+        "sign": "Sagittaire",
+        "degree": 13,
+        "retrograde": false
+      },
+      {
+        "name": "Lune",
+        "sign": "Scorpion",
+        "degree": 1,
+        "retrograde": false
+      },
+      {
+        "name": "Mercure",
+        "sign": "Scorpion",
+        "degree": 28,
+        "retrograde": false
+      },
+      {
+        "name": "Vénus",
+        "sign": "Scorpion",
+        "degree": 0,
+        "retrograde": false
+      },
+      {
+        "name": "Mars",
+        "sign": "Vierge",
+        "degree": 3,
+        "retrograde": false
+      },
+      {
+        "name": "Jupiter",
+        "sign": "Lion",
+        "degree": 26,
+        "retrograde": false
+      },
+      {
+        "name": "Saturne",
+        "sign": "Bélier",
+        "degree": 7,
+        "retrograde": true
+      },
+      {
+        "name": "Uranus",
+        "sign": "Gémeaux",
+        "degree": 3,
+        "retrograde": true
+      },
+      {
+        "name": "Neptune",
+        "sign": "Bélier",
+        "degree": 1,
+        "retrograde": true
+      },
+      {
+        "name": "Pluton",
+        "sign": "Verseau",
+        "degree": 3,
+        "retrograde": false
+      },
+      {
+        "name": "Nœud nord",
+        "sign": "Verseau",
+        "degree": 24,
+        "retrograde": true
+      }
+    ],
+    "ingresses": [
+      {
+        "name": "Lune",
+        "from": "Balance",
+        "to": "Scorpion"
+      }
+    ],
+    "aspects": [
+      {
+        "a": "Mars",
+        "b": "Uranus",
+        "aspect": "square",
+        "orb": 0.2
+      },
+      {
+        "a": "Lune",
+        "b": "Vénus",
+        "aspect": "conjunction",
+        "orb": 0.6
+      },
+      {
+        "a": "Mercure",
+        "b": "Jupiter",
+        "aspect": "square",
+        "orb": 1.5
+      },
+      {
+        "a": "Lune",
+        "b": "Mars",
+        "aspect": "sextile",
+        "orb": 2.2
+      },
+      {
+        "a": "Lune",
+        "b": "Pluton",
+        "aspect": "square",
+        "orb": 2.4
+      },
+      {
+        "a": "Vénus",
+        "b": "Mars",
+        "aspect": "sextile",
+        "orb": 2.9
+      },
+      {
+        "a": "Vénus",
+        "b": "Pluton",
+        "aspect": "square",
+        "orb": 3
+      },
+      {
+        "a": "Mercure",
+        "b": "Neptune",
+        "aspect": "trine",
+        "orb": 3.2
+      },
+      {
+        "a": "Mercure",
+        "b": "Uranus",
+        "aspect": "opposition",
+        "orb": 4.9
+      }
+    ]
+  },
+  "en": {
+    "summary": "Saturday 5 December 2026: the Moon leaves Libra in the early hours and enters Scorpio, a waning crescent only about 13% lit. It joins Venus at the very start of Scorpio, sextiles Mars in Virgo and squares Pluto in Aquarius, so emotions run deep and loyal, with a risk of jealousy. Mercury at 28° Scorpio still squares Jupiter in Leo, inviting overstatement, but trines Neptune in Aries, which helps intuition. Mars at 3° Virgo remains in an exact square to Uranus in Gemini, so expect sudden changes of plan. The Sun is at 13° Sagittarius. Saturn, Uranus and Neptune are retrograde.",
+    "signs": {
+      "belier": "Aries, this Saturday's key theme is shared money, intimacy and deep bonds. Trust, money you share and emotional ties come up, and a calm talk about who gives what settles a lingering doubt.\n\nThe Moon meets Venus in that same sector and squares Pluto, so affection is sincere but can feel intense; say what you need instead of waiting for someone to guess. Mercury there still squares Jupiter in your area of love, pleasure and creativity, which tempts you to promise too much, while its trine to Neptune in your sector of identity, body and first impressions makes your intuition a good guide. Mars in your domain of daily work, health and routines stays square to Uranus in your sector of conversations, messages and short trips, so keep part of the day free for the unexpected.\n\nTake what helps you and leave the rest.",
+      "taureau": "Taurus, the Scorpio Moon draws you towards partnerships and one-to-one relationships. Partnerships ask for honesty, and telling someone what you truly expect from them builds more trust than staying polite.\n\nThe Moon meets Venus in that same sector and squares Pluto, so affection is sincere but can feel intense; say what you need instead of waiting for someone to guess. Mercury there still squares Jupiter in your area of home, family and private roots, which tempts you to promise too much, while its trine to Neptune in your sector of rest, the inner world and what you keep hidden makes your intuition a good guide. Mars in your domain of love, pleasure and creativity stays square to Uranus in your sector of money, possessions and self-worth, so keep part of the day free for the unexpected.\n\nRead this as a mood of the day, not a fixed prediction.",
+      "gemeaux": "Gemini, the weekend opens with daily work, health and routines in the spotlight. Daily routines and health habits want a reset, and one small change, like an earlier night, makes a visible difference.\n\nThe Moon meets Venus in that same sector and squares Pluto, so affection is sincere but can feel intense; say what you need instead of waiting for someone to guess. Mercury there still squares Jupiter in your area of conversations, messages and short trips, which tempts you to promise too much, while its trine to Neptune in your sector of friends, groups and long-term plans makes your intuition a good guide. Mars in your domain of home, family and private roots stays square to Uranus in your sector of identity, body and first impressions, so keep part of the day free for the unexpected.\n\nYou remain the one who decides.",
+      "cancer": "Cancer, Saturday puts the accent on love, pleasure and creativity. Pleasure and romance get deeper colours, and a shared hobby or a long talk brings you closer than grand gestures.\n\nThe Moon meets Venus in that same sector and squares Pluto, so affection is sincere but can feel intense; say what you need instead of waiting for someone to guess. Mercury there still squares Jupiter in your area of money, possessions and self-worth, which tempts you to promise too much, while its trine to Neptune in your sector of career, reputation and public goals makes your intuition a good guide. Mars in your domain of conversations, messages and short trips stays square to Uranus in your sector of rest, the inner world and what you keep hidden, so keep part of the day free for the unexpected.\n\nUse it as a hint, not a rule.",
+      "lion": "Leo, the thin waning Moon asks you to look honestly at home, family and private roots. Family matters and the comfort of home pull at you, and a slow Saturday morning restores more than a busy plan.\n\nThe Moon meets Venus in that same sector and squares Pluto, so affection is sincere but can feel intense; say what you need instead of waiting for someone to guess. Mercury there still squares Jupiter in your area of identity, body and first impressions, which tempts you to promise too much, while its trine to Neptune in your sector of travel, study and the beliefs that guide you makes your intuition a good guide. Mars in your domain of money, possessions and self-worth stays square to Uranus in your sector of friends, groups and long-term plans, so keep part of the day free for the unexpected.\n\nTake what helps you and leave the rest.",
+      "vierge": "Virgo, today mostly revolves around conversations, messages and short trips. A short exchange carries more weight than it seems, and saying exactly what you mean spares you a long misunderstanding.\n\nThe Moon meets Venus in that same sector and squares Pluto, so affection is sincere but can feel intense; say what you need instead of waiting for someone to guess. Mercury there still squares Jupiter in your area of rest, the inner world and what you keep hidden, which tempts you to promise too much, while its trine to Neptune in your sector of shared money, intimacy and deep bonds makes your intuition a good guide. Mars in your domain of identity, body and first impressions stays square to Uranus in your sector of career, reputation and public goals, so keep part of the day free for the unexpected.\n\nRead this as a mood of the day, not a fixed prediction.",
+      "balance": "Libra, the sky this Saturday points you towards money, possessions and self-worth. Spending and self-worth are linked today, so ask yourself whether a purchase meets a real need before you tap pay.\n\nThe Moon meets Venus in that same sector and squares Pluto, so affection is sincere but can feel intense; say what you need instead of waiting for someone to guess. Mercury there still squares Jupiter in your area of friends, groups and long-term plans, which tempts you to promise too much, while its trine to Neptune in your sector of partnerships and one-to-one relationships makes your intuition a good guide. Mars in your domain of rest, the inner world and what you keep hidden stays square to Uranus in your sector of travel, study and the beliefs that guide you, so keep part of the day free for the unexpected.\n\nYou remain the one who decides.",
+      "scorpion": "Scorpio, the Moon enters your sign and brings identity, body and first impressions to the fore. You feel more magnetic than usual, and choosing one clear intention for the weekend keeps that energy from scattering.\n\nThe Moon meets Venus in that same sector and squares Pluto, so affection is sincere but can feel intense; say what you need instead of waiting for someone to guess. Mercury there still squares Jupiter in your area of career, reputation and public goals, which tempts you to promise too much, while its trine to Neptune in your sector of daily work, health and routines makes your intuition a good guide. Mars in your domain of friends, groups and long-term plans stays square to Uranus in your sector of shared money, intimacy and deep bonds, so keep part of the day free for the unexpected.\n\nUse it as a hint, not a rule.",
+      "sagittaire": "Sagittarius, the day's priority is rest, the inner world and what you keep hidden. Your inner world needs care, and writing down a dream or a worry helps you see it more clearly by evening.\n\nThe Moon meets Venus in that same sector and squares Pluto, so affection is sincere but can feel intense; say what you need instead of waiting for someone to guess. Mercury there still squares Jupiter in your area of travel, study and the beliefs that guide you, which tempts you to promise too much, while its trine to Neptune in your sector of love, pleasure and creativity makes your intuition a good guide. Mars in your domain of career, reputation and public goals stays square to Uranus in your sector of partnerships and one-to-one relationships, so keep part of the day free for the unexpected.\n\nTake what helps you and leave the rest.",
+      "capricorne": "Capricorn, Saturday invites a deeper look at friends, groups and long-term plans. Friends and groups bring strong emotions, and choosing the people who really support you is wiser than pleasing everyone.\n\nThe Moon meets Venus in that same sector and squares Pluto, so affection is sincere but can feel intense; say what you need instead of waiting for someone to guess. Mercury there still squares Jupiter in your area of shared money, intimacy and deep bonds, which tempts you to promise too much, while its trine to Neptune in your sector of home, family and private roots makes your intuition a good guide. Mars in your domain of travel, study and the beliefs that guide you stays square to Uranus in your sector of daily work, health and routines, so keep part of the day free for the unexpected.\n\nRead this as a mood of the day, not a fixed prediction.",
+      "verseau": "Aquarius, the heart of the day is career, reputation and public goals. Your ambitions get serious, and using a quiet Saturday to sketch your next professional step pays off on Monday.\n\nThe Moon meets Venus in that same sector and squares Pluto, so affection is sincere but can feel intense; say what you need instead of waiting for someone to guess. Mercury there still squares Jupiter in your area of partnerships and one-to-one relationships, which tempts you to promise too much, while its trine to Neptune in your sector of conversations, messages and short trips makes your intuition a good guide. Mars in your domain of shared money, intimacy and deep bonds stays square to Uranus in your sector of love, pleasure and creativity, so keep part of the day free for the unexpected.\n\nYou remain the one who decides.",
+      "poissons": "Pisces, this fifth of December centres on travel, study and the beliefs that guide you. Your mind looks beyond the usual, and a book, a course or a conversation with someone from another background feeds it.\n\nThe Moon meets Venus in that same sector and squares Pluto, so affection is sincere but can feel intense; say what you need instead of waiting for someone to guess. Mercury there still squares Jupiter in your area of daily work, health and routines, which tempts you to promise too much, while its trine to Neptune in your sector of money, possessions and self-worth makes your intuition a good guide. Mars in your domain of partnerships and one-to-one relationships stays square to Uranus in your sector of home, family and private roots, so keep part of the day free for the unexpected.\n\nUse it as a hint, not a rule."
+    }
+  },
+  "fr": {
+    "summary": "Samedi 5 décembre 2026 : la Lune quitte la Balance au petit matin et entre en Scorpion, en dernier croissant éclairé à environ 13 % seulement. Elle rejoint Vénus au tout début du Scorpion, forme un sextile à Mars en Vierge et un carré à Pluton en Verseau : les émotions sont profondes et fidèles, avec un risque de jalousie. Mercure à 28° du Scorpion reste au carré de Jupiter en Lion, ce qui pousse à exagérer, mais forme un trigone à Neptune en Bélier, qui aide l’intuition. Mars à 3° de la Vierge reste au carré exact d’Uranus en Gémeaux : attendez-vous à des changements de programme soudains. Le Soleil est à 13° du Sagittaire. Saturne, Uranus et Neptune sont rétrogrades.",
+    "signs": {
+      "belier": "Bélier, le thème clé de ce samedi est le domaine de l’argent partagé, de l’intimité et des liens profonds. La confiance, l’argent partagé et les liens affectifs remontent, et une discussion calme sur qui donne quoi dissipe un doute persistant.\n\nLa Lune y rejoint Vénus et forme un carré à Pluton : l’affection est sincère mais peut sembler intense, alors dites ce dont vous avez besoin au lieu d’attendre qu’on le devine. Mercure, dans ce même secteur, reste au carré de Jupiter, dans votre domaine de l’amour, du plaisir et de la créativité, ce qui pousse à trop promettre, tandis que son trigone à Neptune, dans votre secteur de l’identité, du corps et de l’image que vous donnez, fait de votre intuition un bon guide. Mars, dans votre domaine du travail quotidien, de la santé et des routines, reste au carré d’Uranus, dans votre secteur des échanges, des messages et des petits trajets : gardez une partie de la journée libre pour l’imprévu.\n\nPrenez ce qui vous aide et laissez le reste.",
+      "taureau": "Taureau, la Lune en Scorpion vous attire vers le domaine du couple et des relations en face à face. Les relations de couple et d’association demandent de l’honnêteté, et dire ce que vous attendez vraiment de l’autre crée plus de confiance que la simple politesse.\n\nLa Lune y rejoint Vénus et forme un carré à Pluton : l’affection est sincère mais peut sembler intense, alors dites ce dont vous avez besoin au lieu d’attendre qu’on le devine. Mercure, dans ce même secteur, reste au carré de Jupiter, dans votre domaine du foyer, de la famille et des racines, ce qui pousse à trop promettre, tandis que son trigone à Neptune, dans votre secteur du repos, du monde intérieur et de ce que vous gardez pour vous, fait de votre intuition un bon guide. Mars, dans votre domaine de l’amour, du plaisir et de la créativité, reste au carré d’Uranus, dans votre secteur de l’argent, des biens et de l’estime de soi : gardez une partie de la journée libre pour l’imprévu.\n\nLisez cela comme une ambiance du jour, pas comme une prédiction figée.",
+      "gemeaux": "Gémeaux, le week-end s’ouvre avec le domaine du travail quotidien, de la santé et des routines sous les projecteurs. Les routines et les habitudes de santé demandent un nouveau départ, et un petit changement, comme vous coucher plus tôt, fait une vraie différence.\n\nLa Lune y rejoint Vénus et forme un carré à Pluton : l’affection est sincère mais peut sembler intense, alors dites ce dont vous avez besoin au lieu d’attendre qu’on le devine. Mercure, dans ce même secteur, reste au carré de Jupiter, dans votre domaine des échanges, des messages et des petits trajets, ce qui pousse à trop promettre, tandis que son trigone à Neptune, dans votre secteur des amis, des groupes et des projets à long terme, fait de votre intuition un bon guide. Mars, dans votre domaine du foyer, de la famille et des racines, reste au carré d’Uranus, dans votre secteur de l’identité, du corps et de l’image que vous donnez : gardez une partie de la journée libre pour l’imprévu.\n\nC’est vous qui décidez, au final.",
+      "cancer": "Cancer, ce samedi met l’accent sur le domaine de l’amour, du plaisir et de la créativité. Le plaisir et la romance prennent des couleurs plus profondes, et un loisir partagé ou une longue discussion rapproche plus que les grands gestes.\n\nLa Lune y rejoint Vénus et forme un carré à Pluton : l’affection est sincère mais peut sembler intense, alors dites ce dont vous avez besoin au lieu d’attendre qu’on le devine. Mercure, dans ce même secteur, reste au carré de Jupiter, dans votre domaine de l’argent, des biens et de l’estime de soi, ce qui pousse à trop promettre, tandis que son trigone à Neptune, dans votre secteur de la carrière, de la réputation et des objectifs publics, fait de votre intuition un bon guide. Mars, dans votre domaine des échanges, des messages et des petits trajets, reste au carré d’Uranus, dans votre secteur du repos, du monde intérieur et de ce que vous gardez pour vous : gardez une partie de la journée libre pour l’imprévu.\n\nServez-vous-en comme d’un indice, pas d’une règle.",
+      "lion": "Lion, le fin croissant de Lune vous demande de regarder honnêtement le domaine du foyer, de la famille et des racines. Les affaires de famille et le confort du foyer vous attirent, et une matinée de samedi lente vous ressource plus qu’un programme chargé.\n\nLa Lune y rejoint Vénus et forme un carré à Pluton : l’affection est sincère mais peut sembler intense, alors dites ce dont vous avez besoin au lieu d’attendre qu’on le devine. Mercure, dans ce même secteur, reste au carré de Jupiter, dans votre domaine de l’identité, du corps et de l’image que vous donnez, ce qui pousse à trop promettre, tandis que son trigone à Neptune, dans votre secteur des voyages, des études et des convictions, fait de votre intuition un bon guide. Mars, dans votre domaine de l’argent, des biens et de l’estime de soi, reste au carré d’Uranus, dans votre secteur des amis, des groupes et des projets à long terme : gardez une partie de la journée libre pour l’imprévu.\n\nPrenez ce qui vous aide et laissez le reste.",
+      "vierge": "Vierge, la journée tourne surtout autour du domaine des échanges, des messages et des petits trajets. Un échange bref pèse plus lourd qu’il n’y paraît, et dire exactement ce que vous pensez vous épargne un long malentendu.\n\nLa Lune y rejoint Vénus et forme un carré à Pluton : l’affection est sincère mais peut sembler intense, alors dites ce dont vous avez besoin au lieu d’attendre qu’on le devine. Mercure, dans ce même secteur, reste au carré de Jupiter, dans votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous, ce qui pousse à trop promettre, tandis que son trigone à Neptune, dans votre secteur de l’argent partagé, de l’intimité et des liens profonds, fait de votre intuition un bon guide. Mars, dans votre domaine de l’identité, du corps et de l’image que vous donnez, reste au carré d’Uranus, dans votre secteur de la carrière, de la réputation et des objectifs publics : gardez une partie de la journée libre pour l’imprévu.\n\nLisez cela comme une ambiance du jour, pas comme une prédiction figée.",
+      "balance": "Balance, le ciel de ce samedi vous oriente vers le domaine de l’argent, des biens et de l’estime de soi. Dépenses et estime de soi sont liées aujourd’hui : demandez-vous si un achat répond à un vrai besoin avant de payer.\n\nLa Lune y rejoint Vénus et forme un carré à Pluton : l’affection est sincère mais peut sembler intense, alors dites ce dont vous avez besoin au lieu d’attendre qu’on le devine. Mercure, dans ce même secteur, reste au carré de Jupiter, dans votre domaine des amis, des groupes et des projets à long terme, ce qui pousse à trop promettre, tandis que son trigone à Neptune, dans votre secteur du couple et des relations en face à face, fait de votre intuition un bon guide. Mars, dans votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous, reste au carré d’Uranus, dans votre secteur des voyages, des études et des convictions : gardez une partie de la journée libre pour l’imprévu.\n\nC’est vous qui décidez, au final.",
+      "scorpion": "Scorpion, la Lune entre dans votre signe et met en avant le domaine de l’identité, du corps et de l’image que vous donnez. Vous dégagez plus de magnétisme que d’habitude, et choisir une intention claire pour le week-end empêche cette énergie de se disperser.\n\nLa Lune y rejoint Vénus et forme un carré à Pluton : l’affection est sincère mais peut sembler intense, alors dites ce dont vous avez besoin au lieu d’attendre qu’on le devine. Mercure, dans ce même secteur, reste au carré de Jupiter, dans votre domaine de la carrière, de la réputation et des objectifs publics, ce qui pousse à trop promettre, tandis que son trigone à Neptune, dans votre secteur du travail quotidien, de la santé et des routines, fait de votre intuition un bon guide. Mars, dans votre domaine des amis, des groupes et des projets à long terme, reste au carré d’Uranus, dans votre secteur de l’argent partagé, de l’intimité et des liens profonds : gardez une partie de la journée libre pour l’imprévu.\n\nServez-vous-en comme d’un indice, pas d’une règle.",
+      "sagittaire": "Sagittaire, la priorité du jour est le domaine du repos, du monde intérieur et de ce que vous gardez pour vous. Votre monde intérieur a besoin de soin, et noter un rêve ou une inquiétude vous aide à y voir plus clair d’ici le soir.\n\nLa Lune y rejoint Vénus et forme un carré à Pluton : l’affection est sincère mais peut sembler intense, alors dites ce dont vous avez besoin au lieu d’attendre qu’on le devine. Mercure, dans ce même secteur, reste au carré de Jupiter, dans votre domaine des voyages, des études et des convictions, ce qui pousse à trop promettre, tandis que son trigone à Neptune, dans votre secteur de l’amour, du plaisir et de la créativité, fait de votre intuition un bon guide. Mars, dans votre domaine de la carrière, de la réputation et des objectifs publics, reste au carré d’Uranus, dans votre secteur du couple et des relations en face à face : gardez une partie de la journée libre pour l’imprévu.\n\nPrenez ce qui vous aide et laissez le reste.",
+      "capricorne": "Capricorne, ce samedi invite à un regard plus profond sur le domaine des amis, des groupes et des projets à long terme. Les amis et les groupes suscitent des émotions fortes, et choisir les personnes qui vous soutiennent vraiment vaut mieux que vouloir plaire à tous.\n\nLa Lune y rejoint Vénus et forme un carré à Pluton : l’affection est sincère mais peut sembler intense, alors dites ce dont vous avez besoin au lieu d’attendre qu’on le devine. Mercure, dans ce même secteur, reste au carré de Jupiter, dans votre domaine de l’argent partagé, de l’intimité et des liens profonds, ce qui pousse à trop promettre, tandis que son trigone à Neptune, dans votre secteur du foyer, de la famille et des racines, fait de votre intuition un bon guide. Mars, dans votre domaine des voyages, des études et des convictions, reste au carré d’Uranus, dans votre secteur du travail quotidien, de la santé et des routines : gardez une partie de la journée libre pour l’imprévu.\n\nLisez cela comme une ambiance du jour, pas comme une prédiction figée.",
+      "verseau": "Verseau, le cœur de la journée est le domaine de la carrière, de la réputation et des objectifs publics. Vos ambitions deviennent sérieuses, et profiter d’un samedi calme pour esquisser votre prochaine étape professionnelle paiera dès lundi.\n\nLa Lune y rejoint Vénus et forme un carré à Pluton : l’affection est sincère mais peut sembler intense, alors dites ce dont vous avez besoin au lieu d’attendre qu’on le devine. Mercure, dans ce même secteur, reste au carré de Jupiter, dans votre domaine du couple et des relations en face à face, ce qui pousse à trop promettre, tandis que son trigone à Neptune, dans votre secteur des échanges, des messages et des petits trajets, fait de votre intuition un bon guide. Mars, dans votre domaine de l’argent partagé, de l’intimité et des liens profonds, reste au carré d’Uranus, dans votre secteur de l’amour, du plaisir et de la créativité : gardez une partie de la journée libre pour l’imprévu.\n\nC’est vous qui décidez, au final.",
+      "poissons": "Poissons, ce cinq décembre se concentre sur le domaine des voyages, des études et des convictions. Votre esprit regarde au-delà de l’habituel, et un livre, une formation ou une conversation avec quelqu’un d’un autre horizon le nourrit.\n\nLa Lune y rejoint Vénus et forme un carré à Pluton : l’affection est sincère mais peut sembler intense, alors dites ce dont vous avez besoin au lieu d’attendre qu’on le devine. Mercure, dans ce même secteur, reste au carré de Jupiter, dans votre domaine du travail quotidien, de la santé et des routines, ce qui pousse à trop promettre, tandis que son trigone à Neptune, dans votre secteur de l’argent, des biens et de l’estime de soi, fait de votre intuition un bon guide. Mars, dans votre domaine du couple et des relations en face à face, reste au carré d’Uranus, dans votre secteur du foyer, de la famille et des racines : gardez une partie de la journée libre pour l’imprévu.\n\nServez-vous-en comme d’un indice, pas d’une règle."
+    }
+  }
+}
