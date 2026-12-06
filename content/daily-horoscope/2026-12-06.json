@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-06",
+  "sky": {
+    "date": "2026-12-06",
+    "computedAt": "08:00 Europe/Paris",
+    "phase": {
+      "id": "waningCrescent",
+      "illumination": 7,
+      "waxing": false
+    },
+    "bodies": [
+      {
+        "name": "Soleil",
+        "sign": "Sagittaire",
+        "degree": 14,
+        "retrograde": false
+      },
+      {
+        "name": "Lune",
+        "sign": "Scorpion",
+        "degree": 13,
+        "retrograde": false
+      },
+      {
+        "name": "Mercure",
+        "sign": "Scorpion",
+        "degree": 29,
+        "retrograde": false
+      },
+      {
+        "name": "Vénus",
+        "sign": "Scorpion",
+        "degree": 1,
+        "retrograde": false
+      },
+      {
+        "name": "Mars",
+        "sign": "Vierge",
+        "degree": 3,
+        "retrograde": false
+      },
+      {
+        "name": "Jupiter",
+        "sign": "Lion",
+        "degree": 26,
+        "retrograde": false
+      },
+      {
+        "name": "Saturne",
+        "sign": "Bélier",
+        "degree": 7,
+        "retrograde": true
+      },
+      {
+        "name": "Uranus",
+        "sign": "Gémeaux",
+        "degree": 3,
+        "retrograde": true
+      },
+      {
+        "name": "Neptune",
+        "sign": "Bélier",
+        "degree": 1,
+        "retrograde": true
+      },
+      {
+        "name": "Pluton",
+        "sign": "Verseau",
+        "degree": 3,
+        "retrograde": false
+      },
+      {
+        "name": "Nœud nord",
+        "sign": "Verseau",
+        "degree": 24,
+        "retrograde": true
+      }
+    ],
+    "ingresses": [
+      {
+        "name": "Mercure",
+        "from": "Scorpion",
+        "to": "Sagittaire"
+      }
+    ],
+    "aspects": [
+      {
+        "a": "Mars",
+        "b": "Uranus",
+        "aspect": "square",
+        "orb": 0.6
+      },
+      {
+        "a": "Mercure",
+        "b": "Neptune",
+        "aspect": "trine",
+        "orb": 1.7
+      },
+      {
+        "a": "Vénus",
+        "b": "Pluton",
+        "aspect": "square",
+        "orb": 2.4
+      },
+      {
+        "a": "Vénus",
+        "b": "Mars",
+        "aspect": "sextile",
+        "orb": 2.5
+      },
+      {
+        "a": "Mercure",
+        "b": "Jupiter",
+        "aspect": "square",
+        "orb": 3
+      },
+      {
+        "a": "Mercure",
+        "b": "Uranus",
+        "aspect": "opposition",
+        "orb": 3.3
+      },
+      {
+        "a": "Mercure",
+        "b": "Mars",
+        "aspect": "square",
+        "orb": 3.9
+      }
+    ]
+  },
+  "en": {
+    "summary": "Sunday 6 December 2026: the Moon is in Scorpio all day, a thin waning crescent about 7% lit, as the lunar cycle nears its end. Mercury leaves Scorpio and enters Sagittarius, which makes conversations broader and more direct, but it also opposes Uranus in Gemini and squares Mars in Virgo, so words can come out faster than intended. Mercury still squares Jupiter in Leo and trines Neptune in Aries. Venus at 1° Scorpio squares Pluto in Aquarius and sextiles Mars. Mars at 3° Virgo remains in a tight square to Uranus in Gemini. The Sun is at 14° Sagittarius. Saturn, Uranus and Neptune are retrograde.",
+    "signs": {
+      "belier": "Aries, this Sunday's main theme is shared money, intimacy and deep bonds. Deep feelings and shared resources surface, and naming a fear out loud is often enough to shrink it.\n\nMercury enters Sagittarius in your sector of travel, study and the beliefs that guide you, so ideas there become bolder and you may feel like speaking frankly. Its opposition to Uranus, in your area of conversations, messages and short trips, and its square to Mars, in your domain of daily work, health and routines, can trigger a hasty remark or a last-minute change, so count to three before you hit send. Venus squares Pluto in your sector of friends, groups and long-term plans, which can make an attachment feel heavier than it is; a little distance restores perspective.\n\nKeep what resonates and let the rest go.",
+      "taureau": "Taurus, the Moon in Scorpio keeps your focus on partnerships and one-to-one relationships. Close relationships take centre stage, and a sincere question to your partner or associate opens more than a debate.\n\nMercury enters Sagittarius in your sector of shared money, intimacy and deep bonds, so ideas there become bolder and you may feel like speaking frankly. Its opposition to Uranus, in your area of money, possessions and self-worth, and its square to Mars, in your domain of love, pleasure and creativity, can trigger a hasty remark or a last-minute change, so count to three before you hit send. Venus squares Pluto in your sector of career, reputation and public goals, which can make an attachment feel heavier than it is; a little distance restores perspective.\n\nSee this as the tone of the day, not a verdict.",
+      "gemeaux": "Gemini, the last days of the lunar cycle highlight daily work, health and routines. Your body asks for rest more than performance, so a walk, some sleep and a lighter agenda prepare a stronger week.\n\nMercury enters Sagittarius in your sector of partnerships and one-to-one relationships, so ideas there become bolder and you may feel like speaking frankly. Its opposition to Uranus, in your area of identity, body and first impressions, and its square to Mars, in your domain of home, family and private roots, can trigger a hasty remark or a last-minute change, so count to three before you hit send. Venus squares Pluto in your sector of travel, study and the beliefs that guide you, which can make an attachment feel heavier than it is; a little distance restores perspective.\n\nThe choices stay yours.",
+      "cancer": "Cancer, Sunday brings love, pleasure and creativity to the front of your mind. Creativity and love feel intense, and giving time to something you enjoy for its own sake lifts your mood by evening.\n\nMercury enters Sagittarius in your sector of daily work, health and routines, so ideas there become bolder and you may feel like speaking frankly. Its opposition to Uranus, in your area of rest, the inner world and what you keep hidden, and its square to Mars, in your domain of conversations, messages and short trips, can trigger a hasty remark or a last-minute change, so count to three before you hit send. Venus squares Pluto in your sector of shared money, intimacy and deep bonds, which can make an attachment feel heavier than it is; a little distance restores perspective.\n\nTreat it as a compass, not a map.",
+      "lion": "Leo, today the sky gently asks you to tend to home, family and private roots. Home is where you recharge today, and a simple meal with the people close to you heals more than a long discussion.\n\nMercury enters Sagittarius in your sector of love, pleasure and creativity, so ideas there become bolder and you may feel like speaking frankly. Its opposition to Uranus, in your area of friends, groups and long-term plans, and its square to Mars, in your domain of money, possessions and self-worth, can trigger a hasty remark or a last-minute change, so count to three before you hit send. Venus squares Pluto in your sector of partnerships and one-to-one relationships, which can make an attachment feel heavier than it is; a little distance restores perspective.\n\nKeep what resonates and let the rest go.",
+      "vierge": "Virgo, the day turns around conversations, messages and short trips. Messages and neighbours bring news with an emotional edge, and listening fully before you answer avoids a sharp reply you would regret.\n\nMercury enters Sagittarius in your sector of home, family and private roots, so ideas there become bolder and you may feel like speaking frankly. Its opposition to Uranus, in your area of career, reputation and public goals, and its square to Mars, in your domain of identity, body and first impressions, can trigger a hasty remark or a last-minute change, so count to three before you hit send. Venus squares Pluto in your sector of daily work, health and routines, which can make an attachment feel heavier than it is; a little distance restores perspective.\n\nSee this as the tone of the day, not a verdict.",
+      "balance": "Libra, the key area for you this Sunday is money, possessions and self-worth. Your relationship with money and comfort is under the light, and checking one subscription or habit you no longer need is a healthy move.\n\nMercury enters Sagittarius in your sector of conversations, messages and short trips, so ideas there become bolder and you may feel like speaking frankly. Its opposition to Uranus, in your area of travel, study and the beliefs that guide you, and its square to Mars, in your domain of rest, the inner world and what you keep hidden, can trigger a hasty remark or a last-minute change, so count to three before you hit send. Venus squares Pluto in your sector of love, pleasure and creativity, which can make an attachment feel heavier than it is; a little distance restores perspective.\n\nThe choices stay yours.",
+      "scorpion": "Scorpio, the Moon travels through your own sign and stresses identity, body and first impressions. A quiet Sunday lets you notice what really drives you, and keeping that insight private for now protects it.\n\nMercury enters Sagittarius in your sector of money, possessions and self-worth, so ideas there become bolder and you may feel like speaking frankly. Its opposition to Uranus, in your area of shared money, intimacy and deep bonds, and its square to Mars, in your domain of friends, groups and long-term plans, can trigger a hasty remark or a last-minute change, so count to three before you hit send. Venus squares Pluto in your sector of home, family and private roots, which can make an attachment feel heavier than it is; a little distance restores perspective.\n\nTreat it as a compass, not a map.",
+      "sagittaire": "Sagittarius, as Mercury reaches your sign, the Moon still stirs rest, the inner world and what you keep hidden. Withdrawal does you good, and an hour alone, without screens, helps you hear what you have been avoiding.\n\nMercury enters Sagittarius in your sector of identity, body and first impressions, so ideas there become bolder and you may feel like speaking frankly. Its opposition to Uranus, in your area of partnerships and one-to-one relationships, and its square to Mars, in your domain of career, reputation and public goals, can trigger a hasty remark or a last-minute change, so count to three before you hit send. Venus squares Pluto in your sector of conversations, messages and short trips, which can make an attachment feel heavier than it is; a little distance restores perspective.\n\nKeep what resonates and let the rest go.",
+      "capricorne": "Capricorn, this sixth of December puts friends, groups and long-term plans first. Friendships and group ties feel charged, and a message to someone who stood by you strengthens a bond that matters.\n\nMercury enters Sagittarius in your sector of rest, the inner world and what you keep hidden, so ideas there become bolder and you may feel like speaking frankly. Its opposition to Uranus, in your area of daily work, health and routines, and its square to Mars, in your domain of travel, study and the beliefs that guide you, can trigger a hasty remark or a last-minute change, so count to three before you hit send. Venus squares Pluto in your sector of money, possessions and self-worth, which can make an attachment feel heavier than it is; a little distance restores perspective.\n\nSee this as the tone of the day, not a verdict.",
+      "verseau": "Aquarius, the waning Moon points you towards career, reputation and public goals. Your public image and long-term goals stir emotions, and writing three priorities for the coming month clears your head.\n\nMercury enters Sagittarius in your sector of friends, groups and long-term plans, so ideas there become bolder and you may feel like speaking frankly. Its opposition to Uranus, in your area of love, pleasure and creativity, and its square to Mars, in your domain of shared money, intimacy and deep bonds, can trigger a hasty remark or a last-minute change, so count to three before you hit send. Venus squares Pluto in your sector of identity, body and first impressions, which can make an attachment feel heavier than it is; a little distance restores perspective.\n\nThe choices stay yours.",
+      "poissons": "Pisces, Sunday's sky centres on travel, study and the beliefs that guide you. You want meaning more than routine, and reading, travelling in your head or planning a future trip feeds that hunger.\n\nMercury enters Sagittarius in your sector of career, reputation and public goals, so ideas there become bolder and you may feel like speaking frankly. Its opposition to Uranus, in your area of home, family and private roots, and its square to Mars, in your domain of partnerships and one-to-one relationships, can trigger a hasty remark or a last-minute change, so count to three before you hit send. Venus squares Pluto in your sector of rest, the inner world and what you keep hidden, which can make an attachment feel heavier than it is; a little distance restores perspective.\n\nTreat it as a compass, not a map."
+    }
+  },
+  "fr": {
+    "summary": "Dimanche 6 décembre 2026 : la Lune reste en Scorpion toute la journée, en fin croissant éclairé à environ 7 %, alors que le cycle lunaire touche à sa fin. Mercure quitte le Scorpion et entre en Sagittaire, ce qui rend les échanges plus larges et plus directs, mais elle s’oppose aussi à Uranus en Gémeaux et forme un carré à Mars en Vierge : les mots peuvent partir plus vite que prévu. Mercure reste au carré de Jupiter en Lion et en trigone à Neptune en Bélier. Vénus à 1° du Scorpion forme un carré à Pluton en Verseau et un sextile à Mars. Mars à 3° de la Vierge reste au carré serré d’Uranus en Gémeaux. Le Soleil est à 14° du Sagittaire. Saturne, Uranus et Neptune sont rétrogrades.",
+    "signs": {
+      "belier": "Bélier, le thème principal de ce dimanche est le domaine de l’argent partagé, de l’intimité et des liens profonds. Les sentiments profonds et les ressources partagées remontent, et nommer une peur à voix haute suffit souvent à la réduire.\n\nMercure entre en Sagittaire dans votre secteur des voyages, des études et des convictions : les idées y deviennent plus audacieuses et vous aurez envie de parler franchement. Son opposition à Uranus, dans votre domaine des échanges, des messages et des petits trajets, et son carré à Mars, dans votre secteur du travail quotidien, de la santé et des routines, peuvent provoquer une remarque hâtive ou un changement de dernière minute, alors prenez trois secondes avant d’envoyer un message. Vénus forme un carré à Pluton, dans votre domaine des amis, des groupes et des projets à long terme, ce qui peut rendre un attachement plus lourd qu’il ne l’est : un peu de recul vous rend la perspective.\n\nGardez ce qui vous parle et laissez le reste.",
+      "taureau": "Taureau, la Lune en Scorpion garde votre attention sur le domaine du couple et des relations en face à face. Les relations proches passent au premier plan, et une question sincère à votre partenaire ou associé ouvre plus de portes qu’un débat.\n\nMercure entre en Sagittaire dans votre secteur de l’argent partagé, de l’intimité et des liens profonds : les idées y deviennent plus audacieuses et vous aurez envie de parler franchement. Son opposition à Uranus, dans votre domaine de l’argent, des biens et de l’estime de soi, et son carré à Mars, dans votre secteur de l’amour, du plaisir et de la créativité, peuvent provoquer une remarque hâtive ou un changement de dernière minute, alors prenez trois secondes avant d’envoyer un message. Vénus forme un carré à Pluton, dans votre domaine de la carrière, de la réputation et des objectifs publics, ce qui peut rendre un attachement plus lourd qu’il ne l’est : un peu de recul vous rend la perspective.\n\nVoyez cela comme la tonalité du jour, pas comme un verdict.",
+      "gemeaux": "Gémeaux, les derniers jours du cycle lunaire éclairent le domaine du travail quotidien, de la santé et des routines. Votre corps réclame du repos plus que de la performance : une marche, du sommeil et un agenda allégé préparent une semaine plus solide.\n\nMercure entre en Sagittaire dans votre secteur du couple et des relations en face à face : les idées y deviennent plus audacieuses et vous aurez envie de parler franchement. Son opposition à Uranus, dans votre domaine de l’identité, du corps et de l’image que vous donnez, et son carré à Mars, dans votre secteur du foyer, de la famille et des racines, peuvent provoquer une remarque hâtive ou un changement de dernière minute, alors prenez trois secondes avant d’envoyer un message. Vénus forme un carré à Pluton, dans votre domaine des voyages, des études et des convictions, ce qui peut rendre un attachement plus lourd qu’il ne l’est : un peu de recul vous rend la perspective.\n\nLes choix restent les vôtres.",
+      "cancer": "Cancer, ce dimanche place le domaine de l’amour, du plaisir et de la créativité au premier plan. La créativité et l’amour sont intenses, et consacrer du temps à une activité que vous aimez pour elle-même améliore votre humeur d’ici le soir.\n\nMercure entre en Sagittaire dans votre secteur du travail quotidien, de la santé et des routines : les idées y deviennent plus audacieuses et vous aurez envie de parler franchement. Son opposition à Uranus, dans votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous, et son carré à Mars, dans votre secteur des échanges, des messages et des petits trajets, peuvent provoquer une remarque hâtive ou un changement de dernière minute, alors prenez trois secondes avant d’envoyer un message. Vénus forme un carré à Pluton, dans votre domaine de l’argent partagé, de l’intimité et des liens profonds, ce qui peut rendre un attachement plus lourd qu’il ne l’est : un peu de recul vous rend la perspective.\n\nConsidérez-le comme une boussole, pas comme une carte.",
+      "lion": "Lion, le ciel vous invite aujourd’hui à prendre soin du domaine du foyer, de la famille et des racines. Le foyer est l’endroit où vous rechargez vos batteries aujourd’hui, et un repas simple avec vos proches apaise davantage qu’une longue discussion.\n\nMercure entre en Sagittaire dans votre secteur de l’amour, du plaisir et de la créativité : les idées y deviennent plus audacieuses et vous aurez envie de parler franchement. Son opposition à Uranus, dans votre domaine des amis, des groupes et des projets à long terme, et son carré à Mars, dans votre secteur de l’argent, des biens et de l’estime de soi, peuvent provoquer une remarque hâtive ou un changement de dernière minute, alors prenez trois secondes avant d’envoyer un message. Vénus forme un carré à Pluton, dans votre domaine du couple et des relations en face à face, ce qui peut rendre un attachement plus lourd qu’il ne l’est : un peu de recul vous rend la perspective.\n\nGardez ce qui vous parle et laissez le reste.",
+      "vierge": "Vierge, la journée tourne autour du domaine des échanges, des messages et des petits trajets. Messages et proches vous apportent des nouvelles chargées d’émotion, et écouter jusqu’au bout avant de répondre évite une réplique sèche que vous regretteriez.\n\nMercure entre en Sagittaire dans votre secteur du foyer, de la famille et des racines : les idées y deviennent plus audacieuses et vous aurez envie de parler franchement. Son opposition à Uranus, dans votre domaine de la carrière, de la réputation et des objectifs publics, et son carré à Mars, dans votre secteur de l’identité, du corps et de l’image que vous donnez, peuvent provoquer une remarque hâtive ou un changement de dernière minute, alors prenez trois secondes avant d’envoyer un message. Vénus forme un carré à Pluton, dans votre domaine du travail quotidien, de la santé et des routines, ce qui peut rendre un attachement plus lourd qu’il ne l’est : un peu de recul vous rend la perspective.\n\nVoyez cela comme la tonalité du jour, pas comme un verdict.",
+      "balance": "Balance, le secteur clé pour vous ce dimanche est le domaine de l’argent, des biens et de l’estime de soi. Votre rapport à l’argent et au confort est mis en lumière, et faire le point sur un abonnement ou une habitude devenue inutile est un geste sain.\n\nMercure entre en Sagittaire dans votre secteur des échanges, des messages et des petits trajets : les idées y deviennent plus audacieuses et vous aurez envie de parler franchement. Son opposition à Uranus, dans votre domaine des voyages, des études et des convictions, et son carré à Mars, dans votre secteur du repos, du monde intérieur et de ce que vous gardez pour vous, peuvent provoquer une remarque hâtive ou un changement de dernière minute, alors prenez trois secondes avant d’envoyer un message. Vénus forme un carré à Pluton, dans votre domaine de l’amour, du plaisir et de la créativité, ce qui peut rendre un attachement plus lourd qu’il ne l’est : un peu de recul vous rend la perspective.\n\nLes choix restent les vôtres.",
+      "scorpion": "Scorpion, la Lune traverse votre signe et souligne le domaine de l’identité, du corps et de l’image que vous donnez. Un dimanche calme vous permet de voir ce qui vous anime vraiment, et garder cette prise de conscience pour vous pour l’instant la protège.\n\nMercure entre en Sagittaire dans votre secteur de l’argent, des biens et de l’estime de soi : les idées y deviennent plus audacieuses et vous aurez envie de parler franchement. Son opposition à Uranus, dans votre domaine de l’argent partagé, de l’intimité et des liens profonds, et son carré à Mars, dans votre secteur des amis, des groupes et des projets à long terme, peuvent provoquer une remarque hâtive ou un changement de dernière minute, alors prenez trois secondes avant d’envoyer un message. Vénus forme un carré à Pluton, dans votre domaine du foyer, de la famille et des racines, ce qui peut rendre un attachement plus lourd qu’il ne l’est : un peu de recul vous rend la perspective.\n\nConsidérez-le comme une boussole, pas comme une carte.",
+      "sagittaire": "Sagittaire, alors que Mercure entre dans votre signe, la Lune remue encore le domaine du repos, du monde intérieur et de ce que vous gardez pour vous. Le retrait vous fait du bien, et une heure seul, sans écran, vous aide à entendre ce que vous évitiez.\n\nMercure entre en Sagittaire dans votre secteur de l’identité, du corps et de l’image que vous donnez : les idées y deviennent plus audacieuses et vous aurez envie de parler franchement. Son opposition à Uranus, dans votre domaine du couple et des relations en face à face, et son carré à Mars, dans votre secteur de la carrière, de la réputation et des objectifs publics, peuvent provoquer une remarque hâtive ou un changement de dernière minute, alors prenez trois secondes avant d’envoyer un message. Vénus forme un carré à Pluton, dans votre domaine des échanges, des messages et des petits trajets, ce qui peut rendre un attachement plus lourd qu’il ne l’est : un peu de recul vous rend la perspective.\n\nGardez ce qui vous parle et laissez le reste.",
+      "capricorne": "Capricorne, ce six décembre met en avant le domaine des amis, des groupes et des projets à long terme. Les amitiés et les liens de groupe sont chargés d’émotion, et un message à quelqu’un qui vous a soutenu renforce un lien qui compte.\n\nMercure entre en Sagittaire dans votre secteur du repos, du monde intérieur et de ce que vous gardez pour vous : les idées y deviennent plus audacieuses et vous aurez envie de parler franchement. Son opposition à Uranus, dans votre domaine du travail quotidien, de la santé et des routines, et son carré à Mars, dans votre secteur des voyages, des études et des convictions, peuvent provoquer une remarque hâtive ou un changement de dernière minute, alors prenez trois secondes avant d’envoyer un message. Vénus forme un carré à Pluton, dans votre domaine de l’argent, des biens et de l’estime de soi, ce qui peut rendre un attachement plus lourd qu’il ne l’est : un peu de recul vous rend la perspective.\n\nVoyez cela comme la tonalité du jour, pas comme un verdict.",
+      "verseau": "Verseau, la Lune décroissante vous oriente vers le domaine de la carrière, de la réputation et des objectifs publics. Votre image publique et vos objectifs à long terme remuent des émotions, et noter trois priorités pour le mois à venir vous éclaircit les idées.\n\nMercure entre en Sagittaire dans votre secteur des amis, des groupes et des projets à long terme : les idées y deviennent plus audacieuses et vous aurez envie de parler franchement. Son opposition à Uranus, dans votre domaine de l’amour, du plaisir et de la créativité, et son carré à Mars, dans votre secteur de l’argent partagé, de l’intimité et des liens profonds, peuvent provoquer une remarque hâtive ou un changement de dernière minute, alors prenez trois secondes avant d’envoyer un message. Vénus forme un carré à Pluton, dans votre domaine de l’identité, du corps et de l’image que vous donnez, ce qui peut rendre un attachement plus lourd qu’il ne l’est : un peu de recul vous rend la perspective.\n\nLes choix restent les vôtres.",
+      "poissons": "Poissons, le ciel du dimanche se concentre sur le domaine des voyages, des études et des convictions. Vous cherchez du sens plus que de la routine, et lire, voyager en pensée ou préparer un futur départ nourrit cette soif.\n\nMercure entre en Sagittaire dans votre secteur de la carrière, de la réputation et des objectifs publics : les idées y deviennent plus audacieuses et vous aurez envie de parler franchement. Son opposition à Uranus, dans votre domaine du foyer, de la famille et des racines, et son carré à Mars, dans votre secteur du couple et des relations en face à face, peuvent provoquer une remarque hâtive ou un changement de dernière minute, alors prenez trois secondes avant d’envoyer un message. Vénus forme un carré à Pluton, dans votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous, ce qui peut rendre un attachement plus lourd qu’il ne l’est : un peu de recul vous rend la perspective.\n\nConsidérez-le comme une boussole, pas comme une carte."
+    }
+  }
+}
