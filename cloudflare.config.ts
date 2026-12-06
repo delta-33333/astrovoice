@@ -20,7 +20,7 @@ export default defineConfig({
     observability: { enabled: true },
     env: {
       ASSETS: bindings.assets(),
-      VINEXT_KV_CACHE: bindings.kv(),
+      VINEXT_KV_CACHE: bindings.kv({ id: "2cfc6c73996648fbb398d40e37904353" }),
       // Gardé pour un comportement identique à Vercel (lib/free-call.ts, lib/indexnow.ts).
       VERCEL_ENV: bindings.text("production"),
       NEXT_PUBLIC_APP_URL: bindings.text("https://callastral.com"),
