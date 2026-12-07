@@ -76,6 +76,8 @@ export default async function Page(props: { params: Promise<{ locale: string }> 
           <li><Link href={SKY_EVENT_PATHS.uranusGemini2027.fr} className="underline text-celestial-gold">Uranus en Gémeaux 2027</Link> : la station directe du 8 février, la rétrogradation du 15 septembre et le trigone à Pluton.</li>
           <li><Link href={SKY_EVENT_PATHS.neptuneAries2027.fr} className="underline text-celestial-gold">Neptune en Bélier 2027</Link> : la rétrogradation du 10 juillet au 15 décembre, le sextile à Pluton et l’effet pour chaque signe.</li>
           <li><Link href={SKY_EVENT_PATHS.retrogrades2027.fr} className="underline text-celestial-gold">Planètes rétrogrades 2027</Link> : toutes les rétrogradations de l’année, la fenêtre sans rétrograde du 13 avril au 8 mai.</li>
+          <li><Link href={SKY_EVENT_PATHS.venus2027.fr} className="underline text-celestial-gold">Vénus 2027</Link> : pas de rétrograde cette année, ses dates dans chaque signe et ses rencontres avec Saturne, Jupiter et Mars.</li>
+          <li><Link href={SKY_EVENT_PATHS.equinoxes2027.fr} className="underline text-celestial-gold">Équinoxes et solstices 2027</Link> : les heures exactes du printemps, de l’été, de l’automne et de l’hiver, et les dates des signes.</li>
           <li><Link href="/fr/horoscope-du-jour" className="underline text-celestial-gold">Horoscope du jour</Link> et <Link href="/fr/lune-aujourdhui" className="underline text-celestial-gold">la Lune aujourd’hui</Link> pour suivre le ciel au quotidien.</li>
         </ul>
       </section>

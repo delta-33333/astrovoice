@@ -128,3 +128,20 @@ test('Neptune en Bélier 2027 et planètes rétrogrades 2027 : heures calculées
     }
   }
 });
+
+test('Équinoxes et solstices 2027 et Vénus 2027 : heures calculées DE440', () => {
+  assert.match(skyEventCopy('equinoxes2027', 'en').answer[0], /20 March, 21:25 Paris \(20:25 UTC\)/);
+  assert.match(skyEventCopy('equinoxes2027', 'fr').answer[0], /21 juin, 16 h 11 Paris \(14 h 11 UTC\)/);
+  assert.match(skyEventCopy('equinoxes2027', 'fr').answer[0], /22 décembre, 3 h 42 Paris \(2 h 42 UTC\)/);
+  assert.match(skyEventCopy('venus2027', 'en').answer[1], /12 August, 02:21 Paris \(00:21 UTC\)/);
+  assert.match(signRows('venus2027', 'fr')[7].text, /jusqu’au 7 janvier et du 8 octobre au 1er novembre/);
+  assert.match(signRows('venus2027', 'en')[10].text, /from 19 December \(until 13 January 2028\)/);
+  assert.match(signRows('equinoxes2027', 'en')[9].text, /21 December 2026 to 20 January 2027/);
+  for (const id of ['equinoxes2027', 'venus2027'] as const) {
+    for (const locale of ['en', 'fr'] as const) {
+      const text = JSON.stringify([skyEventCopy(id, locale), signRows(id, locale)]);
+      assert.equal(text.includes('—'), false, `${id} ${locale} tiret cadratin`);
+      assert.equal(/1,99|per minute|par minute|AggregateRating|Astrology-API|undefined/i.test(text), false, `${id} ${locale} interdit`);
+    }
+  }
+});
