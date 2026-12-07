@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-07",
+  "sky": {
+    "date": "2026-12-07",
+    "computedAt": "08:00 Europe/Paris",
+    "phase": {
+      "id": "new",
+      "illumination": 3,
+      "waxing": false
+    },
+    "bodies": [
+      {
+        "name": "Soleil",
+        "sign": "Sagittaire",
+        "degree": 15,
+        "retrograde": false
+      },
+      {
+        "name": "Lune",
+        "sign": "Scorpion",
+        "degree": 25,
+        "retrograde": false
+      },
+      {
+        "name": "Mercure",
+        "sign": "Sagittaire",
+        "degree": 1,
+        "retrograde": false
+      },
+      {
+        "name": "Vénus",
+        "sign": "Scorpion",
+        "degree": 1,
+        "retrograde": false
+      },
+      {
+        "name": "Mars",
+        "sign": "Vierge",
+        "degree": 4,
+        "retrograde": false
+      },
+      {
+        "name": "Jupiter",
+        "sign": "Lion",
+        "degree": 26,
+        "retrograde": false
+      },
+      {
+        "name": "Saturne",
+        "sign": "Bélier",
+        "degree": 7,
+        "retrograde": true
+      },
+      {
+        "name": "Uranus",
+        "sign": "Gémeaux",
+        "degree": 3,
+        "retrograde": true
+      },
+      {
+        "name": "Neptune",
+        "sign": "Bélier",
+        "degree": 1,
+        "retrograde": true
+      },
+      {
+        "name": "Pluton",
+        "sign": "Verseau",
+        "degree": 3,
+        "retrograde": false
+      },
+      {
+        "name": "Nœud nord",
+        "sign": "Verseau",
+        "degree": 24,
+        "retrograde": true
+      }
+    ],
+    "ingresses": [
+      {
+        "name": "Lune",
+        "from": "Scorpion",
+        "to": "Sagittaire"
+      }
+    ],
+    "aspects": [
+      {
+        "a": "Mercure",
+        "b": "Neptune",
+        "aspect": "trine",
+        "orb": 0.2
+      },
+      {
+        "a": "Mars",
+        "b": "Uranus",
+        "aspect": "square",
+        "orb": 0.9
+      },
+      {
+        "a": "Lune",
+        "b": "Jupiter",
+        "aspect": "square",
+        "orb": 1.1
+      },
+      {
+        "a": "Lune",
+        "b": "Nœud nord",
+        "aspect": "square",
+        "orb": 1.7
+      },
+      {
+        "a": "Vénus",
+        "b": "Pluton",
+        "aspect": "square",
+        "orb": 1.7
+      },
+      {
+        "a": "Mercure",
+        "b": "Uranus",
+        "aspect": "opposition",
+        "orb": 1.8
+      },
+      {
+        "a": "Vénus",
+        "b": "Mars",
+        "aspect": "sextile",
+        "orb": 2.2
+      },
+      {
+        "a": "Mercure",
+        "b": "Pluton",
+        "aspect": "sextile",
+        "orb": 2.3
+      },
+      {
+        "a": "Mercure",
+        "b": "Mars",
+        "aspect": "square",
+        "orb": 2.7
+      },
+      {
+        "a": "Lune",
+        "b": "Mercure",
+        "aspect": "conjunction",
+        "orb": 5.5
+      }
+    ]
+  },
+  "en": {
+    "summary": "Monday 7 December 2026: the Moon spends most of the day in late Scorpio, a balsamic crescent only about 3% lit, and moves into Sagittarius in the evening as the New Moon in Sagittarius approaches. Before leaving Scorpio it squares Jupiter in Leo and the North Node in Aquarius, which can make emotions feel bigger than the facts. Mercury, just into Sagittarius, forms an exact trine to Neptune in Aries, a helpful aspect for intuition, creative ideas and kind words, while its opposition to Uranus in Gemini and square to Mars in Virgo still favour sudden remarks. Mars at 4° Virgo stays in a tight square to Uranus. Venus at 1° Scorpio squares Pluto in Aquarius and sextiles Mars. The Sun is at 15° Sagittarius. Saturn, Uranus and Neptune are retrograde.",
+    "signs": {
+      "belier": "Aries, this Monday's main theme is shared money, intimacy and deep bonds. Shared money, trust and intimacy come up, and clarifying one practical point avoids a misunderstanding later.\n\nThe Moon's square to Jupiter, in your area of love, pleasure and creativity, can make a worry or a desire look larger than it is, so check the facts before reacting. In the evening the Moon joins Mercury in Sagittarius, in your sector of travel, study and the beliefs that guide you, and the exact trine between Mercury and Neptune, linked to your domain of identity, body and first impressions, helps you find gentle, inspired words there. Mars still squares Uranus between your sectors of daily work, health and routines and conversations, messages and short trips, so leave a margin in your schedule for one unexpected change.\n\nTake what helps and leave the rest.",
+      "taureau": "Taurus, the balsamic Moon in Scorpio puts partnerships and one-to-one relationships in focus. A partner or close associate needs honesty more than reassurance, and a frank but kind sentence clears the air.\n\nThe Moon's square to Jupiter, in your area of home, family and private roots, can make a worry or a desire look larger than it is, so check the facts before reacting. In the evening the Moon joins Mercury in Sagittarius, in your sector of shared money, intimacy and deep bonds, and the exact trine between Mercury and Neptune, linked to your domain of rest, the inner world and what you keep hidden, helps you find gentle, inspired words there. Mars still squares Uranus between your sectors of love, pleasure and creativity and money, possessions and self-worth, so leave a margin in your schedule for one unexpected change.\n\nRead this as the mood of the day, not a rule.",
+      "gemeaux": "Gemini, on the eve of a New Moon, the sky highlights daily work, health and routines. Work routines need a reset before the new lunar cycle, and cutting one useless task from your list lightens the whole week.\n\nThe Moon's square to Jupiter, in your area of conversations, messages and short trips, can make a worry or a desire look larger than it is, so check the facts before reacting. In the evening the Moon joins Mercury in Sagittarius, in your sector of partnerships and one-to-one relationships, and the exact trine between Mercury and Neptune, linked to your domain of friends, groups and long-term plans, helps you find gentle, inspired words there. Mars still squares Uranus between your sectors of home, family and private roots and identity, body and first impressions, so leave a margin in your schedule for one unexpected change.\n\nYou remain the one who decides.",
+      "cancer": "Cancer, the week opens with attention on love, pleasure and creativity. Pleasure and romance feel deep but tired, so choose a calm evening over a big gesture.\n\nThe Moon's square to Jupiter, in your area of money, possessions and self-worth, can make a worry or a desire look larger than it is, so check the facts before reacting. In the evening the Moon joins Mercury in Sagittarius, in your sector of daily work, health and routines, and the exact trine between Mercury and Neptune, linked to your domain of career, reputation and public goals, helps you find gentle, inspired words there. Mars still squares Uranus between your sectors of conversations, messages and short trips and rest, the inner world and what you keep hidden, so leave a margin in your schedule for one unexpected change.\n\nUse it as a direction, not a forecast set in stone.",
+      "lion": "Leo, today the Moon invites you to tidy up home, family and private roots. Home matters need a tidy ending, and sorting a drawer, a file or a family detail brings real relief.\n\nThe Moon's square to Jupiter, in your area of identity, body and first impressions, can make a worry or a desire look larger than it is, so check the facts before reacting. In the evening the Moon joins Mercury in Sagittarius, in your sector of love, pleasure and creativity, and the exact trine between Mercury and Neptune, linked to your domain of travel, study and the beliefs that guide you, helps you find gentle, inspired words there. Mars still squares Uranus between your sectors of money, possessions and self-worth and friends, groups and long-term plans, so leave a margin in your schedule for one unexpected change.\n\nTake what helps and leave the rest.",
+      "vierge": "Virgo, Monday revolves around conversations, messages and short trips. A conversation reveals more than its words, and asking one simple question gets you the information you were missing.\n\nThe Moon's square to Jupiter, in your area of rest, the inner world and what you keep hidden, can make a worry or a desire look larger than it is, so check the facts before reacting. In the evening the Moon joins Mercury in Sagittarius, in your sector of home, family and private roots, and the exact trine between Mercury and Neptune, linked to your domain of shared money, intimacy and deep bonds, helps you find gentle, inspired words there. Mars still squares Uranus between your sectors of identity, body and first impressions and career, reputation and public goals, so leave a margin in your schedule for one unexpected change.\n\nRead this as the mood of the day, not a rule.",
+      "balance": "Libra, the key area for you this Monday is money, possessions and self-worth. Money and security ask for a clear-eyed review, and settling one small pending payment or bill frees your mind.\n\nThe Moon's square to Jupiter, in your area of friends, groups and long-term plans, can make a worry or a desire look larger than it is, so check the facts before reacting. In the evening the Moon joins Mercury in Sagittarius, in your sector of conversations, messages and short trips, and the exact trine between Mercury and Neptune, linked to your domain of partnerships and one-to-one relationships, helps you find gentle, inspired words there. Mars still squares Uranus between your sectors of rest, the inner world and what you keep hidden and travel, study and the beliefs that guide you, so leave a margin in your schedule for one unexpected change.\n\nYou remain the one who decides.",
+      "scorpion": "Scorpio, the Moon ends its passage through your sign and stresses identity, body and first impressions. This Monday is about closing a cycle quietly, so finish what you started instead of launching something new.\n\nThe Moon's square to Jupiter, in your area of career, reputation and public goals, can make a worry or a desire look larger than it is, so check the facts before reacting. In the evening the Moon joins Mercury in Sagittarius, in your sector of money, possessions and self-worth, and the exact trine between Mercury and Neptune, linked to your domain of daily work, health and routines, helps you find gentle, inspired words there. Mars still squares Uranus between your sectors of friends, groups and long-term plans and shared money, intimacy and deep bonds, so leave a margin in your schedule for one unexpected change.\n\nUse it as a direction, not a forecast set in stone.",
+      "sagittaire": "Sagittarius, before the Moon reaches your sign tonight, the day turns to rest, the inner world and what you keep hidden. Fatigue is a signal, not a weakness, and going to bed earlier tonight prepares a better start to the new cycle.\n\nThe Moon's square to Jupiter, in your area of travel, study and the beliefs that guide you, can make a worry or a desire look larger than it is, so check the facts before reacting. In the evening the Moon joins Mercury in Sagittarius, in your sector of identity, body and first impressions, and the exact trine between Mercury and Neptune, linked to your domain of love, pleasure and creativity, helps you find gentle, inspired words there. Mars still squares Uranus between your sectors of career, reputation and public goals and partnerships and one-to-one relationships, so leave a margin in your schedule for one unexpected change.\n\nTake what helps and leave the rest.",
+      "capricorne": "Capricorn, this seventh of December puts friends, groups and long-term plans first. Friends and groups show who is really there for you, and thanking one loyal person makes the day warmer.\n\nThe Moon's square to Jupiter, in your area of shared money, intimacy and deep bonds, can make a worry or a desire look larger than it is, so check the facts before reacting. In the evening the Moon joins Mercury in Sagittarius, in your sector of rest, the inner world and what you keep hidden, and the exact trine between Mercury and Neptune, linked to your domain of home, family and private roots, helps you find gentle, inspired words there. Mars still squares Uranus between your sectors of travel, study and the beliefs that guide you and daily work, health and routines, so leave a margin in your schedule for one unexpected change.\n\nRead this as the mood of the day, not a rule.",
+      "verseau": "Aquarius, the dark Moon points you towards career, reputation and public goals. Career questions carry emotion today, and taking stock of what you achieved this year steadies you before your next move.\n\nThe Moon's square to Jupiter, in your area of partnerships and one-to-one relationships, can make a worry or a desire look larger than it is, so check the facts before reacting. In the evening the Moon joins Mercury in Sagittarius, in your sector of friends, groups and long-term plans, and the exact trine between Mercury and Neptune, linked to your domain of conversations, messages and short trips, helps you find gentle, inspired words there. Mars still squares Uranus between your sectors of shared money, intimacy and deep bonds and love, pleasure and creativity, so leave a margin in your schedule for one unexpected change.\n\nYou remain the one who decides.",
+      "poissons": "Pisces, the start of the week centres on travel, study and the beliefs that guide you. Your mind wants to escape the routine, and planning a course, a trip or a new reading gives that energy a direction.\n\nThe Moon's square to Jupiter, in your area of daily work, health and routines, can make a worry or a desire look larger than it is, so check the facts before reacting. In the evening the Moon joins Mercury in Sagittarius, in your sector of career, reputation and public goals, and the exact trine between Mercury and Neptune, linked to your domain of money, possessions and self-worth, helps you find gentle, inspired words there. Mars still squares Uranus between your sectors of partnerships and one-to-one relationships and home, family and private roots, so leave a margin in your schedule for one unexpected change.\n\nUse it as a direction, not a forecast set in stone."
+    }
+  },
+  "fr": {
+    "summary": "Lundi 7 décembre 2026 : la Lune passe l’essentiel de la journée en fin de Scorpion, en croissant balsamique éclairé à environ 3 %, puis entre en Sagittaire dans la soirée, à l’approche de la Nouvelle Lune en Sagittaire. Avant de quitter le Scorpion, elle forme un carré à Jupiter en Lion et au Nœud nord en Verseau, ce qui peut rendre les émotions plus grandes que les faits. Mercure, tout juste entrée en Sagittaire, forme un trigone exact à Neptune en Bélier, un aspect porteur pour l’intuition, les idées créatives et les mots bienveillants, tandis que son opposition à Uranus en Gémeaux et son carré à Mars en Vierge favorisent encore les remarques soudaines. Mars à 4° de la Vierge reste au carré serré d’Uranus. Vénus à 1° du Scorpion forme un carré à Pluton en Verseau et un sextile à Mars. Le Soleil est à 15° du Sagittaire. Saturne, Uranus et Neptune sont rétrogrades.",
+    "signs": {
+      "belier": "Bélier, le thème principal de ce lundi est le domaine de l’argent partagé, de l’intimité et des liens profonds. L’argent partagé, la confiance et l’intimité reviennent sur la table, et clarifier un point pratique évite un malentendu plus tard.\n\nLe carré de la Lune à Jupiter, dans votre domaine de l’amour, du plaisir et de la créativité, peut grossir une inquiétude ou une envie : vérifiez les faits avant de réagir. Le soir, la Lune rejoint Mercure en Sagittaire, dans votre secteur des voyages, des études et des convictions, et le trigone exact entre Mercure et Neptune, relié à votre domaine de l’identité, du corps et de l’image que vous donnez, vous aide à y trouver des mots doux et inspirés. Mars reste au carré d’Uranus entre vos secteurs du travail quotidien, de la santé et des routines et des échanges, des messages et des petits trajets : gardez une marge dans votre agenda pour un imprévu.\n\nPrenez ce qui vous aide et laissez le reste.",
+      "taureau": "Taureau, la Lune balsamique en Scorpion met en lumière le domaine du couple et des relations en face à face. Un partenaire ou un associé proche a besoin d’honnêteté plus que d’être rassuré, et une phrase franche mais bienveillante détend l’atmosphère.\n\nLe carré de la Lune à Jupiter, dans votre domaine du foyer, de la famille et des racines, peut grossir une inquiétude ou une envie : vérifiez les faits avant de réagir. Le soir, la Lune rejoint Mercure en Sagittaire, dans votre secteur de l’argent partagé, de l’intimité et des liens profonds, et le trigone exact entre Mercure et Neptune, relié à votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous, vous aide à y trouver des mots doux et inspirés. Mars reste au carré d’Uranus entre vos secteurs de l’amour, du plaisir et de la créativité et de l’argent, des biens et de l’estime de soi : gardez une marge dans votre agenda pour un imprévu.\n\nLisez cela comme l’ambiance du jour, pas comme une règle.",
+      "gemeaux": "Gémeaux, à l’approche de la Nouvelle Lune, le ciel éclaire le domaine du travail quotidien, de la santé et des routines. Vos routines de travail ont besoin d’un nettoyage avant le nouveau cycle lunaire, et supprimer une tâche inutile allège toute la semaine.\n\nLe carré de la Lune à Jupiter, dans votre domaine des échanges, des messages et des petits trajets, peut grossir une inquiétude ou une envie : vérifiez les faits avant de réagir. Le soir, la Lune rejoint Mercure en Sagittaire, dans votre secteur du couple et des relations en face à face, et le trigone exact entre Mercure et Neptune, relié à votre domaine des amis, des groupes et des projets à long terme, vous aide à y trouver des mots doux et inspirés. Mars reste au carré d’Uranus entre vos secteurs du foyer, de la famille et des racines et de l’identité, du corps et de l’image que vous donnez : gardez une marge dans votre agenda pour un imprévu.\n\nC’est vous qui décidez.",
+      "cancer": "Cancer, la semaine s’ouvre avec le domaine de l’amour, du plaisir et de la créativité au premier plan. Le plaisir et l’amour sont profonds mais un peu las, alors préférez une soirée calme à un grand geste.\n\nLe carré de la Lune à Jupiter, dans votre domaine de l’argent, des biens et de l’estime de soi, peut grossir une inquiétude ou une envie : vérifiez les faits avant de réagir. Le soir, la Lune rejoint Mercure en Sagittaire, dans votre secteur du travail quotidien, de la santé et des routines, et le trigone exact entre Mercure et Neptune, relié à votre domaine de la carrière, de la réputation et des objectifs publics, vous aide à y trouver des mots doux et inspirés. Mars reste au carré d’Uranus entre vos secteurs des échanges, des messages et des petits trajets et du repos, du monde intérieur et de ce que vous gardez pour vous : gardez une marge dans votre agenda pour un imprévu.\n\nUtilisez-le comme une direction, pas comme une prévision gravée dans le marbre.",
+      "lion": "Lion, la Lune vous invite aujourd’hui à faire de l’ordre dans le domaine du foyer, de la famille et des racines. Les affaires de la maison demandent une fin nette : ranger un tiroir, un dossier ou régler un détail familial soulage vraiment.\n\nLe carré de la Lune à Jupiter, dans votre domaine de l’identité, du corps et de l’image que vous donnez, peut grossir une inquiétude ou une envie : vérifiez les faits avant de réagir. Le soir, la Lune rejoint Mercure en Sagittaire, dans votre secteur de l’amour, du plaisir et de la créativité, et le trigone exact entre Mercure et Neptune, relié à votre domaine des voyages, des études et des convictions, vous aide à y trouver des mots doux et inspirés. Mars reste au carré d’Uranus entre vos secteurs de l’argent, des biens et de l’estime de soi et des amis, des groupes et des projets à long terme : gardez une marge dans votre agenda pour un imprévu.\n\nPrenez ce qui vous aide et laissez le reste.",
+      "vierge": "Vierge, ce lundi tourne autour du domaine des échanges, des messages et des petits trajets. Une conversation révèle plus que ses mots, et poser une question simple vous apporte l’information qui vous manquait.\n\nLe carré de la Lune à Jupiter, dans votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous, peut grossir une inquiétude ou une envie : vérifiez les faits avant de réagir. Le soir, la Lune rejoint Mercure en Sagittaire, dans votre secteur du foyer, de la famille et des racines, et le trigone exact entre Mercure et Neptune, relié à votre domaine de l’argent partagé, de l’intimité et des liens profonds, vous aide à y trouver des mots doux et inspirés. Mars reste au carré d’Uranus entre vos secteurs de l’identité, du corps et de l’image que vous donnez et de la carrière, de la réputation et des objectifs publics : gardez une marge dans votre agenda pour un imprévu.\n\nLisez cela comme l’ambiance du jour, pas comme une règle.",
+      "balance": "Balance, le secteur clé pour vous ce lundi est le domaine de l’argent, des biens et de l’estime de soi. L’argent et la sécurité demandent un regard lucide, et régler un petit paiement ou une facture en attente vous libère l’esprit.\n\nLe carré de la Lune à Jupiter, dans votre domaine des amis, des groupes et des projets à long terme, peut grossir une inquiétude ou une envie : vérifiez les faits avant de réagir. Le soir, la Lune rejoint Mercure en Sagittaire, dans votre secteur des échanges, des messages et des petits trajets, et le trigone exact entre Mercure et Neptune, relié à votre domaine du couple et des relations en face à face, vous aide à y trouver des mots doux et inspirés. Mars reste au carré d’Uranus entre vos secteurs du repos, du monde intérieur et de ce que vous gardez pour vous et des voyages, des études et des convictions : gardez une marge dans votre agenda pour un imprévu.\n\nC’est vous qui décidez.",
+      "scorpion": "Scorpion, la Lune termine son passage dans votre signe et souligne le domaine de l’identité, du corps et de l’image que vous donnez. Ce lundi invite à boucler un cycle en douceur : terminez ce que vous avez commencé plutôt que de lancer quelque chose de neuf.\n\nLe carré de la Lune à Jupiter, dans votre domaine de la carrière, de la réputation et des objectifs publics, peut grossir une inquiétude ou une envie : vérifiez les faits avant de réagir. Le soir, la Lune rejoint Mercure en Sagittaire, dans votre secteur de l’argent, des biens et de l’estime de soi, et le trigone exact entre Mercure et Neptune, relié à votre domaine du travail quotidien, de la santé et des routines, vous aide à y trouver des mots doux et inspirés. Mars reste au carré d’Uranus entre vos secteurs des amis, des groupes et des projets à long terme et de l’argent partagé, de l’intimité et des liens profonds : gardez une marge dans votre agenda pour un imprévu.\n\nUtilisez-le comme une direction, pas comme une prévision gravée dans le marbre.",
+      "sagittaire": "Sagittaire, avant que la Lune n’entre dans votre signe ce soir, la journée se tourne vers le domaine du repos, du monde intérieur et de ce que vous gardez pour vous. La fatigue est un signal, pas une faiblesse, et vous coucher plus tôt ce soir prépare un meilleur départ pour le nouveau cycle.\n\nLe carré de la Lune à Jupiter, dans votre domaine des voyages, des études et des convictions, peut grossir une inquiétude ou une envie : vérifiez les faits avant de réagir. Le soir, la Lune rejoint Mercure en Sagittaire, dans votre secteur de l’identité, du corps et de l’image que vous donnez, et le trigone exact entre Mercure et Neptune, relié à votre domaine de l’amour, du plaisir et de la créativité, vous aide à y trouver des mots doux et inspirés. Mars reste au carré d’Uranus entre vos secteurs de la carrière, de la réputation et des objectifs publics et du couple et des relations en face à face : gardez une marge dans votre agenda pour un imprévu.\n\nPrenez ce qui vous aide et laissez le reste.",
+      "capricorne": "Capricorne, ce sept décembre met en avant le domaine des amis, des groupes et des projets à long terme. Amis et groupes montrent qui est vraiment là pour vous, et remercier une personne fidèle réchauffe la journée.\n\nLe carré de la Lune à Jupiter, dans votre domaine de l’argent partagé, de l’intimité et des liens profonds, peut grossir une inquiétude ou une envie : vérifiez les faits avant de réagir. Le soir, la Lune rejoint Mercure en Sagittaire, dans votre secteur du repos, du monde intérieur et de ce que vous gardez pour vous, et le trigone exact entre Mercure et Neptune, relié à votre domaine du foyer, de la famille et des racines, vous aide à y trouver des mots doux et inspirés. Mars reste au carré d’Uranus entre vos secteurs des voyages, des études et des convictions et du travail quotidien, de la santé et des routines : gardez une marge dans votre agenda pour un imprévu.\n\nLisez cela comme l’ambiance du jour, pas comme une règle.",
+      "verseau": "Verseau, la Lune noire de fin de cycle vous oriente vers le domaine de la carrière, de la réputation et des objectifs publics. Les questions de carrière sont chargées d’émotion aujourd’hui, et faire le bilan de ce que vous avez accompli cette année vous stabilise avant la suite.\n\nLe carré de la Lune à Jupiter, dans votre domaine du couple et des relations en face à face, peut grossir une inquiétude ou une envie : vérifiez les faits avant de réagir. Le soir, la Lune rejoint Mercure en Sagittaire, dans votre secteur des amis, des groupes et des projets à long terme, et le trigone exact entre Mercure et Neptune, relié à votre domaine des échanges, des messages et des petits trajets, vous aide à y trouver des mots doux et inspirés. Mars reste au carré d’Uranus entre vos secteurs de l’argent partagé, de l’intimité et des liens profonds et de l’amour, du plaisir et de la créativité : gardez une marge dans votre agenda pour un imprévu.\n\nC’est vous qui décidez.",
+      "poissons": "Poissons, le début de semaine se concentre sur le domaine des voyages, des études et des convictions. Votre esprit veut sortir de la routine, et prévoir une formation, un voyage ou une nouvelle lecture donne une direction à cette énergie.\n\nLe carré de la Lune à Jupiter, dans votre domaine du travail quotidien, de la santé et des routines, peut grossir une inquiétude ou une envie : vérifiez les faits avant de réagir. Le soir, la Lune rejoint Mercure en Sagittaire, dans votre secteur de la carrière, de la réputation et des objectifs publics, et le trigone exact entre Mercure et Neptune, relié à votre domaine de l’argent, des biens et de l’estime de soi, vous aide à y trouver des mots doux et inspirés. Mars reste au carré d’Uranus entre vos secteurs du couple et des relations en face à face et du foyer, de la famille et des racines : gardez une marge dans votre agenda pour un imprévu.\n\nUtilisez-le comme une direction, pas comme une prévision gravée dans le marbre."
+    }
+  }
+}
