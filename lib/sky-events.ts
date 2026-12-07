@@ -7,9 +7,9 @@ import { SIGN_IDS, signPath, weekPath, type SignId } from './zodiac/signs.ts';
  * positions géocentriques apparentes), recoupées avec des tables publiées (astro-seek, otldr).
  */
 export type SkyLocale = 'fr' | 'en';
-export type SkyEventId = 'leonids2026' | 'mercuryVenusDirect' | 'newMoonScorpio' | 'fullMoonGemini' | 'sagittariusSeason' | 'mercuryRetrograde2027' | 'eclipses2027' | 'marsRetrograde2027' | 'fullMoons2027' | 'newMoons2027' | 'jupiterVirgo2027' | 'saturnRetrograde2027' | 'uranusGemini2027' | 'neptuneAries2027' | 'retrogrades2027';
+export type SkyEventId = 'leonids2026' | 'mercuryVenusDirect' | 'newMoonScorpio' | 'fullMoonGemini' | 'sagittariusSeason' | 'mercuryRetrograde2027' | 'eclipses2027' | 'marsRetrograde2027' | 'fullMoons2027' | 'newMoons2027' | 'jupiterVirgo2027' | 'saturnRetrograde2027' | 'uranusGemini2027' | 'neptuneAries2027' | 'retrogrades2027' | 'equinoxes2027' | 'venus2027';
 
-export const SKY_EVENT_IDS: SkyEventId[] = ['leonids2026', 'mercuryVenusDirect', 'newMoonScorpio', 'fullMoonGemini', 'sagittariusSeason', 'mercuryRetrograde2027', 'eclipses2027', 'marsRetrograde2027', 'fullMoons2027', 'newMoons2027', 'jupiterVirgo2027', 'saturnRetrograde2027', 'uranusGemini2027', 'neptuneAries2027', 'retrogrades2027'];
+export const SKY_EVENT_IDS: SkyEventId[] = ['leonids2026', 'mercuryVenusDirect', 'newMoonScorpio', 'fullMoonGemini', 'sagittariusSeason', 'mercuryRetrograde2027', 'eclipses2027', 'marsRetrograde2027', 'fullMoons2027', 'newMoons2027', 'jupiterVirgo2027', 'saturnRetrograde2027', 'uranusGemini2027', 'neptuneAries2027', 'retrogrades2027', 'equinoxes2027', 'venus2027'];
 export const SKY_EVENTS_ORIGIN = 'https://callastral.com';
 export const SKY_EVENTS_PUBLISHED = '2026-10-30';
 
@@ -30,6 +30,8 @@ export const SKY_EVENT_PUBLISHED: Record<SkyEventId, string> = {
   uranusGemini2027: '2026-11-18',
   neptuneAries2027: '2026-11-20',
   retrogrades2027: '2026-11-20',
+  equinoxes2027: '2026-12-07',
+  venus2027: '2026-12-07',
 };
 
 /** Dernière modification (titres et maillage revus le 02/11/2026). */
@@ -39,16 +41,18 @@ export const SKY_EVENT_MODIFIED: Record<SkyEventId, string> = {
   newMoonScorpio: '2026-11-02',
   fullMoonGemini: '2026-11-02',
   sagittariusSeason: '2026-11-02',
-  mercuryRetrograde2027: '2026-11-09',
-  eclipses2027: '2026-11-09',
-  marsRetrograde2027: '2026-11-11',
-  fullMoons2027: '2026-11-11',
+  mercuryRetrograde2027: '2026-12-07',
+  eclipses2027: '2026-12-07',
+  marsRetrograde2027: '2026-12-07',
+  fullMoons2027: '2026-12-07',
   newMoons2027: '2026-11-16',
   jupiterVirgo2027: '2026-11-16',
   saturnRetrograde2027: '2026-11-18',
   uranusGemini2027: '2026-11-18',
-  neptuneAries2027: '2026-11-20',
+  neptuneAries2027: '2026-12-07',
   retrogrades2027: '2026-11-20',
+  equinoxes2027: '2026-12-07',
+  venus2027: '2026-12-07',
 };
 
 export const SKY_EVENT_PATHS: Record<SkyEventId, Record<SkyLocale, string>> = {
@@ -67,6 +71,8 @@ export const SKY_EVENT_PATHS: Record<SkyEventId, Record<SkyLocale, string>> = {
   uranusGemini2027: { en: '/en/uranus-in-gemini-2027', fr: '/fr/uranus-en-gemeaux-2027' },
   neptuneAries2027: { en: '/en/neptune-in-aries-2027', fr: '/fr/neptune-en-belier-2027' },
   retrogrades2027: { en: '/en/retrograde-planets-2027', fr: '/fr/planetes-retrogrades-2027' },
+  equinoxes2027: { en: '/en/equinox-solstice-2027', fr: '/fr/equinoxes-solstices-2027' },
+  venus2027: { en: '/en/venus-2027', fr: '/fr/venus-2027' },
 };
 
 /** Même convention que les pages GEO : x-default = FR. */
@@ -419,6 +425,8 @@ export function signRows(event: SkyEventId, locale: SkyLocale): SkySignRow[] {
       text = signRows2027d(event, locale, index);
     } else if (event === 'neptuneAries2027' || event === 'retrogrades2027') {
       text = signRows2027e(event, locale, index);
+    } else if (event === 'equinoxes2027' || event === 'venus2027') {
+      text = signRows2027f(event, locale, index);
     } else if (event === 'leonids2026') {
       const h = solarHouse(index, 4);
       text = locale === 'fr'
@@ -861,7 +869,7 @@ export const SKY_EVENT_LABELS: Record<SkyEventId, Record<SkyLocale, string>> = {
   newMoonScorpio: { en: 'New Moon in Scorpio on 9 November 2026', fr: 'Nouvelle Lune en Scorpion du 9 novembre 2026' },
   fullMoonGemini: { en: 'Full Moon in Gemini (Beaver supermoon) on 24 November 2026', fr: 'Pleine Lune en Gémeaux (super Lune) du 24 novembre 2026' },
   sagittariusSeason: { en: 'Sagittarius season 2026: 22 November to 21 December', fr: 'Saison du Sagittaire 2026 : du 22 novembre au 21 décembre' },
-  mercuryRetrograde2027: { en: 'Mercury retrograde 2027: dates and times of the 3 periods', fr: 'Mercure rétrograde 2027 : dates et heures des 3 périodes' },
+  mercuryRetrograde2027: { en: 'Mercury retrograde 2027: dates and times of the 3 periods', fr: 'Mercure rétrograde 2027 : les 3 dates exactes (heure Paris)' },
   eclipses2027: { en: 'Eclipses 2027: dates, times and effects by sign', fr: 'Éclipses 2027 : dates, heures et effets par signe' },
   marsRetrograde2027: { en: 'Mars retrograde 2027: 10 January to 1 April', fr: 'Mars rétrograde 2027 : du 10 janvier au 1er avril' },
   fullMoons2027: { en: 'Full Moon calendar 2027: the 12 Full Moons', fr: 'Calendrier des Pleines Lunes 2027 : les 12 dates' },
@@ -871,6 +879,8 @@ export const SKY_EVENT_LABELS: Record<SkyEventId, Record<SkyLocale, string>> = {
   uranusGemini2027: { en: 'Uranus in Gemini 2027: dates, retrograde and effects by sign', fr: 'Uranus en Gémeaux 2027 : dates, rétrograde et effets par signe' },
   neptuneAries2027: { en: 'Neptune in Aries 2027: retrograde dates and effects by sign', fr: 'Neptune en Bélier 2027 : rétrograde et effets par signe' },
   retrogrades2027: { en: 'Retrograde planets 2027: the full calendar', fr: 'Planètes rétrogrades 2027 : le calendrier complet' },
+  equinoxes2027: { en: 'Equinoxes and solstices 2027: exact dates and times', fr: 'Équinoxes et solstices 2027 : dates et heures exactes' },
+  venus2027: { en: 'Venus 2027: dates in every sign, no retrograde', fr: 'Vénus 2027 : dates dans chaque signe, sans rétrograde' },
 };
 
 function fullMoonCopy(locale: SkyLocale): SkyEventCopy {
@@ -1387,7 +1397,7 @@ function mercuryRetro2027Copy(locale: SkyLocale): SkyEventCopy {
       locale,
       path,
       title: 'Mercure rétrograde 2027 : dates et heures des 3 périodes',
-      description: 'Mercure rétrograde 2027 : du 9/02 au 3/03, du 10/06 au 4/07 et du 7 au 28/10. Heures de Paris et UTC, ombres et effets pour les 12 signes.',
+      description: 'Quand Mercure est-il rétrograde en 2027 ? Du 9 février au 3 mars, du 10 juin au 4 juillet et du 7 au 28 octobre. Heures exactes, ombres, conseils par signe.',
       h1: 'Mercure rétrograde 2027 : les trois périodes, avec les heures',
       breadcrumb: 'Mercure rétrograde 2027',
       answer: [
@@ -1481,8 +1491,8 @@ function mercuryRetro2027Copy(locale: SkyLocale): SkyEventCopy {
     id: 'mercuryRetrograde2027',
     locale,
     path,
-    title: 'Mercury Retrograde 2027: Dates and Times (3 Periods)',
-    description: 'Mercury retrograde 2027: 9 Feb to 3 Mar, 10 Jun to 4 Jul and 7 to 28 Oct. Paris and UTC times, shadow dates and what each period means for 12 signs.',
+    title: 'Mercury Retrograde 2027 Dates: When It Starts and Ends',
+    description: 'When is Mercury retrograde in 2027? 9 Feb to 3 Mar, 10 Jun to 4 Jul and 7 to 28 Oct. Exact UTC and Paris times, shadow periods and tips for all 12 signs.',
     h1: 'Mercury retrograde 2027: the three periods, with times',
     breadcrumb: 'Mercury retrograde 2027',
     answer: [
@@ -1582,8 +1592,8 @@ function eclipses2027Copy(locale: SkyLocale): SkyEventCopy {
       id: 'eclipses2027',
       locale,
       path,
-      title: 'Éclipses 2027 : dates, heures et où les voir',
-      description: 'Éclipses 2027 : annulaire le 6/02, totale le 2/08 (6 min 23 s, Espagne) et 3 éclipses de Lune pénombrales. Heures de Paris et UTC, effets par signe.',
+      title: 'Éclipses 2027 : éclipse totale du 2 août et calendrier',
+      description: 'Éclipse totale de Soleil le 2 août 2027 (Espagne, 6 min 23 s), annulaire le 6 février, 3 éclipses de Lune pénombrales. Heures de Paris et UTC, effets par signe.',
       h1: 'Éclipses 2027 : calendrier, heures et effets par signe',
       breadcrumb: 'Éclipses 2027',
       answer: [
@@ -1671,8 +1681,8 @@ function eclipses2027Copy(locale: SkyLocale): SkyEventCopy {
     id: 'eclipses2027',
     locale,
     path,
-    title: 'Eclipses 2027: Dates, Times and Where to See Them',
-    description: 'Eclipses 2027: annular solar 6 Feb, total solar 2 Aug (6 min 23 s, Spain) and 3 penumbral lunar eclipses. Paris and UTC times, effects by sign.',
+    title: 'Eclipses 2027: Total Solar Eclipse of 2 August and Calendar',
+    description: 'Total solar eclipse on 2 August 2027 (Spain, 6 min 23 s), annular eclipse on 6 February and 3 penumbral lunar eclipses. UTC and Paris times, effects by sign.',
     h1: 'Eclipses 2027: calendar, times and effects by sign',
     breadcrumb: 'Eclipses 2027',
     answer: [
@@ -1867,8 +1877,8 @@ function marsRetro2027Copy(locale: SkyLocale): SkyEventCopy {
       id: 'marsRetrograde2027',
       locale,
       path,
-      title: 'Mars rétrograde 2027 : dates, heures et ombre',
-      description: 'Mars rétrograde du 10 janvier au 1er avril 2027, de 10°26′ Vierge à 20°56′ Lion. Heures de Paris et UTC, ombre, opposition du 19/02 et 12 signes.',
+      title: 'Mars rétrograde 2027 : du 10 janvier au 1er avril',
+      description: 'Mars rétrograde du 10 janvier au 1er avril 2027, de la Vierge au Lion : heures Paris et UTC, période d’ombre, opposition du 19 février, effets par signe.',
       h1: 'Mars rétrograde 2027 : dates, heures et effets par signe',
       breadcrumb: 'Mars rétrograde 2027',
       answer: [
@@ -1958,8 +1968,8 @@ function marsRetro2027Copy(locale: SkyLocale): SkyEventCopy {
     id: 'marsRetrograde2027',
     locale,
     path,
-    title: 'Mars Retrograde 2027: Dates, Times and Shadow',
-    description: 'Mars retrograde runs 10 January to 1 April 2027, from 10°26′ Virgo to 20°56′ Leo. Paris and UTC times, shadow dates, 19 Feb opposition and 12 signs.',
+    title: 'Mars Retrograde 2027: 10 January to 1 April, Virgo to Leo',
+    description: 'When is Mars retrograde in 2027? 10 January to 1 April, moving back from Virgo into Leo. Exact UTC and Paris times, shadow period, opposition, 12 signs.',
     h1: 'Mars retrograde 2027: dates, times and effects by sign',
     breadcrumb: 'Mars retrograde 2027',
     answer: [
@@ -2060,8 +2070,8 @@ function fullMoons2027Copy(locale: SkyLocale): SkyEventCopy {
       id: 'fullMoons2027',
       locale,
       path,
-      title: 'Pleines Lunes 2027 : calendrier, heures et signes',
-      description: 'Les 12 Pleines Lunes de 2027 : du 22 janvier (super Lune en Lion) au 13 décembre (Gémeaux). Heures de Paris et UTC, signes, éclipses et effets par signe.',
+      title: 'Pleine Lune 2027 : les 12 dates, heures et signes',
+      description: 'Calendrier des Pleines Lunes 2027 : 12 dates avec heure de Paris et UTC, signe, nom traditionnel, super Lune du 22 janvier et éclipses. Effets par signe.',
       h1: 'Calendrier des Pleines Lunes 2027 : dates, heures et signes',
       breadcrumb: 'Pleines Lunes 2027',
       answer: [
@@ -2142,8 +2152,8 @@ function fullMoons2027Copy(locale: SkyLocale): SkyEventCopy {
     id: 'fullMoons2027',
     locale,
     path,
-    title: 'Full Moon Calendar 2027: Dates, Times and Signs',
-    description: 'All 12 Full Moons of 2027, from 22 January (supermoon in Leo) to 13 December (Gemini). Paris and UTC times, signs, Moon names, eclipses and effects by sign.',
+    title: 'Full Moon 2027: All 12 Dates, Times, Signs and Names',
+    description: 'Full Moon calendar 2027: the 12 dates with UTC and Paris times, zodiac sign, traditional names (Wolf Moon to Cold Moon), the 22 January supermoon and eclipses.',
     h1: 'Full Moon calendar 2027: dates, times and signs',
     breadcrumb: 'Full Moons 2027',
     answer: [
@@ -3254,7 +3264,10 @@ const METHOD_NEP: Record<SkyLocale, string> = {
 function neptuneAries2027Copy(locale: SkyLocale): SkyEventCopy {
   const t = (iso: string) => bothIso(iso, locale);
   const path = SKY_EVENT_PATHS.neptuneAries2027[locale];
-  const links = [link2027(locale), ...commonLinks(locale)];
+  const aries2027 = locale === 'fr'
+    ? { href: '/fr/horoscope-2027/belier', label: 'Horoscope 2027 du Bélier : Neptune et Saturne dans votre signe' }
+    : { href: '/fr/horoscope-2027/belier', label: 'Aries horoscope 2027: Neptune and Saturn in your sign (in French)' };
+  const links = [link2027(locale), aries2027, ...commonLinks(locale)];
   if (locale === 'fr') {
     return {
       id: 'neptuneAries2027',
@@ -3663,6 +3676,550 @@ function retrogrades2027Copy(locale: SkyLocale): SkyEventCopy {
   };
 }
 
+
+/** Équinoxes, solstices et entrées du Soleil 2026-2028 (UTC, arrondi à la minute), DE440, calculé le 07/12/2026 (/workspace/callastral-growth/eq-ven-2027.py). */
+export const EQ2027 = {
+  solsticeDec2026: '2026-12-21T20:50:00Z',
+  aquarius: '2027-01-20T07:30:00Z',
+  pisces: '2027-02-18T21:33:00Z',
+  equinoxMar: '2027-03-20T20:25:00Z',
+  taurus: '2027-04-20T07:18:00Z',
+  gemini: '2027-05-21T06:18:00Z',
+  solsticeJun: '2027-06-21T14:11:00Z',
+  leo: '2027-07-23T01:05:00Z',
+  virgo: '2027-08-23T08:14:00Z',
+  equinoxSep: '2027-09-23T06:02:00Z',
+  scorpio: '2027-10-23T15:33:00Z',
+  sagittarius: '2027-11-22T13:16:00Z',
+  solsticeDec: '2027-12-22T02:42:00Z',
+  equinoxMar2028: '2028-03-20T02:17:00Z',
+} as const;
+
+/** Saison de chaque signe en 2027 (index 0 = Bélier) ; le Capricorne commence au solstice de décembre 2026. */
+const SUN_SEASON_2027: [string, string][] = [
+  [EQ2027.equinoxMar, EQ2027.taurus],
+  [EQ2027.taurus, EQ2027.gemini],
+  [EQ2027.gemini, EQ2027.solsticeJun],
+  [EQ2027.solsticeJun, EQ2027.leo],
+  [EQ2027.leo, EQ2027.virgo],
+  [EQ2027.virgo, EQ2027.equinoxSep],
+  [EQ2027.equinoxSep, EQ2027.scorpio],
+  [EQ2027.scorpio, EQ2027.sagittarius],
+  [EQ2027.sagittarius, EQ2027.solsticeDec],
+  [EQ2027.solsticeDec2026, EQ2027.aquarius],
+  [EQ2027.aquarius, EQ2027.pisces],
+  [EQ2027.pisces, EQ2027.equinoxMar],
+];
+
+/** Vénus 2026-2028 (UTC), DE440, calculé le 07/12/2026 (/workspace/callastral-growth/eq-ven-2027.py et ven-conj-2027.py). */
+export const V2027 = {
+  directPrev: '2026-11-14T00:27:00Z',
+  conjPluto: '2027-03-06T13:47:00Z',
+  conjNeptune: '2027-04-24T10:56:00Z',
+  conjSaturn: '2027-05-07T18:48:00Z',
+  conjUranus: '2027-06-14T02:19:00Z',
+  superior: '2027-08-12T00:21:00Z',
+  conjJupiter: '2027-08-26T03:00:00Z',
+  conjMars: '2027-11-25T01:36:00Z',
+  conjPluto2: '2027-12-24T10:55:00Z',
+} as const;
+
+/** Entrées de Vénus dans les signes (UTC) : [instant, index du signe]. */
+export const VENUS_INGRESS_2027: [string, number][] = [
+  ['2026-12-04T08:13:00Z', 7],
+  ['2027-01-07T08:53:00Z', 8],
+  ['2027-02-03T14:31:00Z', 9],
+  ['2027-03-01T06:32:00Z', 10],
+  ['2027-03-26T08:17:00Z', 11],
+  ['2027-04-20T03:57:00Z', 0],
+  ['2027-05-14T21:02:00Z', 1],
+  ['2027-06-08T12:33:00Z', 2],
+  ['2027-07-03T02:02:00Z', 3],
+  ['2027-07-27T12:31:00Z', 4],
+  ['2027-08-20T19:43:00Z', 5],
+  ['2027-09-14T00:25:00Z', 6],
+  ['2027-10-08T03:59:00Z', 7],
+  ['2027-11-01T07:35:00Z', 8],
+  ['2027-11-25T11:59:00Z', 9],
+  ['2027-12-19T18:40:00Z', 10],
+  ['2028-01-13T07:20:00Z', 11],
+];
+
+function dayParis(iso: string, locale: SkyLocale, withYear = false): string {
+  const s = new Intl.DateTimeFormat(locale === 'fr' ? 'fr-FR' : 'en-GB', { day: 'numeric', month: 'long', ...(withYear ? { year: 'numeric' as const } : {}), timeZone: 'Europe/Paris' }).format(new Date(iso));
+  return locale === 'fr' ? s.replace(/^1 /, '1er ') : s;
+}
+
+function yearParis(iso: string): number {
+  return Number(new Intl.DateTimeFormat('en-GB', { year: 'numeric', timeZone: 'Europe/Paris' }).format(new Date(iso)));
+}
+
+/** Périodes de Vénus dans un signe pendant l’année 2027, en dates de Paris. */
+function venusPeriods(sign: number, locale: SkyLocale): string {
+  const parts: string[] = [];
+  for (let i = 0; i < VENUS_INGRESS_2027.length - 1; i++) {
+    if (VENUS_INGRESS_2027[i][1] !== sign) continue;
+    const from = VENUS_INGRESS_2027[i][0];
+    const to = VENUS_INGRESS_2027[i + 1][0];
+    if (yearParis(from) < 2027) parts.push(locale === 'fr' ? `jusqu’au ${dayParis(to, 'fr')}` : `until ${dayParis(to, 'en')}`);
+    else if (yearParis(to) > 2027) parts.push(locale === 'fr' ? `à partir du ${dayParis(from, 'fr')} (jusqu’au ${dayParis(to, 'fr', true)})` : `from ${dayParis(from, 'en')} (until ${dayParis(to, 'en', true)})`);
+    else parts.push(locale === 'fr' ? `du ${dayParis(from, 'fr')} au ${dayParis(to, 'fr')}` : `from ${dayParis(from, 'en')} to ${dayParis(to, 'en')}`);
+  }
+  return listJoin(parts, locale);
+}
+
+const VENUS_2027_EXTRA: Record<SkyLocale, Partial<Record<number, string>>> = {
+  en: {
+    0: 'While in your sign, Venus meets Neptune on 24 April and Saturn on 7 May: a dream to make concrete, and a relationship that asks for a clear commitment.',
+    1: 'Venus rules your sign: with no retrograde in 2027, love and money plans can move forward all year without a long pause.',
+    2: 'On 14 June Venus meets Uranus in your sign: a sudden attraction, a new style or an offer you did not expect.',
+    3: 'From 27 July to 20 August Venus is in Leo, your money sector, and meets the Sun there on 12 August: a fresh start for what you value and what you earn.',
+    4: 'On 12 August Venus meets the Sun in your sign (the superior conjunction): the start of a new Venus cycle, read as a fresh start in love and pleasure.',
+    5: 'On 26 August Venus meets Jupiter in your sign, the classic pairing of the two benefic planets, one month after Jupiter entered Virgo.',
+    6: 'Venus rules your sign: with no retrograde in 2027, it supports your relationships, agreements and sense of balance all year.',
+    7: 'Venus spent part of autumn 2026 retrograde in Scorpio and Libra; in 2027 there is no such review, so feelings that were on hold can move again.',
+    8: 'On 25 November Venus meets Mars in your sign, only 0.3° apart: desire and action pull in the same direction.',
+    9: 'On 16 December Venus in your sign trines Jupiter in Virgo: a warm, generous day for love and for a career request.',
+    10: 'Venus meets Pluto in your sign on 6 March and again on 24 December: deep feelings, and the wish to change what no longer suits you.',
+    11: 'In astrological tradition Venus is exalted in your sign, its strongest place: these weeks are your best window of the year for love and creativity.',
+  },
+  fr: {
+    0: 'Dans votre signe, Vénus rejoint Neptune le 24 avril et Saturne le 7 mai : un rêve à concrétiser, et une relation qui demande un engagement clair.',
+    1: 'Vénus gouverne votre signe : sans rétrogradation en 2027, vos projets d’amour et d’argent peuvent avancer toute l’année sans longue pause.',
+    2: 'Le 14 juin, Vénus rejoint Uranus dans votre signe : une attirance soudaine, un nouveau style ou une offre inattendue.',
+    3: 'Du 27 juillet au 20 août, Vénus est en Lion, votre secteur de l’argent, et y rejoint le Soleil le 12 août : un nouveau départ pour ce que vous valorisez et ce que vous gagnez.',
+    4: 'Le 12 août, Vénus rejoint le Soleil dans votre signe (conjonction supérieure) : le début d’un nouveau cycle de Vénus, lu comme un nouveau départ en amour et dans les plaisirs.',
+    5: 'Le 26 août, Vénus rejoint Jupiter dans votre signe, l’alliance classique des deux planètes bénéfiques, un mois après l’entrée de Jupiter en Vierge.',
+    6: 'Vénus gouverne votre signe : sans rétrogradation en 2027, elle soutient vos relations, vos accords et votre sens de l’équilibre toute l’année.',
+    7: 'Vénus a passé une partie de l’automne 2026 rétrograde en Scorpion et en Balance ; en 2027, pas de bilan de ce type, et les sentiments mis en pause peuvent repartir.',
+    8: 'Le 25 novembre, Vénus rejoint Mars dans votre signe, à 0,3° seulement : le désir et l’action vont dans le même sens.',
+    9: 'Le 16 décembre, Vénus dans votre signe forme un trigone à Jupiter en Vierge : une journée chaleureuse pour l’amour et pour une demande professionnelle.',
+    10: 'Vénus rejoint Pluton dans votre signe le 6 mars puis le 24 décembre : des sentiments profonds, et l’envie de changer ce qui ne vous convient plus.',
+    11: 'Selon la tradition astrologique, Vénus est exaltée dans votre signe, sa place la plus forte : ces semaines sont votre meilleure fenêtre de l’année pour l’amour et la créativité.',
+  },
+};
+
+export function signRows2027f(event: 'equinoxes2027' | 'venus2027', locale: SkyLocale, index: number): string {
+  const name = SIGN_NAMES[locale][index];
+  const topic = (h: number) => HOUSE_TOPIC[locale][h - 1];
+  const o = (h: number) => ordinal(h, locale);
+  if (event === 'venus2027') {
+    const opp = (index + 6) % 12;
+    const extra = VENUS_2027_EXTRA[locale][index];
+    return locale === 'fr'
+      ? `Pour ${FR_ARTICLE[index]}${name}, Vénus traverse votre signe ${venusPeriods(index, 'fr')} : vos semaines les plus rayonnantes de 2027, propices à votre image, à un changement de style et à dire ce que vous aimez. Elle passe dans votre signe opposé (${SIGN_NAMES.fr[opp]}) ${venusPeriods(opp, 'fr')}, quand le couple, les contrats et les tête-à-tête passent au premier plan. ${extra}`
+      : `For ${name}, Venus moves through your sign ${venusPeriods(index, 'en')}: your most magnetic weeks of 2027, good for your image, a change of style and saying what you like. It crosses your opposite sign (${SIGN_NAMES.en[opp]}) ${venusPeriods(opp, 'en')}, when partners, contracts and one-to-one talks come first. ${extra}`;
+  }
+  const [start, end] = SUN_SEASON_2027[index];
+  const q = Math.floor(index / 3);
+  const mod = index % 3;
+  const [h0, h3, h6, h9] = [0, 3, 6, 9].map((s) => solarHouse(index, s));
+  if (locale === 'fr') {
+    const points = ['l’équinoxe de mars', 'le solstice de juin', 'l’équinoxe de septembre', 'le solstice de décembre'];
+    const season = index === 9
+      ? `le Soleil est dans votre signe du ${dayParis(start, 'fr', true)} au ${dayParis(end, 'fr', true)}, puis de nouveau à partir du ${dayParis(EQ2027.solsticeDec, 'fr')}`
+      : `le Soleil est dans votre signe du ${dayParis(start, 'fr')} au ${dayParis(end, 'fr')} 2027`;
+    const role = mod === 0
+      ? `Votre saison s’ouvre avec ${points[q]} lui-même : ce tournant de l’année fait office de nouvel an personnel.`
+      : mod === 1
+        ? `Votre saison est le cœur de la saison ouverte par ${points[q]} : le moment de consolider ce qui a commencé un mois plus tôt.`
+        : `Votre saison clôt le trimestre et se termine avec ${points[(q + 1) % 4]} : un temps pour finir, trier et préparer l’étape suivante.`;
+    return `Pour ${FR_ARTICLE[index]}${name}, ${season}. ${role} L’équinoxe de mars tombe dans votre maison solaire ${h0} (${topic(h0)}) et celui de septembre dans votre maison ${h6} (${topic(h6)}) ; le solstice de juin éclaire votre maison ${h3} (${topic(h3)}) et celui de décembre votre maison ${h9} (${topic(h9)}).`;
+  }
+  const points = ['the March equinox', 'the June solstice', 'the September equinox', 'the December solstice'];
+  const season = index === 9
+    ? `the Sun is in your sign from ${dayParis(start, 'en', true)} to ${dayParis(end, 'en', true)}, then again from ${dayParis(EQ2027.solsticeDec, 'en')}`
+    : `the Sun is in your sign from ${dayParis(start, 'en')} to ${dayParis(end, 'en')} 2027`;
+  const role = mod === 0
+    ? `Your season opens with ${points[q]} itself, so this turning point of the year works as your personal new year.`
+    : mod === 1
+      ? `Your season is the heart of the season opened by ${points[q]}: the time to consolidate what began a month earlier.`
+      : `Your season closes the quarter and ends with ${points[(q + 1) % 4]}: a time to finish, sort out and prepare the next step.`;
+  return `For ${name}, ${season}. ${role} The March equinox falls in your ${o(h0)} solar house (${topic(h0)}) and the September equinox in your ${o(h6)} (${topic(h6)}); the June solstice lights up your ${o(h3)} (${topic(h3)}) and the December solstice your ${o(h9)} (${topic(h9)}).`;
+}
+
+const METHOD_EQ: Record<SkyLocale, string> = {
+  en: 'Method: equinoxes, solstices and the Sun’s sign changes were computed by Callastral with the NASA JPL DE440 ephemeris (geocentric apparent longitude of the Sun, tropical zodiac) and rounded to the nearest minute; they match published almanac times to within a minute. Sunrise and sunset are for central Paris with standard refraction. Paris time is UTC+1 in winter and UTC+2 from 28 March to 31 October 2027.',
+  fr: 'Méthode : équinoxes, solstices et changements de signe du Soleil calculés par Callastral avec l’éphéméride NASA JPL DE440 (longitude apparente géocentrique du Soleil, zodiaque tropical), arrondis à la minute la plus proche ; ils concordent à la minute près avec les éphémérides publiées. Lever et coucher du Soleil pour le centre de Paris, réfraction standard. L’heure de Paris est UTC+1 en hiver et UTC+2 du 28 mars au 31 octobre 2027.',
+};
+
+const METHOD_VEN: Record<SkyLocale, string> = {
+  en: 'Method: sign changes, stations, conjunctions and degrees of Venus were computed by Callastral with the NASA JPL DE440 ephemeris (geocentric, apparent positions, tropical zodiac), rounded to the nearest minute. A conjunction is the moment both planets share the same zodiac degree; in the sky they can still be a few degrees apart. Paris time is UTC+1 in winter and UTC+2 from 28 March to 31 October 2027.',
+  fr: 'Méthode : entrées en signe, stations, conjonctions et degrés de Vénus calculés par Callastral avec l’éphéméride NASA JPL DE440 (positions géocentriques apparentes, zodiaque tropical), arrondis à la minute. Une conjonction est l’instant où les deux planètes occupent le même degré du zodiaque ; dans le ciel, elles peuvent rester à quelques degrés l’une de l’autre. L’heure de Paris est UTC+1 en hiver et UTC+2 du 28 mars au 31 octobre 2027.',
+};
+
+const EQ_ROWS: [string, number, 'eq' | 'sol' | 'sign'][] = [
+  [EQ2027.solsticeDec2026, 9, 'sol'],
+  [EQ2027.aquarius, 10, 'sign'],
+  [EQ2027.pisces, 11, 'sign'],
+  [EQ2027.equinoxMar, 0, 'eq'],
+  [EQ2027.taurus, 1, 'sign'],
+  [EQ2027.gemini, 2, 'sign'],
+  [EQ2027.solsticeJun, 3, 'sol'],
+  [EQ2027.leo, 4, 'sign'],
+  [EQ2027.virgo, 5, 'sign'],
+  [EQ2027.equinoxSep, 6, 'eq'],
+  [EQ2027.scorpio, 7, 'sign'],
+  [EQ2027.sagittarius, 8, 'sign'],
+  [EQ2027.solsticeDec, 9, 'sol'],
+  [EQ2027.equinoxMar2028, 0, 'eq'],
+];
+
+function equinoxRows(locale: SkyLocale): SkyRow[] {
+  const fr = locale === 'fr';
+  const point: Record<number, [string, string]> = {
+    0: fr ? ['Équinoxe de mars', 'printemps au nord'] : ['March equinox', 'spring in the north'],
+    3: fr ? ['Solstice de juin', 'été au nord'] : ['June solstice', 'summer in the north'],
+    6: fr ? ['Équinoxe de septembre', 'automne au nord'] : ['September equinox', 'autumn in the north'],
+    9: fr ? ['Solstice de décembre', 'hiver au nord'] : ['December solstice', 'winter in the north'],
+  };
+  return EQ_ROWS.map(([iso, sign, kind]) => {
+    const name = SIGN_NAMES[locale][sign];
+    if (kind === 'sign') return rowIso(iso, locale, fr ? `Le Soleil entre en ${name}` : `Sun enters ${name}`, fr ? `0° ${name}, saison ${({ 'le ': 'du ', 'la ': 'de la ', 'les ': 'des ' } as Record<string, string>)[FR_ARTICLE[sign]]}${name}` : `0° ${name}, ${name} season`);
+    const [label, season] = point[sign];
+    return rowIso(iso, locale, label, fr ? `0° ${name}, ${season}` : `0° ${name}, ${season}`);
+  });
+}
+
+function venusRows(locale: SkyLocale): SkyRow[] {
+  const fr = locale === 'fr';
+  const ingress = VENUS_INGRESS_2027.map(([iso, sign]) => ({ iso, label: fr ? `Vénus entre en ${SIGN_NAMES.fr[sign]}` : `Venus enters ${SIGN_NAMES.en[sign]}`, detail: `0° ${SIGN_NAMES[locale][sign]}` }));
+  const events = fr
+    ? [
+        { iso: V2027.conjPluto, label: 'Conjonction Vénus-Pluton', detail: '6°18′ Verseau' },
+        { iso: V2027.conjNeptune, label: 'Conjonction Vénus-Neptune', detail: '5°12′ Bélier' },
+        { iso: V2027.conjSaturn, label: 'Conjonction Vénus-Saturne', detail: '21°23′ Bélier' },
+        { iso: V2027.conjUranus, label: 'Conjonction Vénus-Uranus', detail: '6°48′ Gémeaux' },
+        { iso: V2027.superior, label: 'Conjonction supérieure (Vénus derrière le Soleil)', detail: '19°07′ Lion' },
+        { iso: V2027.conjJupiter, label: 'Conjonction Vénus-Jupiter', detail: '6°34′ Vierge' },
+        { iso: V2027.conjMars, label: 'Conjonction Vénus-Mars', detail: '29°28′ Sagittaire' },
+        { iso: V2027.conjPluto2, label: 'Conjonction Vénus-Pluton', detail: '5°45′ Verseau' },
+      ]
+    : [
+        { iso: V2027.conjPluto, label: 'Venus conjunct Pluto', detail: '6°18′ Aquarius' },
+        { iso: V2027.conjNeptune, label: 'Venus conjunct Neptune', detail: '5°12′ Aries' },
+        { iso: V2027.conjSaturn, label: 'Venus conjunct Saturn', detail: '21°23′ Aries' },
+        { iso: V2027.conjUranus, label: 'Venus conjunct Uranus', detail: '6°48′ Gemini' },
+        { iso: V2027.superior, label: 'Superior conjunction (Venus behind the Sun)', detail: '19°07′ Leo' },
+        { iso: V2027.conjJupiter, label: 'Venus conjunct Jupiter', detail: '6°34′ Virgo' },
+        { iso: V2027.conjMars, label: 'Venus conjunct Mars', detail: '29°28′ Sagittarius' },
+        { iso: V2027.conjPluto2, label: 'Venus conjunct Pluto', detail: '5°45′ Aquarius' },
+      ];
+  return [...ingress, ...events].sort((a, b) => a.iso.localeCompare(b.iso)).map((r) => rowIso(r.iso, locale, r.label, r.detail));
+}
+
+function equinoxes2027Copy(locale: SkyLocale): SkyEventCopy {
+  const t = (iso: string) => bothIso(iso, locale);
+  const path = SKY_EVENT_PATHS.equinoxes2027[locale];
+  const links = [link2027(locale), ...commonLinks(locale)];
+  if (locale === 'fr') {
+    return {
+      id: 'equinoxes2027',
+      locale,
+      path,
+      title: 'Équinoxes et solstices 2027 : dates et heures exactes',
+      description: 'Équinoxe de printemps le 20 mars 2027 à 21 h 25 (Paris), solstice d’été le 21 juin à 16 h 11, automne le 23 septembre, hiver le 22 décembre. Dates des signes.',
+      h1: 'Équinoxes et solstices 2027 : dates, heures et saisons du zodiaque',
+      breadcrumb: 'Équinoxes et solstices 2027',
+      answer: [
+        `En 2027, l’équinoxe de printemps a lieu le ${t(EQ2027.equinoxMar)}, le solstice d’été le ${t(EQ2027.solsticeJun)}, l’équinoxe d’automne le ${t(EQ2027.equinoxSep)} et le solstice d’hiver le ${t(EQ2027.solsticeDec)}.`,
+        'Ces saisons valent pour l’hémisphère Nord ; au Sud, elles sont inversées. Chaque équinoxe et chaque solstice est aussi l’instant où le Soleil entre en Bélier, en Cancer, en Balance ou en Capricorne : il ouvre une nouvelle saison du zodiaque.',
+      ],
+      updated: 'Publié le 7 décembre 2026',
+      tableTitle: 'Équinoxes, solstices et changements de signe du Soleil 2027',
+      tableCaption: 'Calculé avec l’éphéméride NASA JPL DE440',
+      cols: ['Événement', 'Heure de Paris', 'UTC', 'Position du Soleil'],
+      rows: equinoxRows('fr'),
+      sections: [
+        {
+          h2: 'Les quatre dates de 2027 en un coup d’œil',
+          paragraphs: [
+            `L’hiver astronomique 2026-2027 commence au solstice du ${t(EQ2027.solsticeDec2026)}. Le printemps commence le 20 mars 2027 en France : c’est le premier jour du printemps. L’été commence le 21 juin, l’automne le 23 septembre et l’hiver suivant le 22 décembre 2027, à 3 h 42 du matin à Paris. L’équinoxe de printemps 2028 suivra le ${t(EQ2027.equinoxMar2028)}.`,
+            'Un équinoxe ou un solstice est un instant unique pour toute la planète ; seule la date locale change. L’équinoxe du 20 mars à 20 h 25 UTC tombe déjà le 21 mars au matin à Tokyo (5 h 25) ou à Sydney (7 h 25). Les saisons de 2027 n’ont pas la même durée : l’hiver 2026-2027 dure presque 89 jours, le printemps 92 jours et 18 heures, l’été 93 jours et 16 heures, l’automne 89 jours et 21 heures. La Terre passe au plus près du Soleil le 3 janvier 2027 et au plus loin le 5 juillet : elle va plus vite en hiver, d’où un hiver plus court.',
+          ],
+        },
+        {
+          h2: 'La durée du jour à Paris',
+          paragraphs: [
+            'Le 20 mars 2027, le Soleil se lève à Paris vers 6 h 54 et se couche vers 19 h 03, soit 12 h 09 de jour. Le 21 juin, il se lève vers 5 h 47 et se couche vers 21 h 58 : 16 h 11 de jour, la journée la plus longue de l’année. Le 23 septembre, lever vers 7 h 38 et coucher vers 19 h 47, soit 12 h 09. Le 22 décembre, lever vers 8 h 42 et coucher vers 16 h 56 : 8 h 15 de jour seulement.',
+            'Le jour d’un équinoxe dure donc un peu plus de 12 heures. La réfraction de l’atmosphère fait apparaître le Soleil avant qu’il ne passe réellement l’horizon, et le lever se compte au bord du disque, pas au centre. Les jours et les nuits de durée égale arrivent quelques jours avant l’équinoxe de mars et quelques jours après celui de septembre.',
+          ],
+        },
+        {
+          h2: 'Pourquoi les dates des signes changent chaque année',
+          paragraphs: [
+            'Les dates des signes astrologiques données dans les magazines sont des moyennes. Le Soleil change de signe à une heure précise qui varie d’une année à l’autre d’environ six heures, à cause du calendrier de 365 jours et des années bissextiles. En 2027, par exemple, le Soleil entre en Taureau le 20 avril à 9 h 18 (Paris) et en Lion le 23 juillet à 3 h 05.',
+            'Si vous êtes né le jour d’un changement de signe, seule l’heure et le lieu de naissance permettent de savoir si votre Soleil est dans un signe ou dans le suivant. Notre thème astral gratuit fait ce calcul avec la même éphéméride.',
+          ],
+        },
+        {
+          h2: 'Ce que représentent les équinoxes et les solstices en astrologie',
+          paragraphs: [
+            'Les équinoxes et les solstices marquent les quatre points cardinaux du zodiaque : 0° Bélier, 0° Cancer, 0° Balance et 0° Capricorne. Les signes qui commencent à ces dates, Bélier, Cancer, Balance et Capricorne, sont appelés cardinaux : on les associe à l’initiative et aux commencements. L’équinoxe de mars, entrée du Soleil en Bélier, est le nouvel an astrologique.',
+            'Beaucoup de personnes utilisent ces dates comme des repères : faire le point au solstice d’hiver, lancer un projet à l’équinoxe de printemps, récolter au solstice d’été, rééquilibrer à l’équinoxe d’automne. En 2027, Saturne et Neptune sont tous deux en Bélier : l’équinoxe de mars active ce signe où se jouent les grands thèmes de l’année.',
+          ],
+        },
+      ],
+      signsTitle: 'Les équinoxes et solstices 2027 pour chaque signe',
+      signsIntro: 'Dates de votre saison solaire (heure de Paris) et lecture par maisons solaires, à partir de votre signe. Votre ascendant, calculé par notre thème astral gratuit, donne les maisons exactes.',
+      adviceTitle: 'Comment utiliser les équinoxes et solstices de 2027',
+      advice: [
+        'Notez les quatre dates dans votre agenda : elles forment un rythme simple pour faire le point tous les trois mois.',
+        'Au solstice d’hiver, faites le bilan ; à l’équinoxe de mars, lancez ce qui compte pour vous ; en juin, récoltez ; en septembre, rééquilibrez.',
+        'Si vous êtes né près d’un changement de signe, vérifiez votre signe solaire exact avec votre heure de naissance.',
+        'Les saisons parlent de rythme, pas de destin : gardez un avis professionnel pour l’argent, la santé et le droit.',
+      ],
+      method: METHOD_EQ.fr,
+      faqTitle: 'Questions fréquentes',
+      faqs: [
+        { question: 'Quelle est la date de l’équinoxe de printemps 2027 ?', answer: 'Le samedi 20 mars 2027 à 21 h 25, heure de Paris (20 h 25 UTC). C’est le premier jour du printemps et l’entrée du Soleil en Bélier.' },
+        { question: 'Quand a lieu le solstice d’été 2027 ?', answer: 'Le lundi 21 juin 2027 à 16 h 11, heure de Paris (14 h 11 UTC). C’est le jour le plus long de l’année, avec environ 16 h 11 de jour à Paris.' },
+        { question: 'Quand a lieu l’équinoxe d’automne 2027 ?', answer: 'Le jeudi 23 septembre 2027 à 8 h 02, heure de Paris (6 h 02 UTC), quand le Soleil entre en Balance.' },
+        { question: 'Quand a lieu le solstice d’hiver 2027 ?', answer: 'Le mercredi 22 décembre 2027 à 3 h 42, heure de Paris (2 h 42 UTC). Le solstice d’hiver 2026 a lieu le lundi 21 décembre 2026 à 21 h 50 (20 h 50 UTC).' },
+        { question: 'Le jour de l’équinoxe dure-t-il exactement 12 heures ?', answer: 'Non. À Paris, il dure environ 12 h 09, à cause de la réfraction de l’atmosphère et de la taille du disque solaire. L’égalité jour-nuit arrive quelques jours plus tôt au printemps et quelques jours plus tard à l’automne.' },
+        { question: 'Pourquoi les dates des signes du zodiaque changent-elles ?', answer: 'Parce que l’heure d’entrée du Soleil dans chaque signe varie d’environ six heures d’une année à l’autre avec le calendrier et les années bissextiles. Les personnes nées un jour de changement de signe ont besoin de leur heure de naissance.' },
+      ],
+      ctaText: 'Un nouveau départ à préparer, un bilan à faire avant de tourner la page, un doute sur votre signe exact ? Parlez-en à voix haute avec une Conseillère ou un Conseiller Callastral, à partir de votre vrai thème. Les 3 premières minutes sont offertes, puis vous choisissez un pack à prix fixe si vous voulez continuer.',
+      ctaButton: '3 minutes offertes, sans carte',
+      linksTitle: 'Pour aller plus loin',
+      links,
+      related: { href: SKY_EVENT_PATHS.fullMoons2027.fr, label: SKY_EVENT_LABELS.fullMoons2027.fr },
+      home: 'Accueil',
+      disclaimer: DISCLAIMER.fr,
+    };
+  }
+  return {
+    id: 'equinoxes2027',
+    locale,
+    path,
+    title: 'Equinoxes and Solstices 2027: Exact Dates and Times',
+    description: 'Spring equinox 20 March 2027 at 20:25 UTC, summer solstice 21 June at 14:11 UTC, autumn equinox 23 September, winter solstice 22 December. Zodiac dates.',
+    h1: 'Equinoxes and solstices 2027: dates, times and zodiac seasons',
+    breadcrumb: 'Equinoxes and solstices 2027',
+    answer: [
+      `In 2027 the spring equinox falls on ${t(EQ2027.equinoxMar)}, the summer solstice on ${t(EQ2027.solsticeJun)}, the autumn equinox on ${t(EQ2027.equinoxSep)} and the winter solstice on ${t(EQ2027.solsticeDec)}.`,
+      'These seasons are for the northern hemisphere; in the southern hemisphere they are reversed. Each equinox and solstice is also the moment the Sun enters Aries, Cancer, Libra or Capricorn, so it opens a new zodiac season.',
+    ],
+    updated: 'Published 7 December 2026',
+    tableTitle: 'Equinoxes, solstices and the Sun’s sign changes in 2027',
+    tableCaption: 'Computed with the NASA JPL DE440 ephemeris',
+    cols: ['Event', 'Paris time', 'UTC', 'Sun position'],
+    rows: equinoxRows('en'),
+    sections: [
+      {
+        h2: 'The four dates of 2027 at a glance',
+        paragraphs: [
+          `Astronomical winter 2026-2027 begins at the solstice on ${t(EQ2027.solsticeDec2026)}. Spring begins on 20 March 2027 in Europe and the Americas, summer on 21 June, autumn on 23 September and the next winter on 22 December 2027, at 02:42 UTC. The 2028 spring equinox follows on ${t(EQ2027.equinoxMar2028)}.`,
+          'An equinox or a solstice is a single instant for the whole planet; only the local date changes. The equinox of 20 March at 20:25 UTC already falls on the morning of 21 March in Tokyo (05:25) and Sydney (07:25). The seasons of 2027 are not the same length: winter 2026-2027 lasts almost 89 days, spring 92 days and 18 hours, summer 93 days and 16 hours, autumn 89 days and 21 hours. Earth is closest to the Sun on 3 January 2027 and farthest on 5 July; it moves faster near the Sun, so northern winter is the shortest season.',
+        ],
+      },
+      {
+        h2: 'Day length in Paris',
+        paragraphs: [
+          'On 20 March 2027 the Sun rises in Paris at about 06:54 and sets at about 19:03, giving 12 h 09 min of daylight. On 21 June it rises at about 05:47 and sets at about 21:58: 16 h 11 min of daylight, the longest day of the year. On 23 September it rises at about 07:38 and sets at about 19:47, so 12 h 09 min. On 22 December it rises at about 08:42 and sets at about 16:56: only 8 h 15 min of daylight.',
+          'So the day of an equinox lasts a little more than 12 hours. Atmospheric refraction lifts the Sun into view before it really clears the horizon, and sunrise is counted from the edge of the disc, not its centre. Day and night of equal length come a few days before the March equinox and a few days after the September one.',
+        ],
+      },
+      {
+        h2: 'Why zodiac sign dates change every year',
+        paragraphs: [
+          'The zodiac dates printed in magazines are averages. The Sun changes sign at a precise moment that shifts by about six hours from one year to the next, because of the 365-day calendar and leap years. In 2027, for example, the Sun enters Taurus on 20 April at 07:18 UTC and Leo on 23 July at 01:05 UTC.',
+          'If you were born on the day the Sun changed sign, only your birth time and place can tell whether your Sun is in one sign or the next. Our free birth chart does this calculation with the same ephemeris.',
+        ],
+      },
+      {
+        h2: 'What equinoxes and solstices mean in astrology',
+        paragraphs: [
+          'Equinoxes and solstices mark the four cardinal points of the zodiac: 0° Aries, 0° Cancer, 0° Libra and 0° Capricorn. The signs that begin on these dates, Aries, Cancer, Libra and Capricorn, are called cardinal signs and are linked with initiative and new starts. The March equinox, when the Sun enters Aries, is the astrological new year.',
+          'Many people use these dates as checkpoints: take stock at the winter solstice, launch a project at the spring equinox, harvest at the summer solstice, rebalance at the autumn equinox. In 2027 Saturn and Neptune are both in Aries, so the March equinox activates the sign where the year’s big themes play out.',
+        ],
+      },
+    ],
+    signsTitle: 'Equinoxes and solstices 2027 for each sign',
+    signsIntro: 'Dates of your Sun season (Paris time) and a reading by solar houses, from your Sun sign. Your rising sign, calculated by our free birth chart, gives the exact houses.',
+    adviceTitle: 'How to use the equinoxes and solstices of 2027',
+    advice: [
+      'Put the four dates in your calendar: they give you a simple rhythm to take stock every three months.',
+      'At the winter solstice, review; at the March equinox, launch what matters to you; in June, harvest; in September, rebalance.',
+      'If you were born close to a sign change, check your exact Sun sign with your birth time.',
+      'The seasons are about rhythm, not fate: keep professional advice for money, health and legal matters.',
+    ],
+    method: METHOD_EQ.en,
+    faqTitle: 'Frequently asked questions',
+    faqs: [
+      { question: 'When is the spring equinox 2027?', answer: 'On Saturday 20 March 2027 at 20:25 UTC (21:25 Paris time, 16:25 in New York). It is the first day of spring in the northern hemisphere and the moment the Sun enters Aries.' },
+      { question: 'When is the summer solstice 2027?', answer: 'On Monday 21 June 2027 at 14:11 UTC (16:11 Paris time, 15:11 in London). It is the longest day of the year in the northern hemisphere.' },
+      { question: 'When is the autumn equinox 2027?', answer: 'On Thursday 23 September 2027 at 06:02 UTC (08:02 Paris time), when the Sun enters Libra.' },
+      { question: 'When is the winter solstice 2027?', answer: 'On Wednesday 22 December 2027 at 02:42 UTC (03:42 Paris time). The 2026 winter solstice is on Monday 21 December 2026 at 20:50 UTC.' },
+      { question: 'Is the equinox day exactly 12 hours long?', answer: 'No. In Paris it lasts about 12 h 09 min, because of atmospheric refraction and the size of the Sun’s disc. Equal day and night come a few days earlier in spring and a few days later in autumn.' },
+      { question: 'Why do zodiac sign dates change?', answer: 'Because the moment the Sun enters each sign shifts by about six hours from year to year with the calendar and leap years. People born on the day of a sign change need their birth time.' },
+    ],
+    ctaText: 'A fresh start to prepare, a review to make before you turn the page, a doubt about your exact sign? Talk it through out loud with a Callastral advisor, from your real birth chart. The first 3 minutes are free, then you choose a fixed-price pack if you want to continue.',
+    ctaButton: '3 free minutes, no card',
+    linksTitle: 'Go further',
+    links,
+    related: { href: SKY_EVENT_PATHS.fullMoons2027.en, label: SKY_EVENT_LABELS.fullMoons2027.en },
+    home: 'Home',
+    disclaimer: DISCLAIMER.en,
+  };
+}
+
+function venus2027Copy(locale: SkyLocale): SkyEventCopy {
+  const t = (iso: string) => bothIso(iso, locale);
+  const path = SKY_EVENT_PATHS.venus2027[locale];
+  const links = [link2027(locale), ...commonLinks(locale)];
+  if (locale === 'fr') {
+    return {
+      id: 'venus2027',
+      locale,
+      path,
+      title: 'Vénus 2027 : dates dans chaque signe, sans rétrograde',
+      description: 'Vénus 2027 : pas de rétrograde cette année. Dates et heures de ses entrées dans les 12 signes, rencontres avec Saturne, Jupiter et Mars, quand la voir.',
+      h1: 'Vénus 2027 : ses dates dans chaque signe et ses effets',
+      breadcrumb: 'Vénus 2027',
+      answer: [
+        `Vénus n’est jamais rétrograde en 2027 : elle avance toute l’année et traverse les 12 signes, en commençant l’année en Scorpion puis en entrant en Sagittaire le ${t(VENUS_INGRESS_2027[1][0])}.`,
+        `Sa dernière rétrogradation s’est terminée le 14 novembre 2026 et la prochaine aura lieu du 11 mai 2028 (1 h 03, Paris) au 23 juin 2028 (0 h 13, Paris), en Gémeaux. Le ${t(V2027.superior)}, Vénus passe derrière le Soleil : c’est la bascule entre l’étoile du matin et l’étoile du soir.`,
+      ],
+      updated: 'Publié le 7 décembre 2026',
+      tableTitle: 'Le calendrier de Vénus 2027',
+      tableCaption: 'Calculé avec l’éphéméride NASA JPL DE440',
+      cols: ['Événement', 'Heure de Paris', 'UTC', 'Position'],
+      rows: venusRows('fr'),
+      sections: [
+        {
+          h2: 'Vénus 2027 en un coup d’œil',
+          paragraphs: [
+            'En moyenne, Vénus fait le tour du zodiaque en un an, comme le Soleil ; entre deux rétrogradations, elle va plus vite et ne passe que 24 à 27 jours dans chaque signe. En 2027, elle ne rétrograde pas : elle passe dans les 12 signes, et quatre d’entre eux la reçoivent deux fois, le Scorpion, le Sagittaire, le Capricorne et le Verseau, une fois en début d’année et une fois en fin d’année.',
+            'Vénus est en Scorpion depuis le 4 décembre 2026, après sa rétrogradation d’automne en Scorpion et en Balance (du 3 octobre au 14 novembre 2026). Elle entrera en Poissons le 13 janvier 2028. La rétrogradation suivante commencera le 11 mai 2028 (heure de Paris) à 19°41′ Gémeaux et finira le 23 juin 2028 à 3°11′ Gémeaux.',
+          ],
+        },
+        {
+          h2: 'Étoile du matin, puis étoile du soir',
+          paragraphs: [
+            'Début 2027, Vénus est l’étoile du matin. Elle atteint sa plus grande distance apparente au Soleil le 3 janvier 2027 (47°, à l’ouest du Soleil) : c’est l’astre le plus brillant du ciel avant l’aube, au sud-est. Elle reste visible le matin pendant tout le printemps, puis se rapproche peu à peu du Soleil et disparaît dans les lueurs de l’aube au cours de l’été.',
+            `Le ${t(V2027.superior)}, Vénus est en conjonction supérieure : elle passe derrière le Soleil, à environ 259 millions de km de la Terre, et reste invisible plusieurs semaines. Elle revient ensuite comme étoile du soir, basse au sud-ouest après le coucher du Soleil à partir de l’automne, puis plus haute en décembre. Sa plus grande élongation du soir aura lieu le 22 mars 2028.`,
+          ],
+        },
+        {
+          h2: 'Les conjonctions de Vénus en 2027',
+          paragraphs: [
+            `Vénus rejoint Neptune le ${t(V2027.conjNeptune)} et Saturne le ${t(V2027.conjSaturn)}, toutes deux en Bélier, puis Uranus en Gémeaux le ${t(V2027.conjUranus)}. Avant l’aube, fin avril et début mai, Vénus et Saturne sont proches dans le ciel de l’est (0,6° le 7 mai), un spectacle à guetter bas sur l’horizon, aux jumelles si besoin.`,
+            `Le ${t(V2027.conjJupiter)}, Vénus rejoint Jupiter en Vierge, mais trop près du Soleil pour être observée. Le ${t(V2027.conjMars)}, elle rejoint Mars à 29° Sagittaire, à 0,3° seulement : le couple se cherche bas au sud-ouest après le coucher du Soleil. Vénus rejoint aussi Pluton en Verseau le 6 mars et le 24 décembre.`,
+          ],
+        },
+        {
+          h2: 'Ce que représente Vénus en astrologie',
+          paragraphs: [
+            'En astrologie, Vénus représente l’amour, l’attirance, l’argent, les valeurs, le plaisir et la beauté. Elle gouverne le Taureau et la Balance, elle est dite exaltée en Poissons, et considérée plus mal à l’aise en Bélier, en Scorpion et en Vierge.',
+            'Une année sans rétrogradation de Vénus est lue comme plus fluide pour les sentiments, les achats importants et les accords : pas de longue période où les ex reviennent et où les choix de cœur se remettent en question. Le passage de Vénus dans votre signe, puis dans le signe opposé, restent les deux fenêtres les plus marquantes de l’année.',
+          ],
+        },
+      ],
+      signsTitle: 'Vénus en 2027 pour chaque signe',
+      signsIntro: 'Les dates de Vénus dans votre signe et dans le signe opposé (heure de Paris), à partir de votre signe solaire. Votre thème astral gratuit montre aussi la position de votre Vénus de naissance.',
+      adviceTitle: 'Comment profiter de Vénus en 2027',
+      advice: [
+        'Repérez les semaines où Vénus traverse votre signe : c’est le bon moment pour soigner votre image, faire un premier pas ou demander ce que vous voulez.',
+        'Quand Vénus passe dans votre signe opposé, misez sur le dialogue en couple et sur les accords à deux.',
+        'Cherchez dans votre thème le signe de votre Vénus de naissance : son retour à ce degré en 2027 est un moment personnel fort.',
+        'Vénus ne remplace pas une décision réfléchie : gardez un avis professionnel pour l’argent, la santé et le droit.',
+      ],
+      method: METHOD_VEN.fr,
+      faqTitle: 'Questions fréquentes',
+      faqs: [
+        { question: 'Vénus est-elle rétrograde en 2027 ?', answer: 'Non. Vénus avance toute l’année 2027. Sa dernière rétrogradation s’est terminée le 14 novembre 2026 ; la prochaine aura lieu du 11 mai au 23 juin 2028, en Gémeaux.' },
+        { question: 'Quand Vénus est-elle dans mon signe en 2027 ?', answer: 'Bélier du 20 avril au 14 mai, Taureau du 14 mai au 8 juin, Gémeaux du 8 juin au 3 juillet, Cancer du 3 au 27 juillet, Lion du 27 juillet au 20 août, Vierge du 20 août au 14 septembre, Balance du 14 septembre au 8 octobre, Scorpion jusqu’au 7 janvier puis du 8 octobre au 1er novembre, Sagittaire du 7 janvier au 3 février puis du 1er au 25 novembre, Capricorne du 3 février au 1er mars puis du 25 novembre au 19 décembre, Verseau du 1er au 26 mars puis à partir du 19 décembre, Poissons du 26 mars au 20 avril.' },
+        { question: 'Quand voir Vénus dans le ciel en 2027 ?', answer: 'Le matin avant l’aube, de janvier au printemps, avec un maximum d’écart au Soleil le 3 janvier. Elle est invisible autour du 12 août, puis revient le soir à partir de l’automne, plus haute en décembre.' },
+        { question: 'Qu’est-ce que la conjonction supérieure du 12 août 2027 ?', answer: 'Le moment où Vénus passe derrière le Soleil, le 12 août 2027 à 2 h 21, heure de Paris (0 h 21 UTC). Elle est alors au plus loin de la Terre, environ 259 millions de km. En astrologie, elle ouvre un nouveau cycle de Vénus.' },
+        { question: 'Quand Vénus rejoint-elle Mars en 2027 ?', answer: 'Le 25 novembre 2027 à 2 h 36, heure de Paris (1 h 36 UTC), à 29°28′ Sagittaire. Les deux planètes sont à 0,3° l’une de l’autre, basses au sud-ouest après le coucher du Soleil.' },
+        { question: 'Pourquoi certains signes reçoivent-ils Vénus deux fois en 2027 ?', answer: 'Parce que Vénus parcourt un peu plus que le zodiaque complet en un an. En 2027, le Scorpion, le Sagittaire, le Capricorne et le Verseau la reçoivent en début et en fin d’année.' },
+      ],
+      ctaText: 'Une rencontre à clarifier, un couple à relancer, une décision d’argent liée au cœur ? Parlez-en à voix haute avec une Conseillère ou un Conseiller Callastral, à partir de votre vrai thème. Les 3 premières minutes sont offertes, puis vous choisissez un pack à prix fixe si vous voulez continuer.',
+      ctaButton: '3 minutes offertes, sans carte',
+      linksTitle: 'Pour aller plus loin',
+      links,
+      related: { href: SKY_EVENT_PATHS.marsRetrograde2027.fr, label: SKY_EVENT_LABELS.marsRetrograde2027.fr },
+      home: 'Accueil',
+      disclaimer: DISCLAIMER.fr,
+    };
+  }
+  return {
+    id: 'venus2027',
+    locale,
+    path,
+    title: 'Venus 2027: Dates in Every Sign and No Retrograde',
+    description: 'Venus in 2027: no retrograde this year. Dates and times of its moves through the 12 signs, its meetings with Saturn, Jupiter and Mars, and when to see it.',
+    h1: 'Venus 2027: its dates in every sign and what they mean',
+    breadcrumb: 'Venus 2027',
+    answer: [
+      `Venus is never retrograde in 2027: it moves forward all year through all 12 signs, starting the year in Scorpio and entering Sagittarius on ${t(VENUS_INGRESS_2027[1][0])}.`,
+      `Its last retrograde ended on 14 November 2026 and the next one runs from 10 May 2028 (23:03 UTC) to 22 June 2028 (22:13 UTC), in Gemini. On ${t(V2027.superior)}, Venus passes behind the Sun, the turning point between its morning-star and evening-star phases.`,
+    ],
+    updated: 'Published 7 December 2026',
+    tableTitle: 'The Venus calendar for 2027',
+    tableCaption: 'Computed with the NASA JPL DE440 ephemeris',
+    cols: ['Event', 'Paris time', 'UTC', 'Position'],
+    rows: venusRows('en'),
+    sections: [
+      {
+        h2: 'Venus 2027 at a glance',
+        paragraphs: [
+          'On average Venus goes round the zodiac in one year, like the Sun; between two retrogrades it moves faster and spends only 24 to 27 days in each sign. In 2027 it does not turn retrograde: it passes through all 12 signs, and four of them host it twice, Scorpio, Sagittarius, Capricorn and Aquarius, once early in the year and once at the end.',
+          'Venus has been in Scorpio since 4 December 2026, after its autumn retrograde in Scorpio and Libra (3 October to 14 November 2026). It enters Pisces on 13 January 2028. The next retrograde begins on 10 May 2028 at 19°41′ Gemini (UTC) and ends on 22 June 2028 at 3°11′ Gemini.',
+        ],
+      },
+      {
+        h2: 'Morning star, then evening star',
+        paragraphs: [
+          'In early 2027 Venus is the morning star. It reaches its greatest apparent distance from the Sun on 3 January 2027 (47°, west of the Sun): the brightest object in the pre-dawn sky, in the south-east. It stays visible in the morning all through spring, then slowly closes in on the Sun and fades into the dawn glow during the summer.',
+          `On ${t(V2027.superior)} Venus reaches superior conjunction: it passes behind the Sun, about 259 million km from Earth, and stays out of sight for several weeks. It then returns as the evening star, low in the south-west after sunset from the autumn, and higher in December. Its next greatest evening elongation is on 22 March 2028.`,
+        ],
+      },
+      {
+        h2: 'The Venus conjunctions of 2027',
+        paragraphs: [
+          `Venus meets Neptune on ${t(V2027.conjNeptune)} and Saturn on ${t(V2027.conjSaturn)}, both in Aries, then Uranus in Gemini on ${t(V2027.conjUranus)}. Before dawn in late April and early May, Venus and Saturn are close in the eastern sky (0.6° on 7 May), a sight to look for low on the horizon, with binoculars if needed.`,
+          `On ${t(V2027.conjJupiter)} Venus meets Jupiter in Virgo, but too close to the Sun to be seen. On ${t(V2027.conjMars)} it meets Mars at 29° Sagittarius, only 0.3° apart: look for the pair low in the south-west after sunset. Venus also meets Pluto in Aquarius on 6 March and 24 December.`,
+        ],
+      },
+      {
+        h2: 'What Venus means in astrology',
+        paragraphs: [
+          'In astrology Venus stands for love, attraction, money, values, pleasure and beauty. It rules Taurus and Libra, is said to be exalted in Pisces, and is considered less at ease in Aries, Scorpio and Virgo.',
+          'A year without a Venus retrograde is read as smoother for feelings, big purchases and agreements: no long stretch when exes come back and matters of the heart are called into question. Venus crossing your sign, then your opposite sign, remain the two strongest windows of the year.',
+        ],
+      },
+    ],
+    signsTitle: 'Venus in 2027 for each sign',
+    signsIntro: 'The dates of Venus in your sign and in your opposite sign (Paris time), from your Sun sign. Your free birth chart also shows where your natal Venus sits.',
+    adviceTitle: 'How to make the most of Venus in 2027',
+    advice: [
+      'Mark the weeks when Venus crosses your sign: a good time to care for your image, make the first move or ask for what you want.',
+      'When Venus is in your opposite sign, focus on talking things through as a couple and on agreements made together.',
+      'Find the sign of your natal Venus in your birth chart: its return to that degree in 2027 is a strong personal moment.',
+      'Venus does not replace a careful decision: keep professional advice for money, health and legal matters.',
+    ],
+    method: METHOD_VEN.en,
+    faqTitle: 'Frequently asked questions',
+    faqs: [
+      { question: 'Is Venus retrograde in 2027?', answer: 'No. Venus moves forward all through 2027. Its last retrograde ended on 14 November 2026; the next one runs from 10 May to 22 June 2028 (UTC), in Gemini.' },
+      { question: 'When is Venus in my sign in 2027?', answer: 'Aries 20 April to 14 May, Taurus 14 May to 8 June, Gemini 8 June to 3 July, Cancer 3 to 27 July, Leo 27 July to 20 August, Virgo 20 August to 14 September, Libra 14 September to 8 October, Scorpio until 7 January and 8 October to 1 November, Sagittarius 7 January to 3 February and 1 to 25 November, Capricorn 3 February to 1 March and 25 November to 19 December, Aquarius 1 to 26 March and from 19 December, Pisces 26 March to 20 April.' },
+      { question: 'When can you see Venus in 2027?', answer: 'In the morning before dawn from January through spring, farthest from the Sun on 3 January. It is out of sight around 12 August, then returns in the evening sky from the autumn, higher in December.' },
+      { question: 'What is the superior conjunction of 12 August 2027?', answer: 'The moment Venus passes behind the Sun, on 12 August 2027 at 00:21 UTC (02:21 Paris time). Venus is then farthest from Earth, about 259 million km. In astrology it opens a new Venus cycle.' },
+      { question: 'When does Venus meet Mars in 2027?', answer: 'On 25 November 2027 at 01:36 UTC (02:36 Paris time), at 29°28′ Sagittarius. The two planets are 0.3° apart, low in the south-west after sunset.' },
+      { question: 'Why do some signs get Venus twice in 2027?', answer: 'Because Venus covers a little more than the whole zodiac in one year. In 2027 Scorpio, Sagittarius, Capricorn and Aquarius host it early and late in the year.' },
+    ],
+    ctaText: 'Someone new to figure out, a relationship to restart, a money decision tied to the heart? Talk it through out loud with a Callastral advisor, from your real birth chart. The first 3 minutes are free, then you choose a fixed-price pack if you want to continue.',
+    ctaButton: '3 free minutes, no card',
+    linksTitle: 'Go further',
+    links,
+    related: { href: SKY_EVENT_PATHS.marsRetrograde2027.en, label: SKY_EVENT_LABELS.marsRetrograde2027.en },
+    home: 'Home',
+    disclaimer: DISCLAIMER.en,
+  };
+}
+
 const LEONIDS_HOUSE: Record<SkyLocale, string[]> = {
   fr: [
     'l’envie de vous montrer tel que vous êtes revient. Un vœu qui parle de vous, pas de quelqu’un d’autre, a plus de chances de tenir.',
@@ -3869,6 +4426,8 @@ export function skyEventCopy(id: SkyEventId, locale: SkyLocale): SkyEventCopy {
   else if (id === 'uranusGemini2027') copy = uranusGemini2027Copy(locale);
   else if (id === 'neptuneAries2027') copy = neptuneAries2027Copy(locale);
   else if (id === 'retrogrades2027') copy = retrogrades2027Copy(locale);
+  else if (id === 'equinoxes2027') copy = equinoxes2027Copy(locale);
+  else if (id === 'venus2027') copy = venus2027Copy(locale);
   else copy = sagittariusSeasonCopy(locale);
   // Maillage : chaque page événement renvoie vers les autres pages du ciel de la saison.
   const others = SKY_EVENT_IDS.filter((other) => other !== id && SKY_EVENT_PATHS[other][locale] !== copy.related.href);
