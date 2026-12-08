@@ -46,7 +46,11 @@ export async function submitToIndexNow(urls: string[]): Promise<IndexNowResult> 
 }
 
 function deploymentId(): string | null {
-  return process.env.VERCEL_DEPLOYMENT_ID || process.env.VERCEL_GIT_COMMIT_SHA || null;
+  const vercelId = process.env.VERCEL_DEPLOYMENT_ID || process.env.VERCEL_GIT_COMMIT_SHA;
+  if (vercelId) return vercelId;
+  // Cloudflare Workers : pas d'identifiant de déploiement Vercel. Une soumission par jour (UTC) au plus.
+  if (process.env.VERCEL_ENV === 'production') return `cf-${new Date().toISOString().slice(0, 10)}`;
+  return null;
 }
 
 export interface DeploySubmission extends IndexNowResult {
