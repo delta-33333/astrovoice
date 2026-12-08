@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-08",
+  "sky": {
+    "date": "2026-12-08",
+    "computedAt": "08:00 Europe/Paris",
+    "phase": {
+      "id": "new",
+      "illumination": 1,
+      "waxing": false
+    },
+    "bodies": [
+      {
+        "name": "Soleil",
+        "sign": "Sagittaire",
+        "degree": 16,
+        "retrograde": false
+      },
+      {
+        "name": "Lune",
+        "sign": "Sagittaire",
+        "degree": 8,
+        "retrograde": false
+      },
+      {
+        "name": "Mercure",
+        "sign": "Sagittaire",
+        "degree": 2,
+        "retrograde": false
+      },
+      {
+        "name": "Vénus",
+        "sign": "Scorpion",
+        "degree": 2,
+        "retrograde": false
+      },
+      {
+        "name": "Mars",
+        "sign": "Vierge",
+        "degree": 4,
+        "retrograde": false
+      },
+      {
+        "name": "Jupiter",
+        "sign": "Lion",
+        "degree": 26,
+        "retrograde": false
+      },
+      {
+        "name": "Saturne",
+        "sign": "Bélier",
+        "degree": 7,
+        "retrograde": true
+      },
+      {
+        "name": "Uranus",
+        "sign": "Gémeaux",
+        "degree": 3,
+        "retrograde": true
+      },
+      {
+        "name": "Neptune",
+        "sign": "Bélier",
+        "degree": 1,
+        "retrograde": true
+      },
+      {
+        "name": "Pluton",
+        "sign": "Verseau",
+        "degree": 3,
+        "retrograde": false
+      },
+      {
+        "name": "Nœud nord",
+        "sign": "Verseau",
+        "degree": 24,
+        "retrograde": true
+      }
+    ],
+    "ingresses": [],
+    "aspects": [
+      {
+        "a": "Lune",
+        "b": "Saturne",
+        "aspect": "trine",
+        "orb": 0.1
+      },
+      {
+        "a": "Mercure",
+        "b": "Uranus",
+        "aspect": "opposition",
+        "orb": 0.2
+      },
+      {
+        "a": "Mercure",
+        "b": "Pluton",
+        "aspect": "sextile",
+        "orb": 0.8
+      },
+      {
+        "a": "Vénus",
+        "b": "Pluton",
+        "aspect": "square",
+        "orb": 1
+      },
+      {
+        "a": "Mercure",
+        "b": "Neptune",
+        "aspect": "trine",
+        "orb": 1.3
+      },
+      {
+        "a": "Mars",
+        "b": "Uranus",
+        "aspect": "square",
+        "orb": 1.3
+      },
+      {
+        "a": "Mercure",
+        "b": "Mars",
+        "aspect": "square",
+        "orb": 1.5
+      },
+      {
+        "a": "Vénus",
+        "b": "Mars",
+        "aspect": "sextile",
+        "orb": 1.8
+      },
+      {
+        "a": "Lune",
+        "b": "Mars",
+        "aspect": "square",
+        "orb": 3.5
+      },
+      {
+        "a": "Lune",
+        "b": "Uranus",
+        "aspect": "opposition",
+        "orb": 4.8
+      },
+      {
+        "a": "Lune",
+        "b": "Mercure",
+        "aspect": "conjunction",
+        "orb": 5.1
+      }
+    ]
+  },
+  "en": {
+    "summary": "Tuesday 8 December 2026: the New Moon in Sagittarius forms today, with the Moon only about 1% lit and travelling through early Sagittarius towards the Sun at 16° Sagittarius. The Moon makes an exact trine to Saturn in Aries, a steadying aspect for serious intentions, and later joins Mercury. Mercury at 2° Sagittarius is exactly opposite Uranus in Gemini, which favours surprising news and quick changes of mind, and it also squares Mars in Virgo while forming a sextile to Pluto and a trine to Neptune. Mars at 4° Virgo stays in a tight square to Uranus. Venus at 2° Scorpio squares Pluto in Aquarius and sextiles Mars. Saturn, Uranus and Neptune are retrograde.",
+    "signs": {
+      "belier": "Aries, today's New Moon in Sagittarius lights up travel, study and the beliefs that guide you. Learning, travel or a bigger vision call you, and signing up, booking or simply planning starts the journey.\n\nThe Moon's exact trine to Saturn, linked to your area of identity, body and first impressions, rewards one steady and realistic commitment rather than a burst of enthusiasm. Mercury opposes Uranus, between your sectors of travel, study and the beliefs that guide you and conversations, messages and short trips, and squares Mars in your area of daily work, health and routines, so unexpected news or a sharp remark may come up; answer after a short pause. Venus squares Pluto from your domain of shared money, intimacy and deep bonds towards friends, groups and long-term plans, a reminder to loosen control in matters of the heart or money, while her sextile to Mars helps you act with tact.\n\nTake what helps and leave the rest.",
+      "taureau": "Taurus, this Tuesday's main theme is shared money, intimacy and deep bonds. Trust and shared matters can be renegotiated, and one clear agreement removes a lingering doubt.\n\nThe Moon's exact trine to Saturn, linked to your area of rest, the inner world and what you keep hidden, rewards one steady and realistic commitment rather than a burst of enthusiasm. Mercury opposes Uranus, between your sectors of shared money, intimacy and deep bonds and money, possessions and self-worth, and squares Mars in your area of love, pleasure and creativity, so unexpected news or a sharp remark may come up; answer after a short pause. Venus squares Pluto from your domain of partnerships and one-to-one relationships towards career, reputation and public goals, a reminder to loosen control in matters of the heart or money, while her sextile to Mars helps you act with tact.\n\nRead this as the mood of the day, not a rule.",
+      "gemeaux": "Gemini, the new lunar cycle begins in your area of partnerships and one-to-one relationships. Relationships open a new page, and saying plainly what you hope for helps the other person meet you.\n\nThe Moon's exact trine to Saturn, linked to your area of friends, groups and long-term plans, rewards one steady and realistic commitment rather than a burst of enthusiasm. Mercury opposes Uranus, between your sectors of partnerships and one-to-one relationships and identity, body and first impressions, and squares Mars in your area of home, family and private roots, so unexpected news or a sharp remark may come up; answer after a short pause. Venus squares Pluto from your domain of daily work, health and routines towards travel, study and the beliefs that guide you, a reminder to loosen control in matters of the heart or money, while her sextile to Mars helps you act with tact.\n\nYou remain the one who decides.",
+      "cancer": "Cancer, the dark Moon turns your attention to daily work, health and routines. Daily habits can be reset now, and starting one small healthy routine today is enough.\n\nThe Moon's exact trine to Saturn, linked to your area of career, reputation and public goals, rewards one steady and realistic commitment rather than a burst of enthusiasm. Mercury opposes Uranus, between your sectors of daily work, health and routines and rest, the inner world and what you keep hidden, and squares Mars in your area of conversations, messages and short trips, so unexpected news or a sharp remark may come up; answer after a short pause. Venus squares Pluto from your domain of love, pleasure and creativity towards shared money, intimacy and deep bonds, a reminder to loosen control in matters of the heart or money, while her sextile to Mars helps you act with tact.\n\nUse it as a direction, not a forecast set in stone.",
+      "lion": "Leo, the sky this Tuesday highlights love, pleasure and creativity. Joy and creativity want room, and booking time for something you love is a smart move.\n\nThe Moon's exact trine to Saturn, linked to your area of travel, study and the beliefs that guide you, rewards one steady and realistic commitment rather than a burst of enthusiasm. Mercury opposes Uranus, between your sectors of love, pleasure and creativity and friends, groups and long-term plans, and squares Mars in your area of money, possessions and self-worth, so unexpected news or a sharp remark may come up; answer after a short pause. Venus squares Pluto from your domain of home, family and private roots towards partnerships and one-to-one relationships, a reminder to loosen control in matters of the heart or money, while her sextile to Mars helps you act with tact.\n\nTake what helps and leave the rest.",
+      "vierge": "Virgo, the New Moon plants a seed in home, family and private roots. Home and family feel ready for a new chapter, and one honest talk at home sets the tone.\n\nThe Moon's exact trine to Saturn, linked to your area of shared money, intimacy and deep bonds, rewards one steady and realistic commitment rather than a burst of enthusiasm. Mercury opposes Uranus, between your sectors of home, family and private roots and career, reputation and public goals, and squares Mars in your area of identity, body and first impressions, so unexpected news or a sharp remark may come up; answer after a short pause. Venus squares Pluto from your domain of conversations, messages and short trips towards daily work, health and routines, a reminder to loosen control in matters of the heart or money, while her sextile to Mars helps you act with tact.\n\nRead this as the mood of the day, not a rule.",
+      "balance": "Libra, the key area for you today is conversations, messages and short trips. Ideas and messages flow fast, and writing down the best one before evening keeps it alive.\n\nThe Moon's exact trine to Saturn, linked to your area of partnerships and one-to-one relationships, rewards one steady and realistic commitment rather than a burst of enthusiasm. Mercury opposes Uranus, between your sectors of conversations, messages and short trips and travel, study and the beliefs that guide you, and squares Mars in your area of rest, the inner world and what you keep hidden, so unexpected news or a sharp remark may come up; answer after a short pause. Venus squares Pluto from your domain of money, possessions and self-worth towards love, pleasure and creativity, a reminder to loosen control in matters of the heart or money, while her sextile to Mars helps you act with tact.\n\nYou remain the one who decides.",
+      "scorpion": "Scorpio, Tuesday's New Moon invites a fresh start in money, possessions and self-worth. Your resources deserve a new plan, and deciding on one simple budget rule brings calm.\n\nThe Moon's exact trine to Saturn, linked to your area of daily work, health and routines, rewards one steady and realistic commitment rather than a burst of enthusiasm. Mercury opposes Uranus, between your sectors of money, possessions and self-worth and shared money, intimacy and deep bonds, and squares Mars in your area of friends, groups and long-term plans, so unexpected news or a sharp remark may come up; answer after a short pause. Venus squares Pluto from your domain of identity, body and first impressions towards home, family and private roots, a reminder to loosen control in matters of the heart or money, while her sextile to Mars helps you act with tact.\n\nUse it as a direction, not a forecast set in stone.",
+      "sagittaire": "Sagittarius, the New Moon in your own sign puts identity, body and first impressions first. A fresh start is available, and naming one clear intention today gives it real weight.\n\nThe Moon's exact trine to Saturn, linked to your area of love, pleasure and creativity, rewards one steady and realistic commitment rather than a burst of enthusiasm. Mercury opposes Uranus, between your sectors of identity, body and first impressions and partnerships and one-to-one relationships, and squares Mars in your area of career, reputation and public goals, so unexpected news or a sharp remark may come up; answer after a short pause. Venus squares Pluto from your domain of rest, the inner world and what you keep hidden towards conversations, messages and short trips, a reminder to loosen control in matters of the heart or money, while her sextile to Mars helps you act with tact.\n\nTake what helps and leave the rest.",
+      "capricorne": "Capricorn, this eighth of December centres on rest, the inner world and what you keep hidden. Rest and reflection prepare the next cycle, and a quiet moment alone helps you hear what you really want.\n\nThe Moon's exact trine to Saturn, linked to your area of home, family and private roots, rewards one steady and realistic commitment rather than a burst of enthusiasm. Mercury opposes Uranus, between your sectors of rest, the inner world and what you keep hidden and daily work, health and routines, and squares Mars in your area of travel, study and the beliefs that guide you, so unexpected news or a sharp remark may come up; answer after a short pause. Venus squares Pluto from your domain of friends, groups and long-term plans towards money, possessions and self-worth, a reminder to loosen control in matters of the heart or money, while her sextile to Mars helps you act with tact.\n\nRead this as the mood of the day, not a rule.",
+      "verseau": "Aquarius, the new cycle that starts today concerns friends, groups and long-term plans. Friends and projects with others get a new impulse, and reaching out to one person can open a door.\n\nThe Moon's exact trine to Saturn, linked to your area of conversations, messages and short trips, rewards one steady and realistic commitment rather than a burst of enthusiasm. Mercury opposes Uranus, between your sectors of friends, groups and long-term plans and love, pleasure and creativity, and squares Mars in your area of shared money, intimacy and deep bonds, so unexpected news or a sharp remark may come up; answer after a short pause. Venus squares Pluto from your domain of career, reputation and public goals towards identity, body and first impressions, a reminder to loosen control in matters of the heart or money, while her sextile to Mars helps you act with tact.\n\nYou remain the one who decides.",
+      "poissons": "Pisces, the New Moon brings your focus to career, reputation and public goals. Your professional direction can be refreshed, and one concrete step towards a goal counts more than big talk.\n\nThe Moon's exact trine to Saturn, linked to your area of money, possessions and self-worth, rewards one steady and realistic commitment rather than a burst of enthusiasm. Mercury opposes Uranus, between your sectors of career, reputation and public goals and home, family and private roots, and squares Mars in your area of partnerships and one-to-one relationships, so unexpected news or a sharp remark may come up; answer after a short pause. Venus squares Pluto from your domain of travel, study and the beliefs that guide you towards rest, the inner world and what you keep hidden, a reminder to loosen control in matters of the heart or money, while her sextile to Mars helps you act with tact.\n\nUse it as a direction, not a forecast set in stone."
+    }
+  },
+  "fr": {
+    "summary": "Mardi 8 décembre 2026 : la Nouvelle Lune en Sagittaire se forme aujourd’hui, la Lune n’étant éclairée qu’à environ 1 % et avançant en début de Sagittaire vers le Soleil, à 16° du Sagittaire. La Lune forme un trigone exact à Saturne en Bélier, un aspect stabilisant pour les intentions sérieuses, puis rejoint Mercure. Mercure à 2° du Sagittaire est en opposition exacte à Uranus en Gémeaux, ce qui favorise les nouvelles surprenantes et les changements d’avis rapides ; elle forme aussi un carré à Mars en Vierge, un sextile à Pluton et un trigone à Neptune. Mars à 4° de la Vierge reste au carré serré d’Uranus. Vénus à 2° du Scorpion forme un carré à Pluton en Verseau et un sextile à Mars. Saturne, Uranus et Neptune sont rétrogrades.",
+    "signs": {
+      "belier": "Bélier, la Nouvelle Lune en Sagittaire de ce jour éclaire le domaine des voyages, des études et des convictions. Apprendre, voyager ou voir plus grand vous appelle, et vous inscrire, réserver ou simplement planifier lance le mouvement.\n\nLe trigone exact de la Lune à Saturne, relié à votre domaine de l’identité, du corps et de l’image que vous donnez, récompense un engagement stable et réaliste plutôt qu’un élan passager. Mercure s’oppose à Uranus, entre vos secteurs des voyages, des études et des convictions et des échanges, des messages et des petits trajets, et forme un carré à Mars dans votre domaine du travail quotidien, de la santé et des routines : une nouvelle inattendue ou une remarque vive peut surgir, répondez après une courte pause. Vénus au carré de Pluton, de votre domaine de l’argent partagé, de l’intimité et des liens profonds vers le domaine des amis, des groupes et des projets à long terme, invite à lâcher prise en amour ou en argent, tandis que son sextile à Mars vous aide à agir avec tact.\n\nPrenez ce qui vous aide et laissez le reste.",
+      "taureau": "Taureau, le thème principal de ce mardi est le domaine de l’argent partagé, de l’intimité et des liens profonds. La confiance et les affaires partagées peuvent se renégocier, et un accord clair dissipe un doute persistant.\n\nLe trigone exact de la Lune à Saturne, relié à votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous, récompense un engagement stable et réaliste plutôt qu’un élan passager. Mercure s’oppose à Uranus, entre vos secteurs de l’argent partagé, de l’intimité et des liens profonds et de l’argent, des biens et de l’estime de soi, et forme un carré à Mars dans votre domaine de l’amour, du plaisir et de la créativité : une nouvelle inattendue ou une remarque vive peut surgir, répondez après une courte pause. Vénus au carré de Pluton, de votre domaine du couple et des relations en face à face vers le domaine de la carrière, de la réputation et des objectifs publics, invite à lâcher prise en amour ou en argent, tandis que son sextile à Mars vous aide à agir avec tact.\n\nLisez cela comme l’ambiance du jour, pas comme une règle.",
+      "gemeaux": "Gémeaux, le nouveau cycle lunaire commence dans le domaine du couple et des relations en face à face. Les relations ouvrent une nouvelle page, et dire simplement ce que vous espérez aide l’autre à vous rejoindre.\n\nLe trigone exact de la Lune à Saturne, relié à votre domaine des amis, des groupes et des projets à long terme, récompense un engagement stable et réaliste plutôt qu’un élan passager. Mercure s’oppose à Uranus, entre vos secteurs du couple et des relations en face à face et de l’identité, du corps et de l’image que vous donnez, et forme un carré à Mars dans votre domaine du foyer, de la famille et des racines : une nouvelle inattendue ou une remarque vive peut surgir, répondez après une courte pause. Vénus au carré de Pluton, de votre domaine du travail quotidien, de la santé et des routines vers le domaine des voyages, des études et des convictions, invite à lâcher prise en amour ou en argent, tandis que son sextile à Mars vous aide à agir avec tact.\n\nC’est vous qui décidez.",
+      "cancer": "Cancer, la Lune noire attire votre attention sur le domaine du travail quotidien, de la santé et des routines. Les habitudes du quotidien peuvent être remises à zéro, et commencer une petite routine saine aujourd’hui suffit.\n\nLe trigone exact de la Lune à Saturne, relié à votre domaine de la carrière, de la réputation et des objectifs publics, récompense un engagement stable et réaliste plutôt qu’un élan passager. Mercure s’oppose à Uranus, entre vos secteurs du travail quotidien, de la santé et des routines et du repos, du monde intérieur et de ce que vous gardez pour vous, et forme un carré à Mars dans votre domaine des échanges, des messages et des petits trajets : une nouvelle inattendue ou une remarque vive peut surgir, répondez après une courte pause. Vénus au carré de Pluton, de votre domaine de l’amour, du plaisir et de la créativité vers le domaine de l’argent partagé, de l’intimité et des liens profonds, invite à lâcher prise en amour ou en argent, tandis que son sextile à Mars vous aide à agir avec tact.\n\nUtilisez-le comme une direction, pas comme une prévision gravée dans le marbre.",
+      "lion": "Lion, le ciel de ce mardi met en avant le domaine de l’amour, du plaisir et de la créativité. La joie et la créativité réclament de la place, et réserver du temps pour ce que vous aimez est un bon choix.\n\nLe trigone exact de la Lune à Saturne, relié à votre domaine des voyages, des études et des convictions, récompense un engagement stable et réaliste plutôt qu’un élan passager. Mercure s’oppose à Uranus, entre vos secteurs de l’amour, du plaisir et de la créativité et des amis, des groupes et des projets à long terme, et forme un carré à Mars dans votre domaine de l’argent, des biens et de l’estime de soi : une nouvelle inattendue ou une remarque vive peut surgir, répondez après une courte pause. Vénus au carré de Pluton, de votre domaine du foyer, de la famille et des racines vers le domaine du couple et des relations en face à face, invite à lâcher prise en amour ou en argent, tandis que son sextile à Mars vous aide à agir avec tact.\n\nPrenez ce qui vous aide et laissez le reste.",
+      "vierge": "Vierge, la Nouvelle Lune sème une graine dans le domaine du foyer, de la famille et des racines. Maison et famille sont prêtes pour un nouveau chapitre, et une discussion sincère à la maison donne le ton.\n\nLe trigone exact de la Lune à Saturne, relié à votre domaine de l’argent partagé, de l’intimité et des liens profonds, récompense un engagement stable et réaliste plutôt qu’un élan passager. Mercure s’oppose à Uranus, entre vos secteurs du foyer, de la famille et des racines et de la carrière, de la réputation et des objectifs publics, et forme un carré à Mars dans votre domaine de l’identité, du corps et de l’image que vous donnez : une nouvelle inattendue ou une remarque vive peut surgir, répondez après une courte pause. Vénus au carré de Pluton, de votre domaine des échanges, des messages et des petits trajets vers le domaine du travail quotidien, de la santé et des routines, invite à lâcher prise en amour ou en argent, tandis que son sextile à Mars vous aide à agir avec tact.\n\nLisez cela comme l’ambiance du jour, pas comme une règle.",
+      "balance": "Balance, le secteur clé pour vous aujourd’hui est le domaine des échanges, des messages et des petits trajets. Idées et messages circulent vite, et noter la meilleure avant ce soir la garde vivante.\n\nLe trigone exact de la Lune à Saturne, relié à votre domaine du couple et des relations en face à face, récompense un engagement stable et réaliste plutôt qu’un élan passager. Mercure s’oppose à Uranus, entre vos secteurs des échanges, des messages et des petits trajets et des voyages, des études et des convictions, et forme un carré à Mars dans votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous : une nouvelle inattendue ou une remarque vive peut surgir, répondez après une courte pause. Vénus au carré de Pluton, de votre domaine de l’argent, des biens et de l’estime de soi vers le domaine de l’amour, du plaisir et de la créativité, invite à lâcher prise en amour ou en argent, tandis que son sextile à Mars vous aide à agir avec tact.\n\nC’est vous qui décidez.",
+      "scorpion": "Scorpion, la Nouvelle Lune de ce mardi invite à un nouveau départ dans le domaine de l’argent, des biens et de l’estime de soi. Vos ressources méritent un nouveau plan, et fixer une règle de budget simple vous apaise.\n\nLe trigone exact de la Lune à Saturne, relié à votre domaine du travail quotidien, de la santé et des routines, récompense un engagement stable et réaliste plutôt qu’un élan passager. Mercure s’oppose à Uranus, entre vos secteurs de l’argent, des biens et de l’estime de soi et de l’argent partagé, de l’intimité et des liens profonds, et forme un carré à Mars dans votre domaine des amis, des groupes et des projets à long terme : une nouvelle inattendue ou une remarque vive peut surgir, répondez après une courte pause. Vénus au carré de Pluton, de votre domaine de l’identité, du corps et de l’image que vous donnez vers le domaine du foyer, de la famille et des racines, invite à lâcher prise en amour ou en argent, tandis que son sextile à Mars vous aide à agir avec tact.\n\nUtilisez-le comme une direction, pas comme une prévision gravée dans le marbre.",
+      "sagittaire": "Sagittaire, la Nouvelle Lune dans votre propre signe place au premier plan le domaine de l’identité, du corps et de l’image que vous donnez. Un nouveau départ est possible, et formuler une intention claire aujourd’hui lui donne du poids.\n\nLe trigone exact de la Lune à Saturne, relié à votre domaine de l’amour, du plaisir et de la créativité, récompense un engagement stable et réaliste plutôt qu’un élan passager. Mercure s’oppose à Uranus, entre vos secteurs de l’identité, du corps et de l’image que vous donnez et du couple et des relations en face à face, et forme un carré à Mars dans votre domaine de la carrière, de la réputation et des objectifs publics : une nouvelle inattendue ou une remarque vive peut surgir, répondez après une courte pause. Vénus au carré de Pluton, de votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous vers le domaine des échanges, des messages et des petits trajets, invite à lâcher prise en amour ou en argent, tandis que son sextile à Mars vous aide à agir avec tact.\n\nPrenez ce qui vous aide et laissez le reste.",
+      "capricorne": "Capricorne, ce huit décembre se concentre sur le domaine du repos, du monde intérieur et de ce que vous gardez pour vous. Le repos et la réflexion préparent le prochain cycle, et un moment seul au calme vous aide à entendre ce que vous voulez vraiment.\n\nLe trigone exact de la Lune à Saturne, relié à votre domaine du foyer, de la famille et des racines, récompense un engagement stable et réaliste plutôt qu’un élan passager. Mercure s’oppose à Uranus, entre vos secteurs du repos, du monde intérieur et de ce que vous gardez pour vous et du travail quotidien, de la santé et des routines, et forme un carré à Mars dans votre domaine des voyages, des études et des convictions : une nouvelle inattendue ou une remarque vive peut surgir, répondez après une courte pause. Vénus au carré de Pluton, de votre domaine des amis, des groupes et des projets à long terme vers le domaine de l’argent, des biens et de l’estime de soi, invite à lâcher prise en amour ou en argent, tandis que son sextile à Mars vous aide à agir avec tact.\n\nLisez cela comme l’ambiance du jour, pas comme une règle.",
+      "verseau": "Verseau, le nouveau cycle qui commence aujourd’hui concerne le domaine des amis, des groupes et des projets à long terme. Amitiés et projets collectifs reçoivent un nouvel élan, et contacter une personne peut ouvrir une porte.\n\nLe trigone exact de la Lune à Saturne, relié à votre domaine des échanges, des messages et des petits trajets, récompense un engagement stable et réaliste plutôt qu’un élan passager. Mercure s’oppose à Uranus, entre vos secteurs des amis, des groupes et des projets à long terme et de l’amour, du plaisir et de la créativité, et forme un carré à Mars dans votre domaine de l’argent partagé, de l’intimité et des liens profonds : une nouvelle inattendue ou une remarque vive peut surgir, répondez après une courte pause. Vénus au carré de Pluton, de votre domaine de la carrière, de la réputation et des objectifs publics vers le domaine de l’identité, du corps et de l’image que vous donnez, invite à lâcher prise en amour ou en argent, tandis que son sextile à Mars vous aide à agir avec tact.\n\nC’est vous qui décidez.",
+      "poissons": "Poissons, la Nouvelle Lune ramène votre attention sur le domaine de la carrière, de la réputation et des objectifs publics. Votre direction professionnelle peut se renouveler, et un pas concret vers un objectif compte plus que les grands discours.\n\nLe trigone exact de la Lune à Saturne, relié à votre domaine de l’argent, des biens et de l’estime de soi, récompense un engagement stable et réaliste plutôt qu’un élan passager. Mercure s’oppose à Uranus, entre vos secteurs de la carrière, de la réputation et des objectifs publics et du foyer, de la famille et des racines, et forme un carré à Mars dans votre domaine du couple et des relations en face à face : une nouvelle inattendue ou une remarque vive peut surgir, répondez après une courte pause. Vénus au carré de Pluton, de votre domaine des voyages, des études et des convictions vers le domaine du repos, du monde intérieur et de ce que vous gardez pour vous, invite à lâcher prise en amour ou en argent, tandis que son sextile à Mars vous aide à agir avec tact.\n\nUtilisez-le comme une direction, pas comme une prévision gravée dans le marbre."
+    }
+  }
+}
