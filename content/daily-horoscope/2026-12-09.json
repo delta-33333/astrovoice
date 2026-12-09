@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-09",
+  "sky": {
+    "date": "2026-12-09",
+    "computedAt": "08:00 Europe/Paris",
+    "phase": {
+      "id": "new",
+      "illumination": 0,
+      "waxing": true
+    },
+    "bodies": [
+      {
+        "name": "Soleil",
+        "sign": "Sagittaire",
+        "degree": 17,
+        "retrograde": false
+      },
+      {
+        "name": "Lune",
+        "sign": "Sagittaire",
+        "degree": 20,
+        "retrograde": false
+      },
+      {
+        "name": "Mercure",
+        "sign": "Sagittaire",
+        "degree": 4,
+        "retrograde": false
+      },
+      {
+        "name": "Vénus",
+        "sign": "Scorpion",
+        "degree": 3,
+        "retrograde": false
+      },
+      {
+        "name": "Mars",
+        "sign": "Vierge",
+        "degree": 4,
+        "retrograde": false
+      },
+      {
+        "name": "Jupiter",
+        "sign": "Lion",
+        "degree": 27,
+        "retrograde": false
+      },
+      {
+        "name": "Saturne",
+        "sign": "Bélier",
+        "degree": 7,
+        "retrograde": true
+      },
+      {
+        "name": "Uranus",
+        "sign": "Gémeaux",
+        "degree": 3,
+        "retrograde": true
+      },
+      {
+        "name": "Neptune",
+        "sign": "Bélier",
+        "degree": 1,
+        "retrograde": true
+      },
+      {
+        "name": "Pluton",
+        "sign": "Verseau",
+        "degree": 3,
+        "retrograde": false
+      },
+      {
+        "name": "Nœud nord",
+        "sign": "Verseau",
+        "degree": 24,
+        "retrograde": true
+      }
+    ],
+    "ingresses": [],
+    "aspects": [
+      {
+        "a": "Mercure",
+        "b": "Mars",
+        "aspect": "square",
+        "orb": 0.3
+      },
+      {
+        "a": "Vénus",
+        "b": "Pluton",
+        "aspect": "square",
+        "orb": 0.3
+      },
+      {
+        "a": "Mercure",
+        "b": "Pluton",
+        "aspect": "sextile",
+        "orb": 0.7
+      },
+      {
+        "a": "Mercure",
+        "b": "Uranus",
+        "aspect": "opposition",
+        "orb": 1.3
+      },
+      {
+        "a": "Vénus",
+        "b": "Mars",
+        "aspect": "sextile",
+        "orb": 1.4
+      },
+      {
+        "a": "Mars",
+        "b": "Uranus",
+        "aspect": "square",
+        "orb": 1.7
+      },
+      {
+        "a": "Soleil",
+        "b": "Lune",
+        "aspect": "conjunction",
+        "orb": 2.8
+      },
+      {
+        "a": "Mercure",
+        "b": "Neptune",
+        "aspect": "trine",
+        "orb": 2.8
+      },
+      {
+        "a": "Mercure",
+        "b": "Saturne",
+        "aspect": "trine",
+        "orb": 3.5
+      }
+    ]
+  },
+  "en": {
+    "summary": "Wednesday 9 December 2026: the New Moon in Sagittarius was exact overnight, around 1:50 a.m. Paris time, so this morning is the first day of the new lunar cycle. At 8 a.m. the Moon is at 20° Sagittarius, a little ahead of the Sun at 17° Sagittarius; it is waxing, still in the new-moon phase, and the computed illumination rounds to 0%. No planet changes sign today. The tightest aspects are Mercury at 4° Sagittarius square Mars at 4° Virgo, and Venus at 3° Scorpio square Pluto at 3° Aquarius, each within 0.3°. Mercury also forms a sextile to Pluto, an opposition to Uranus in Gemini and trines to Neptune and Saturn in Aries. Mars stays square Uranus. Saturn, Uranus and Neptune are retrograde.",
+    "signs": {
+      "belier": "Aries, the morning after the New Moon in Sagittarius turns you toward travel, study and the beliefs that guide you. A wider view is available, and opening a book, noting a travel idea or questioning one belief can be the first step of this cycle.\n\nMercury squares Mars almost exactly, linking your area of travel, study and the beliefs that guide you with daily work, health and routines. Speech can turn sharp and decisions can feel rushed, so read a message twice before you answer and leave a difficult reply until you are calmer. Venus squares Pluto just as tightly, from your domain of shared money, intimacy and deep bonds toward friends, groups and long-term plans: desire, jealousy or a money issue may feel heavier than it is. Name what you want without trying to control the other person. A sextile from Mercury to Pluto helps a private conversation go deeper, while Mercury’s opposition to Uranus, touching conversations, messages and short trips, can still bring an unexpected point of view.\n\nKeep the pace gentle; the cycle is only a few hours old.",
+      "taureau": "Taurus, on this first full day of the new lunar cycle, the area of shared money, intimacy and deep bonds comes into focus. Shared matters and deeper bonds invite one honest clarification, a figure checked or a feeling named, so trust has something solid to rest on.\n\nMercury squares Mars almost exactly, linking your area of shared money, intimacy and deep bonds with love, pleasure and creativity. Speech can turn sharp and decisions can feel rushed, so read a message twice before you answer and leave a difficult reply until you are calmer. Venus squares Pluto just as tightly, from your domain of partnerships and one-to-one relationships toward career, reputation and public goals: desire, jealousy or a money issue may feel heavier than it is. Name what you want without trying to control the other person. A sextile from Mercury to Pluto helps a private conversation go deeper, while Mercury’s opposition to Uranus, touching money, possessions and self-worth, can still bring an unexpected point of view.\n\nOne sincere step is enough for a day like this.",
+      "gemeaux": "Gemini, Wednesday opens with the young Moon highlighting partnerships and one-to-one relationships. A relationship can receive the first move of the cycle through a calm question or a small kindness, offered without expecting an immediate answer.\n\nMercury squares Mars almost exactly, linking your area of partnerships and one-to-one relationships with home, family and private roots. Speech can turn sharp and decisions can feel rushed, so read a message twice before you answer and leave a difficult reply until you are calmer. Venus squares Pluto just as tightly, from your domain of daily work, health and routines toward travel, study and the beliefs that guide you: desire, jealousy or a money issue may feel heavier than it is. Name what you want without trying to control the other person. A sextile from Mercury to Pluto helps a private conversation go deeper, while Mercury’s opposition to Uranus, touching identity, body and first impressions, can still bring an unexpected point of view.\n\nLet the morning set a tone you can keep this afternoon.",
+      "cancer": "Cancer, the slim waxing Moon asks you to look at daily work, health and routines. The new cycle becomes useful through routine, and adjusting one daily habit today is a steadier start than rewriting your whole schedule.\n\nMercury squares Mars almost exactly, linking your area of daily work, health and routines with conversations, messages and short trips. Speech can turn sharp and decisions can feel rushed, so read a message twice before you answer and leave a difficult reply until you are calmer. Venus squares Pluto just as tightly, from your domain of love, pleasure and creativity toward shared money, intimacy and deep bonds: desire, jealousy or a money issue may feel heavier than it is. Name what you want without trying to control the other person. A sextile from Mercury to Pluto helps a private conversation go deeper, while Mercury’s opposition to Uranus, touching rest, the inner world and what you keep hidden, can still bring an unexpected point of view.\n\nNothing here requires a dramatic decision.",
+      "lion": "Leo, today’s key theme is love, pleasure and creativity, in the first hours of the new cycle. Joy wants a first taste rather than a grand plan: give a short while to a creative idea or a pleasure you postponed.\n\nMercury squares Mars almost exactly, linking your area of love, pleasure and creativity with money, possessions and self-worth. Speech can turn sharp and decisions can feel rushed, so read a message twice before you answer and leave a difficult reply until you are calmer. Venus squares Pluto just as tightly, from your domain of home, family and private roots toward partnerships and one-to-one relationships: desire, jealousy or a money issue may feel heavier than it is. Name what you want without trying to control the other person. A sextile from Mercury to Pluto helps a private conversation go deeper, while Mercury’s opposition to Uranus, touching friends, groups and long-term plans, can still bring an unexpected point of view.\n\nKeep the pace gentle; the cycle is only a few hours old.",
+      "vierge": "Virgo, the day after the New Moon settles on home, family and private roots. Home is where the fresh cycle can take root, and tidying one corner or settling one family detail makes the start feel real.\n\nMercury squares Mars almost exactly, linking your area of home, family and private roots with identity, body and first impressions. Speech can turn sharp and decisions can feel rushed, so read a message twice before you answer and leave a difficult reply until you are calmer. Venus squares Pluto just as tightly, from your domain of conversations, messages and short trips toward daily work, health and routines: desire, jealousy or a money issue may feel heavier than it is. Name what you want without trying to control the other person. A sextile from Mercury to Pluto helps a private conversation go deeper, while Mercury’s opposition to Uranus, touching career, reputation and public goals, can still bring an unexpected point of view.\n\nOne sincere step is enough for a day like this.",
+      "balance": "Libra, the area of conversations, messages and short trips sets the tone of this Wednesday. Words can carry the seed of the new cycle, and one clear message, sent without hurry, is a good way to begin.\n\nMercury squares Mars almost exactly, linking your area of conversations, messages and short trips with rest, the inner world and what you keep hidden. Speech can turn sharp and decisions can feel rushed, so read a message twice before you answer and leave a difficult reply until you are calmer. Venus squares Pluto just as tightly, from your domain of money, possessions and self-worth toward love, pleasure and creativity: desire, jealousy or a money issue may feel heavier than it is. Name what you want without trying to control the other person. A sextile from Mercury to Pluto helps a private conversation go deeper, while Mercury’s opposition to Uranus, touching travel, study and the beliefs that guide you, can still bring an unexpected point of view.\n\nLet the morning set a tone you can keep this afternoon.",
+      "scorpion": "Scorpio, the young Moon in Sagittarius points to money, possessions and self-worth. A money intention from the new cycle asks for a practical follow-up, such as checking one figure or deciding what you will keep rather than spend.\n\nMercury squares Mars almost exactly, linking your area of money, possessions and self-worth with friends, groups and long-term plans. Speech can turn sharp and decisions can feel rushed, so read a message twice before you answer and leave a difficult reply until you are calmer. Venus squares Pluto just as tightly, from your domain of identity, body and first impressions toward home, family and private roots: desire, jealousy or a money issue may feel heavier than it is. Name what you want without trying to control the other person. A sextile from Mercury to Pluto helps a private conversation go deeper, while Mercury’s opposition to Uranus, touching shared money, intimacy and deep bonds, can still bring an unexpected point of view.\n\nNothing here requires a dramatic decision.",
+      "sagittaire": "Sagittarius, the new cycle begins in your own sign, so the area of identity, body and first impressions leads the day. The intention set with the New Moon can become a first personal gesture today: choose how you want to show up, and let one small action say it for you.\n\nMercury squares Mars almost exactly, linking your area of identity, body and first impressions with career, reputation and public goals. Speech can turn sharp and decisions can feel rushed, so read a message twice before you answer and leave a difficult reply until you are calmer. Venus squares Pluto just as tightly, from your domain of rest, the inner world and what you keep hidden toward conversations, messages and short trips: desire, jealousy or a money issue may feel heavier than it is. Name what you want without trying to control the other person. A sextile from Mercury to Pluto helps a private conversation go deeper, while Mercury’s opposition to Uranus, touching partnerships and one-to-one relationships, can still bring an unexpected point of view.\n\nKeep the pace gentle; the cycle is only a few hours old.",
+      "capricorne": "Capricorn, this Wednesday favours rest, the inner world and what you keep hidden. The start of the cycle is quiet and inward, and a little solitude helps you notice which wish is yours before you act on it.\n\nMercury squares Mars almost exactly, linking your area of rest, the inner world and what you keep hidden with travel, study and the beliefs that guide you. Speech can turn sharp and decisions can feel rushed, so read a message twice before you answer and leave a difficult reply until you are calmer. Venus squares Pluto just as tightly, from your domain of friends, groups and long-term plans toward money, possessions and self-worth: desire, jealousy or a money issue may feel heavier than it is. Name what you want without trying to control the other person. A sextile from Mercury to Pluto helps a private conversation go deeper, while Mercury’s opposition to Uranus, touching daily work, health and routines, can still bring an unexpected point of view.\n\nOne sincere step is enough for a day like this.",
+      "verseau": "Aquarius, the area of friends, groups and long-term plans is where the fresh lunar cycle shows up for you. Friends and common projects can host the new cycle, and reaching out with a simple proposal keeps the impulse alive.\n\nMercury squares Mars almost exactly, linking your area of friends, groups and long-term plans with shared money, intimacy and deep bonds. Speech can turn sharp and decisions can feel rushed, so read a message twice before you answer and leave a difficult reply until you are calmer. Venus squares Pluto just as tightly, from your domain of career, reputation and public goals toward identity, body and first impressions: desire, jealousy or a money issue may feel heavier than it is. Name what you want without trying to control the other person. A sextile from Mercury to Pluto helps a private conversation go deeper, while Mercury’s opposition to Uranus, touching love, pleasure and creativity, can still bring an unexpected point of view.\n\nLet the morning set a tone you can keep this afternoon.",
+      "poissons": "Pisces, the morning after the New Moon brings career, reputation and public goals forward. Your public path likes a modest beginning: finish one visible task or update one professional detail instead of announcing a new strategy.\n\nMercury squares Mars almost exactly, linking your area of career, reputation and public goals with partnerships and one-to-one relationships. Speech can turn sharp and decisions can feel rushed, so read a message twice before you answer and leave a difficult reply until you are calmer. Venus squares Pluto just as tightly, from your domain of travel, study and the beliefs that guide you toward rest, the inner world and what you keep hidden: desire, jealousy or a money issue may feel heavier than it is. Name what you want without trying to control the other person. A sextile from Mercury to Pluto helps a private conversation go deeper, while Mercury’s opposition to Uranus, touching home, family and private roots, can still bring an unexpected point of view.\n\nNothing here requires a dramatic decision."
+    }
+  },
+  "fr": {
+    "summary": "Mercredi 9 décembre 2026 : la Nouvelle Lune en Sagittaire a été exacte pendant la nuit, vers 1 h 50, heure de Paris ; ce matin est donc le premier jour du nouveau cycle lunaire. À 8 h, la Lune se trouve à 20° du Sagittaire, un peu en avant du Soleil, à 17° du Sagittaire ; elle est croissante, encore dans la phase de Nouvelle Lune, et l’illumination calculée s’arrondit à 0 %. Aucune planète ne change de signe aujourd’hui. Les aspects les plus serrés sont le carré de Mercure, à 4° du Sagittaire, à Mars, à 4° de la Vierge, et le carré de Vénus, à 3° du Scorpion, à Pluton, à 3° du Verseau, chacun à 0,3° près. Mercure forme aussi un sextile à Pluton, une opposition à Uranus en Gémeaux et des trigones à Neptune et Saturne en Bélier. Mars reste au carré d’Uranus. Saturne, Uranus et Neptune sont rétrogrades.",
+    "signs": {
+      "belier": "Bélier, au lendemain de la Nouvelle Lune en Sagittaire, la journée vous oriente vers le domaine des voyages, des études et des convictions. Une vision plus large est accessible, et ouvrir un livre, noter une idée de voyage ou interroger une conviction peut être le premier pas de ce cycle.\n\nMercure est presque exactement au carré de Mars, entre votre domaine des voyages, des études et des convictions et le domaine du travail quotidien, de la santé et des routines : le ton peut être vif, alors relisez un message avant de répondre. Vénus forme un carré tout aussi serré à Pluton, de votre domaine de l’argent partagé, de l’intimité et des liens profonds vers le domaine des amis, des groupes et des projets à long terme : un désir ou une question d’argent peut peser ; dites ce que vous voulez sans chercher à contrôler l’autre. Le sextile de Mercure à Pluton favorise un échange plus profond, et son opposition à Uranus, liée au domaine des échanges, des messages et des petits trajets, peut apporter un point de vue inattendu.\n\nGardez un rythme doux : le cycle n’a que quelques heures.",
+      "taureau": "Taureau, en ce premier jour plein du nouveau cycle lunaire, le domaine de l’argent partagé, de l’intimité et des liens profonds passe au premier plan. Les affaires partagées et les liens profonds invitent à une clarification honnête, un chiffre vérifié ou un sentiment nommé, pour que la confiance repose sur du solide.\n\nMercure est presque exactement au carré de Mars, entre votre domaine de l’argent partagé, de l’intimité et des liens profonds et le domaine de l’amour, du plaisir et de la créativité : le ton peut être vif, alors relisez un message avant de répondre. Vénus forme un carré tout aussi serré à Pluton, de votre domaine du couple et des relations en face à face vers le domaine de la carrière, de la réputation et des objectifs publics : un désir ou une question d’argent peut peser ; dites ce que vous voulez sans chercher à contrôler l’autre. Le sextile de Mercure à Pluton favorise un échange plus profond, et son opposition à Uranus, liée au domaine de l’argent, des biens et de l’estime de soi, peut apporter un point de vue inattendu.\n\nUn pas sincère suffit pour une journée comme celle-ci.",
+      "gemeaux": "Gémeaux, ce mercredi s’ouvre avec la jeune Lune qui met en lumière le domaine du couple et des relations en face à face. Une relation peut recevoir le premier mouvement du cycle grâce à une question calme ou une petite attention, offerte sans attendre de réponse immédiate.\n\nMercure est presque exactement au carré de Mars, entre votre domaine du couple et des relations en face à face et le domaine du foyer, de la famille et des racines : le ton peut être vif, alors relisez un message avant de répondre. Vénus forme un carré tout aussi serré à Pluton, de votre domaine du travail quotidien, de la santé et des routines vers le domaine des voyages, des études et des convictions : un désir ou une question d’argent peut peser ; dites ce que vous voulez sans chercher à contrôler l’autre. Le sextile de Mercure à Pluton favorise un échange plus profond, et son opposition à Uranus, liée au domaine de l’identité, du corps et de l’image que vous donnez, peut apporter un point de vue inattendu.\n\nLaissez la matinée donner un ton que vous pourrez tenir l’après-midi.",
+      "cancer": "Cancer, la fine Lune croissante vous invite à regarder le domaine du travail quotidien, de la santé et des routines. Le nouveau cycle devient utile à travers les routines, et ajuster une habitude quotidienne aujourd’hui est un départ plus stable que de tout réorganiser.\n\nMercure est presque exactement au carré de Mars, entre votre domaine du travail quotidien, de la santé et des routines et le domaine des échanges, des messages et des petits trajets : le ton peut être vif, alors relisez un message avant de répondre. Vénus forme un carré tout aussi serré à Pluton, de votre domaine de l’amour, du plaisir et de la créativité vers le domaine de l’argent partagé, de l’intimité et des liens profonds : un désir ou une question d’argent peut peser ; dites ce que vous voulez sans chercher à contrôler l’autre. Le sextile de Mercure à Pluton favorise un échange plus profond, et son opposition à Uranus, liée au domaine du repos, du monde intérieur et de ce que vous gardez pour vous, peut apporter un point de vue inattendu.\n\nRien ici n’exige une décision spectaculaire.",
+      "lion": "Lion, le thème clé de ce jour est le domaine de l’amour, du plaisir et de la créativité, dans les premières heures du nouveau cycle. La joie veut un premier avant-goût plutôt qu’un grand programme : accordez un court moment à une idée créative, à un élan du cœur ou à un plaisir reporté.\n\nMercure est presque exactement au carré de Mars, entre votre domaine de l’amour, du plaisir et de la créativité et le domaine de l’argent, des biens et de l’estime de soi : le ton peut être vif, alors relisez un message avant de répondre. Vénus forme un carré tout aussi serré à Pluton, de votre domaine du foyer, de la famille et des racines vers le domaine du couple et des relations en face à face : un désir ou une question d’argent peut peser ; dites ce que vous voulez sans chercher à contrôler l’autre. Le sextile de Mercure à Pluton favorise un échange plus profond, et son opposition à Uranus, liée au domaine des amis, des groupes et des projets à long terme, peut apporter un point de vue inattendu.\n\nGardez un rythme doux : le cycle n’a que quelques heures.",
+      "vierge": "Vierge, au lendemain de la Nouvelle Lune, l’attention se porte sur le domaine du foyer, de la famille et des racines. C’est au foyer que le nouveau cycle peut prendre racine, et ranger un coin ou régler un détail familial rend ce début tangible.\n\nMercure est presque exactement au carré de Mars, entre votre domaine du foyer, de la famille et des racines et le domaine de l’identité, du corps et de l’image que vous donnez : le ton peut être vif, alors relisez un message avant de répondre. Vénus forme un carré tout aussi serré à Pluton, de votre domaine des échanges, des messages et des petits trajets vers le domaine du travail quotidien, de la santé et des routines : un désir ou une question d’argent peut peser ; dites ce que vous voulez sans chercher à contrôler l’autre. Le sextile de Mercure à Pluton favorise un échange plus profond, et son opposition à Uranus, liée au domaine de la carrière, de la réputation et des objectifs publics, peut apporter un point de vue inattendu.\n\nUn pas sincère suffit pour une journée comme celle-ci.",
+      "balance": "Balance, le domaine des échanges, des messages et des petits trajets donne le ton de ce mercredi. Les mots peuvent porter la graine du nouveau cycle, et un message clair, envoyé sans précipitation, est une bonne façon de commencer.\n\nMercure est presque exactement au carré de Mars, entre votre domaine des échanges, des messages et des petits trajets et le domaine du repos, du monde intérieur et de ce que vous gardez pour vous : le ton peut être vif, alors relisez un message avant de répondre. Vénus forme un carré tout aussi serré à Pluton, de votre domaine de l’argent, des biens et de l’estime de soi vers le domaine de l’amour, du plaisir et de la créativité : un désir ou une question d’argent peut peser ; dites ce que vous voulez sans chercher à contrôler l’autre. Le sextile de Mercure à Pluton favorise un échange plus profond, et son opposition à Uranus, liée au domaine des voyages, des études et des convictions, peut apporter un point de vue inattendu.\n\nLaissez la matinée donner un ton que vous pourrez tenir l’après-midi.",
+      "scorpion": "Scorpion, la jeune Lune en Sagittaire pointe vers le domaine de l’argent, des biens et de l’estime de soi. Une intention d’argent née du nouveau cycle demande une suite concrète, comme vérifier un chiffre ou décider ce que vous gardez plutôt que de le dépenser.\n\nMercure est presque exactement au carré de Mars, entre votre domaine de l’argent, des biens et de l’estime de soi et le domaine des amis, des groupes et des projets à long terme : le ton peut être vif, alors relisez un message avant de répondre. Vénus forme un carré tout aussi serré à Pluton, de votre domaine de l’identité, du corps et de l’image que vous donnez vers le domaine du foyer, de la famille et des racines : un désir ou une question d’argent peut peser ; dites ce que vous voulez sans chercher à contrôler l’autre. Le sextile de Mercure à Pluton favorise un échange plus profond, et son opposition à Uranus, liée au domaine de l’argent partagé, de l’intimité et des liens profonds, peut apporter un point de vue inattendu.\n\nRien ici n’exige une décision spectaculaire.",
+      "sagittaire": "Sagittaire, le nouveau cycle commence dans votre propre signe, alors le domaine de l’identité, du corps et de l’image que vous donnez mène la journée. L’intention posée à la Nouvelle Lune peut devenir un premier geste personnel : choisissez comment vous présenter, et laissez une petite action le montrer.\n\nMercure est presque exactement au carré de Mars, entre votre domaine de l’identité, du corps et de l’image que vous donnez et le domaine de la carrière, de la réputation et des objectifs publics : le ton peut être vif, alors relisez un message avant de répondre. Vénus forme un carré tout aussi serré à Pluton, de votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous vers le domaine des échanges, des messages et des petits trajets : un désir ou une question d’argent peut peser ; dites ce que vous voulez sans chercher à contrôler l’autre. Le sextile de Mercure à Pluton favorise un échange plus profond, et son opposition à Uranus, liée au domaine du couple et des relations en face à face, peut apporter un point de vue inattendu.\n\nGardez un rythme doux : le cycle n’a que quelques heures.",
+      "capricorne": "Capricorne, ce mercredi favorise le domaine du repos, du monde intérieur et de ce que vous gardez pour vous. Le début du cycle est discret et intérieur, et un peu de solitude vous aide à voir quel souhait est vraiment le vôtre avant d’agir.\n\nMercure est presque exactement au carré de Mars, entre votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous et le domaine des voyages, des études et des convictions : le ton peut être vif, alors relisez un message avant de répondre. Vénus forme un carré tout aussi serré à Pluton, de votre domaine des amis, des groupes et des projets à long terme vers le domaine de l’argent, des biens et de l’estime de soi : un désir ou une question d’argent peut peser ; dites ce que vous voulez sans chercher à contrôler l’autre. Le sextile de Mercure à Pluton favorise un échange plus profond, et son opposition à Uranus, liée au domaine du travail quotidien, de la santé et des routines, peut apporter un point de vue inattendu.\n\nUn pas sincère suffit pour une journée comme celle-ci.",
+      "verseau": "Verseau, c’est dans le domaine des amis, des groupes et des projets à long terme que le nouveau cycle lunaire se manifeste pour vous. Les amis et les projets communs peuvent accueillir le nouveau cycle, et proposer quelque chose de simple garde l’élan vivant.\n\nMercure est presque exactement au carré de Mars, entre votre domaine des amis, des groupes et des projets à long terme et le domaine de l’argent partagé, de l’intimité et des liens profonds : le ton peut être vif, alors relisez un message avant de répondre. Vénus forme un carré tout aussi serré à Pluton, de votre domaine de la carrière, de la réputation et des objectifs publics vers le domaine de l’identité, du corps et de l’image que vous donnez : un désir ou une question d’argent peut peser ; dites ce que vous voulez sans chercher à contrôler l’autre. Le sextile de Mercure à Pluton favorise un échange plus profond, et son opposition à Uranus, liée au domaine de l’amour, du plaisir et de la créativité, peut apporter un point de vue inattendu.\n\nLaissez la matinée donner un ton que vous pourrez tenir l’après-midi.",
+      "poissons": "Poissons, le matin qui suit la Nouvelle Lune met en avant le domaine de la carrière, de la réputation et des objectifs publics. Votre parcours public aime les débuts modestes : terminez une tâche visible ou mettez à jour un détail professionnel au lieu d’annoncer une nouvelle stratégie.\n\nMercure est presque exactement au carré de Mars, entre votre domaine de la carrière, de la réputation et des objectifs publics et le domaine du couple et des relations en face à face : le ton peut être vif, alors relisez un message avant de répondre. Vénus forme un carré tout aussi serré à Pluton, de votre domaine des voyages, des études et des convictions vers le domaine du repos, du monde intérieur et de ce que vous gardez pour vous : un désir ou une question d’argent peut peser ; dites ce que vous voulez sans chercher à contrôler l’autre. Le sextile de Mercure à Pluton favorise un échange plus profond, et son opposition à Uranus, liée au domaine du foyer, de la famille et des racines, peut apporter un point de vue inattendu.\n\nRien ici n’exige une décision spectaculaire."
+    }
+  }
+}
