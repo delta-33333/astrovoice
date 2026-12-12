@@ -20,6 +20,21 @@ export async function sitemapUrls(): Promise<string[]> {
   return paths.slice(0, MAX_URLS).map((path) => `${origin}${path}`);
 }
 
+// Pages du site qui changent chaque jour (hubs) : resoumises avec les pages datées du jour.
+const DAILY_HUBS = ['/', '/fr', '/en', '/fr/horoscope-du-jour', '/en/daily-horoscope', '/fr/lune-aujourdhui', '/en/moon-today'];
+
+/**
+ * Soumission quotidienne (Cloudflare, identifiant cf-AAAA-MM-JJ) : uniquement les URL nouvelles ou modifiées
+ * (pages datées d'aujourd'hui ou d'hier, plus les hubs quotidiens). Renvoyer chaque jour les ~1 000 URL du
+ * sitemap est traité comme du spam par IndexNow (HTTP 429 tous les jours depuis le 9 décembre 2026).
+ */
+export function freshUrls(all: string[], now: Date = new Date()): string[] {
+  const origin = appBaseUrl();
+  const days = [0, 1].map((d) => new Date(now.getTime() - d * 86400000).toISOString().slice(0, 10));
+  const hubs = new Set(DAILY_HUBS.map((path) => `${origin}${path === '/' ? '' : path}`).concat(`${origin}/`));
+  return all.filter((url) => hubs.has(url) || days.some((day) => url.includes(day)));
+}
+
 export interface IndexNowResult {
   status: number | null;
   urlCount: number;
@@ -87,7 +102,8 @@ export async function submitOncePerDeployment(trigger: string): Promise<DeploySu
     }
     throw new Error(claimError.message);
   }
-  const result = await submitToIndexNow(await sitemapUrls());
+  const all = await sitemapUrls();
+  const result = await submitToIndexNow(id.startsWith('cf-') ? freshUrls(all) : all);
   await db
     .from('indexnow_submissions')
     .update({ status: result.status, url_count: result.urlCount, submitted_at: new Date().toISOString() })
