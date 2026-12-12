@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-12",
+  "sky": {
+    "date": "2026-12-12",
+    "computedAt": "08:00 Europe/Paris",
+    "phase": {
+      "id": "waxingCrescent",
+      "illumination": 9,
+      "waxing": true
+    },
+    "bodies": [
+      {
+        "name": "Soleil",
+        "sign": "Sagittaire",
+        "degree": 20,
+        "retrograde": false
+      },
+      {
+        "name": "Lune",
+        "sign": "Capricorne",
+        "degree": 25,
+        "retrograde": false
+      },
+      {
+        "name": "Mercure",
+        "sign": "Sagittaire",
+        "degree": 9,
+        "retrograde": false
+      },
+      {
+        "name": "Vénus",
+        "sign": "Scorpion",
+        "degree": 5,
+        "retrograde": false
+      },
+      {
+        "name": "Mars",
+        "sign": "Vierge",
+        "degree": 5,
+        "retrograde": false
+      },
+      {
+        "name": "Jupiter",
+        "sign": "Lion",
+        "degree": 27,
+        "retrograde": false
+      },
+      {
+        "name": "Saturne",
+        "sign": "Bélier",
+        "degree": 7,
+        "retrograde": false
+      },
+      {
+        "name": "Uranus",
+        "sign": "Gémeaux",
+        "degree": 3,
+        "retrograde": true
+      },
+      {
+        "name": "Neptune",
+        "sign": "Bélier",
+        "degree": 1,
+        "retrograde": true
+      },
+      {
+        "name": "Pluton",
+        "sign": "Verseau",
+        "degree": 3,
+        "retrograde": false
+      },
+      {
+        "name": "Nœud nord",
+        "sign": "Verseau",
+        "degree": 23,
+        "retrograde": true
+      }
+    ],
+    "ingresses": [
+      {
+        "name": "Lune",
+        "from": "Capricorne",
+        "to": "Verseau"
+      }
+    ],
+    "aspects": [
+      {
+        "a": "Vénus",
+        "b": "Mars",
+        "aspect": "sextile",
+        "orb": 0
+      },
+      {
+        "a": "Mercure",
+        "b": "Saturne",
+        "aspect": "trine",
+        "orb": 1.1
+      },
+      {
+        "a": "Vénus",
+        "b": "Pluton",
+        "aspect": "square",
+        "orb": 1.9
+      },
+      {
+        "a": "Mars",
+        "b": "Uranus",
+        "aspect": "square",
+        "orb": 2.7
+      },
+      {
+        "a": "Mercure",
+        "b": "Mars",
+        "aspect": "square",
+        "orb": 3.3
+      }
+    ]
+  },
+  "en": {
+    "summary": "Saturday 12 December 2026: at 8 a.m. Paris time the Moon is at 25° Capricorn, a waxing crescent about 9% lit, and the Sun is at 20° Sagittarius. The Moon enters Aquarius around 5 p.m. Paris time. Venus at 5° Scorpio forms an exact sextile to Mars at 5° Virgo, the cleanest aspect of the day. Mercury at 9° Sagittarius trines Saturn at 7° Aries. Saturn is stationary, turning direct after its retrograde, so long-delayed plans can slowly start moving again. Venus remains square Pluto in Aquarius, Mars remains square Uranus in Gemini, and Mercury is still in a wide square to Mars. Uranus and Neptune are retrograde.",
+    "signs": {
+      "belier": "Aries, this Saturday puts the accent on career, reputation and public goals. The Moon crosses your most public zone, so even on a Saturday a visible task finished properly reflects well on you. Around 5 p.m. the Moon moves into Aquarius and the mood shifts toward friends, groups and long-term plans, a lighter note for the evening.\n\nThe exact sextile between Venus and Mars connects your area of shared money, intimacy and deep bonds with daily work, health and routines: desire and action pull in the same direction, so a step toward someone or toward a project you care about comes easily. Mercury’s trine to a stationary Saturn links travel, study and the beliefs that guide you with identity, body and first impressions, helping you turn an idea into a commitment you can actually keep. Venus still squares Pluto, so avoid testing anyone’s loyalty.\n\nProgress today is quiet but real.",
+      "taureau": "Taurus, the day’s key theme is travel, study and the beliefs that guide you, under a practical Capricorn Moon. A long-term idea, a course or a trip, can move forward if you give it a structure and a first realistic date. Around 5 p.m. the Moon moves into Aquarius and the mood shifts toward career, reputation and public goals, a lighter note for the evening.\n\nThe exact sextile between Venus and Mars connects your area of partnerships and one-to-one relationships with love, pleasure and creativity: desire and action pull in the same direction, so a step toward someone or toward a project you care about comes easily. Mercury’s trine to a stationary Saturn links shared money, intimacy and deep bonds with rest, the inner world and what you keep hidden, helping you turn an idea into a commitment you can actually keep. Venus still squares Pluto, so avoid testing anyone’s loyalty.\n\nA modest result is a good result on a day like this.",
+      "gemeaux": "Gemini, the waxing Moon in Capricorn draws your attention to shared money, intimacy and deep bonds. Shared money or a deep bond asks for clear terms, and a calm, factual conversation removes a weight you have carried. Around 5 p.m. the Moon moves into Aquarius and the mood shifts toward travel, study and the beliefs that guide you, a lighter note for the evening.\n\nThe exact sextile between Venus and Mars connects your area of daily work, health and routines with home, family and private roots: desire and action pull in the same direction, so a step toward someone or toward a project you care about comes easily. Mercury’s trine to a stationary Saturn links partnerships and one-to-one relationships with friends, groups and long-term plans, helping you turn an idea into a commitment you can actually keep. Venus still squares Pluto, so avoid testing anyone’s loyalty.\n\nPace yourself; the weekend is long enough.",
+      "cancer": "Cancer, Saturday morning brings partnerships and one-to-one relationships to the front. In a relationship, reliability speaks louder than words: keep one promise, even a small one, and trust grows quietly. Around 5 p.m. the Moon moves into Aquarius and the mood shifts toward shared money, intimacy and deep bonds, a lighter note for the evening.\n\nThe exact sextile between Venus and Mars connects your area of love, pleasure and creativity with conversations, messages and short trips: desire and action pull in the same direction, so a step toward someone or toward a project you care about comes easily. Mercury’s trine to a stationary Saturn links daily work, health and routines with career, reputation and public goals, helping you turn an idea into a commitment you can actually keep. Venus still squares Pluto, so avoid testing anyone’s loyalty.\n\nChoose the solid option over the flashy one.",
+      "lion": "Leo, the area of daily work, health and routines sets the tone of your weekend. Order in your daily life matters this morning, and one realistic routine, kept for a few hours, is worth more than a perfect plan. Around 5 p.m. the Moon moves into Aquarius and the mood shifts toward partnerships and one-to-one relationships, a lighter note for the evening.\n\nThe exact sextile between Venus and Mars connects your area of home, family and private roots with money, possessions and self-worth: desire and action pull in the same direction, so a step toward someone or toward a project you care about comes easily. Mercury’s trine to a stationary Saturn links love, pleasure and creativity with travel, study and the beliefs that guide you, helping you turn an idea into a commitment you can actually keep. Venus still squares Pluto, so avoid testing anyone’s loyalty.\n\nProgress today is quiet but real.",
+      "vierge": "Virgo, today the sky asks for steady effort in the area of love, pleasure and creativity. Pleasure comes through effort today, such as practising a skill or building something with your hands, rather than through pure leisure. Around 5 p.m. the Moon moves into Aquarius and the mood shifts toward daily work, health and routines, a lighter note for the evening.\n\nThe exact sextile between Venus and Mars connects your area of conversations, messages and short trips with identity, body and first impressions: desire and action pull in the same direction, so a step toward someone or toward a project you care about comes easily. Mercury’s trine to a stationary Saturn links home, family and private roots with shared money, intimacy and deep bonds, helping you turn an idea into a commitment you can actually keep. Venus still squares Pluto, so avoid testing anyone’s loyalty.\n\nA modest result is a good result on a day like this.",
+      "balance": "Libra, the Moon in Capricorn lights up home, family and private roots this morning. A household task you keep postponing is the natural job of the morning, and finishing it calms the whole weekend. Around 5 p.m. the Moon moves into Aquarius and the mood shifts toward love, pleasure and creativity, a lighter note for the evening.\n\nThe exact sextile between Venus and Mars connects your area of money, possessions and self-worth with rest, the inner world and what you keep hidden: desire and action pull in the same direction, so a step toward someone or toward a project you care about comes easily. Mercury’s trine to a stationary Saturn links conversations, messages and short trips with partnerships and one-to-one relationships, helping you turn an idea into a commitment you can actually keep. Venus still squares Pluto, so avoid testing anyone’s loyalty.\n\nPace yourself; the weekend is long enough.",
+      "scorpion": "Scorpio, your Saturday centres on conversations, messages and short trips. Say less and say it precisely: a short, well-built message lands better today than a long explanation. Around 5 p.m. the Moon moves into Aquarius and the mood shifts toward home, family and private roots, a lighter note for the evening.\n\nThe exact sextile between Venus and Mars connects your area of identity, body and first impressions with friends, groups and long-term plans: desire and action pull in the same direction, so a step toward someone or toward a project you care about comes easily. Mercury’s trine to a stationary Saturn links money, possessions and self-worth with daily work, health and routines, helping you turn an idea into a commitment you can actually keep. Venus still squares Pluto, so avoid testing anyone’s loyalty.\n\nChoose the solid option over the flashy one.",
+      "sagittaire": "Sagittarius, the main theme of the day is money, possessions and self-worth, approached with patience. A Saturday look at your budget is more useful than it sounds, and one sober choice about spending brings real relief. Around 5 p.m. the Moon moves into Aquarius and the mood shifts toward conversations, messages and short trips, a lighter note for the evening.\n\nThe exact sextile between Venus and Mars connects your area of rest, the inner world and what you keep hidden with career, reputation and public goals: desire and action pull in the same direction, so a step toward someone or toward a project you care about comes easily. Mercury’s trine to a stationary Saturn links identity, body and first impressions with love, pleasure and creativity, helping you turn an idea into a commitment you can actually keep. Venus still squares Pluto, so avoid testing anyone’s loyalty.\n\nProgress today is quiet but real.",
+      "capricorne": "Capricorn, the Moon in your own sign makes identity, body and first impressions the heart of this Saturday. The Capricorn Moon gives you a serious, composed face this morning; use it to put one personal decision on solid ground. Around 5 p.m. the Moon moves into Aquarius and the mood shifts toward money, possessions and self-worth, a lighter note for the evening.\n\nThe exact sextile between Venus and Mars connects your area of friends, groups and long-term plans with travel, study and the beliefs that guide you: desire and action pull in the same direction, so a step toward someone or toward a project you care about comes easily. Mercury’s trine to a stationary Saturn links rest, the inner world and what you keep hidden with home, family and private roots, helping you turn an idea into a commitment you can actually keep. Venus still squares Pluto, so avoid testing anyone’s loyalty.\n\nA modest result is a good result on a day like this.",
+      "verseau": "Aquarius, the area of rest, the inner world and what you keep hidden is where today’s Moon works for you. The Moon moves through a discreet part of your chart, and a quiet morning lets you sort out what really tires you. Around 5 p.m. the Moon moves into Aquarius and the mood shifts toward identity, body and first impressions, a lighter note for the evening.\n\nThe exact sextile between Venus and Mars connects your area of career, reputation and public goals with shared money, intimacy and deep bonds: desire and action pull in the same direction, so a step toward someone or toward a project you care about comes easily. Mercury’s trine to a stationary Saturn links friends, groups and long-term plans with conversations, messages and short trips, helping you turn an idea into a commitment you can actually keep. Venus still squares Pluto, so avoid testing anyone’s loyalty.\n\nPace yourself; the weekend is long enough.",
+      "poissons": "Pisces, this Saturday highlights friends, groups and long-term plans. A friend or a group project benefits from your sense of organisation, and offering a concrete plan helps everyone. Around 5 p.m. the Moon moves into Aquarius and the mood shifts toward rest, the inner world and what you keep hidden, a lighter note for the evening.\n\nThe exact sextile between Venus and Mars connects your area of travel, study and the beliefs that guide you with partnerships and one-to-one relationships: desire and action pull in the same direction, so a step toward someone or toward a project you care about comes easily. Mercury’s trine to a stationary Saturn links career, reputation and public goals with money, possessions and self-worth, helping you turn an idea into a commitment you can actually keep. Venus still squares Pluto, so avoid testing anyone’s loyalty.\n\nChoose the solid option over the flashy one."
+    }
+  },
+  "fr": {
+    "summary": "Samedi 12 décembre 2026 : à 8 h, heure de Paris, la Lune se trouve à 25° du Capricorne, en premier croissant éclairé à environ 9 %, et le Soleil est à 20° du Sagittaire. La Lune entre en Verseau vers 17 h, heure de Paris. Vénus, à 5° du Scorpion, forme un sextile exact à Mars, à 5° de la Vierge, l’aspect le plus net de la journée. Mercure, à 9° du Sagittaire, est en trigone à Saturne, à 7° du Bélier. Saturne est stationnaire et reprend sa marche directe après sa rétrogradation : des projets longtemps freinés peuvent peu à peu se remettre en mouvement. Vénus reste au carré de Pluton en Verseau, Mars au carré d’Uranus en Gémeaux, et Mercure garde un carré large à Mars. Uranus et Neptune sont rétrogrades.",
+    "signs": {
+      "belier": "Bélier, ce samedi met l’accent sur le domaine de la carrière, de la réputation et des objectifs publics. La Lune traverse votre zone la plus publique : même un samedi, une tâche visible bien terminée joue en votre faveur. Vers 17 h, la Lune passe en Verseau et l’humeur se tourne vers le domaine des amis, des groupes et des projets à long terme pour la soirée.\n\nLe sextile exact de Vénus à Mars relie votre domaine de l’argent partagé, de l’intimité et des liens profonds au domaine du travail quotidien, de la santé et des routines : désir et action vont dans le même sens, et un pas vers quelqu’un ou vers un projet qui vous tient à cœur se fait facilement. Le trigone de Mercure à Saturne, stationnaire, relie le domaine des voyages, des études et des convictions au domaine de l’identité, du corps et de l’image que vous donnez et vous aide à transformer une idée en engagement tenable. Vénus reste au carré de Pluton : évitez de mettre la loyauté de l’autre à l’épreuve.\n\nLes progrès du jour sont discrets mais réels.",
+      "taureau": "Taureau, le thème clé du jour est le domaine des voyages, des études et des convictions, sous une Lune pragmatique en Capricorne. Un projet lointain, une formation ou un voyage, peut avancer si vous lui donnez une structure et une première date réaliste. Vers 17 h, la Lune passe en Verseau et l’humeur se tourne vers le domaine de la carrière, de la réputation et des objectifs publics pour la soirée.\n\nLe sextile exact de Vénus à Mars relie votre domaine du couple et des relations en face à face au domaine de l’amour, du plaisir et de la créativité : désir et action vont dans le même sens, et un pas vers quelqu’un ou vers un projet qui vous tient à cœur se fait facilement. Le trigone de Mercure à Saturne, stationnaire, relie le domaine de l’argent partagé, de l’intimité et des liens profonds au domaine du repos, du monde intérieur et de ce que vous gardez pour vous et vous aide à transformer une idée en engagement tenable. Vénus reste au carré de Pluton : évitez de mettre la loyauté de l’autre à l’épreuve.\n\nUn résultat modeste est un bon résultat pour une journée comme celle-ci.",
+      "gemeaux": "Gémeaux, la Lune croissante en Capricorne attire votre attention sur le domaine de l’argent partagé, de l’intimité et des liens profonds. L’argent partagé ou un lien profond demande des termes clairs, et une conversation calme et factuelle enlève un poids que vous portiez. Vers 17 h, la Lune passe en Verseau et l’humeur se tourne vers le domaine des voyages, des études et des convictions pour la soirée.\n\nLe sextile exact de Vénus à Mars relie votre domaine du travail quotidien, de la santé et des routines au domaine du foyer, de la famille et des racines : désir et action vont dans le même sens, et un pas vers quelqu’un ou vers un projet qui vous tient à cœur se fait facilement. Le trigone de Mercure à Saturne, stationnaire, relie le domaine du couple et des relations en face à face au domaine des amis, des groupes et des projets à long terme et vous aide à transformer une idée en engagement tenable. Vénus reste au carré de Pluton : évitez de mettre la loyauté de l’autre à l’épreuve.\n\nDosez vos efforts : le week-end est assez long.",
+      "cancer": "Cancer, la matinée de samedi place au premier plan le domaine du couple et des relations en face à face. Dans une relation, la fiabilité parle plus fort que les mots : tenez une promesse, même petite, et la confiance grandit sans bruit. Vers 17 h, la Lune passe en Verseau et l’humeur se tourne vers le domaine de l’argent partagé, de l’intimité et des liens profonds pour la soirée.\n\nLe sextile exact de Vénus à Mars relie votre domaine de l’amour, du plaisir et de la créativité au domaine des échanges, des messages et des petits trajets : désir et action vont dans le même sens, et un pas vers quelqu’un ou vers un projet qui vous tient à cœur se fait facilement. Le trigone de Mercure à Saturne, stationnaire, relie le domaine du travail quotidien, de la santé et des routines au domaine de la carrière, de la réputation et des objectifs publics et vous aide à transformer une idée en engagement tenable. Vénus reste au carré de Pluton : évitez de mettre la loyauté de l’autre à l’épreuve.\n\nPréférez l’option solide à l’option brillante.",
+      "lion": "Lion, le domaine du travail quotidien, de la santé et des routines donne le ton de votre week-end. L’ordre dans votre quotidien compte ce matin, et une routine réaliste, tenue quelques heures, vaut mieux qu’un plan parfait. Vers 17 h, la Lune passe en Verseau et l’humeur se tourne vers le domaine du couple et des relations en face à face pour la soirée.\n\nLe sextile exact de Vénus à Mars relie votre domaine du foyer, de la famille et des racines au domaine de l’argent, des biens et de l’estime de soi : désir et action vont dans le même sens, et un pas vers quelqu’un ou vers un projet qui vous tient à cœur se fait facilement. Le trigone de Mercure à Saturne, stationnaire, relie le domaine de l’amour, du plaisir et de la créativité au domaine des voyages, des études et des convictions et vous aide à transformer une idée en engagement tenable. Vénus reste au carré de Pluton : évitez de mettre la loyauté de l’autre à l’épreuve.\n\nLes progrès du jour sont discrets mais réels.",
+      "vierge": "Vierge, aujourd’hui le ciel demande un effort régulier dans le domaine de l’amour, du plaisir et de la créativité. Le plaisir passe aujourd’hui par l’effort, comme travailler un talent ou créer de vos mains, plutôt que par le pur loisir. Vers 17 h, la Lune passe en Verseau et l’humeur se tourne vers le domaine du travail quotidien, de la santé et des routines pour la soirée.\n\nLe sextile exact de Vénus à Mars relie votre domaine des échanges, des messages et des petits trajets au domaine de l’identité, du corps et de l’image que vous donnez : désir et action vont dans le même sens, et un pas vers quelqu’un ou vers un projet qui vous tient à cœur se fait facilement. Le trigone de Mercure à Saturne, stationnaire, relie le domaine du foyer, de la famille et des racines au domaine de l’argent partagé, de l’intimité et des liens profonds et vous aide à transformer une idée en engagement tenable. Vénus reste au carré de Pluton : évitez de mettre la loyauté de l’autre à l’épreuve.\n\nUn résultat modeste est un bon résultat pour une journée comme celle-ci.",
+      "balance": "Balance, la Lune en Capricorne éclaire ce matin le domaine du foyer, de la famille et des racines. Une tâche domestique toujours remise à plus tard est le travail naturel de la matinée, et la terminer apaise tout le week-end. Vers 17 h, la Lune passe en Verseau et l’humeur se tourne vers le domaine de l’amour, du plaisir et de la créativité pour la soirée.\n\nLe sextile exact de Vénus à Mars relie votre domaine de l’argent, des biens et de l’estime de soi au domaine du repos, du monde intérieur et de ce que vous gardez pour vous : désir et action vont dans le même sens, et un pas vers quelqu’un ou vers un projet qui vous tient à cœur se fait facilement. Le trigone de Mercure à Saturne, stationnaire, relie le domaine des échanges, des messages et des petits trajets au domaine du couple et des relations en face à face et vous aide à transformer une idée en engagement tenable. Vénus reste au carré de Pluton : évitez de mettre la loyauté de l’autre à l’épreuve.\n\nDosez vos efforts : le week-end est assez long.",
+      "scorpion": "Scorpion, votre samedi tourne autour du domaine des échanges, des messages et des petits trajets. Dites moins et dites-le avec précision : un message court et bien construit passe mieux aujourd’hui qu’une longue explication. Vers 17 h, la Lune passe en Verseau et l’humeur se tourne vers le domaine du foyer, de la famille et des racines pour la soirée.\n\nLe sextile exact de Vénus à Mars relie votre domaine de l’identité, du corps et de l’image que vous donnez au domaine des amis, des groupes et des projets à long terme : désir et action vont dans le même sens, et un pas vers quelqu’un ou vers un projet qui vous tient à cœur se fait facilement. Le trigone de Mercure à Saturne, stationnaire, relie le domaine de l’argent, des biens et de l’estime de soi au domaine du travail quotidien, de la santé et des routines et vous aide à transformer une idée en engagement tenable. Vénus reste au carré de Pluton : évitez de mettre la loyauté de l’autre à l’épreuve.\n\nPréférez l’option solide à l’option brillante.",
+      "sagittaire": "Sagittaire, le grand thème du jour est le domaine de l’argent, des biens et de l’estime de soi, à aborder avec patience. Un coup d’œil au budget en ce samedi est plus utile qu’il n’y paraît, et un choix sobre sur une dépense apporte un vrai soulagement. Vers 17 h, la Lune passe en Verseau et l’humeur se tourne vers le domaine des échanges, des messages et des petits trajets pour la soirée.\n\nLe sextile exact de Vénus à Mars relie votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous au domaine de la carrière, de la réputation et des objectifs publics : désir et action vont dans le même sens, et un pas vers quelqu’un ou vers un projet qui vous tient à cœur se fait facilement. Le trigone de Mercure à Saturne, stationnaire, relie le domaine de l’identité, du corps et de l’image que vous donnez au domaine de l’amour, du plaisir et de la créativité et vous aide à transformer une idée en engagement tenable. Vénus reste au carré de Pluton : évitez de mettre la loyauté de l’autre à l’épreuve.\n\nLes progrès du jour sont discrets mais réels.",
+      "capricorne": "Capricorne, la Lune dans votre propre signe fait du domaine de l’identité, du corps et de l’image que vous donnez le cœur de ce samedi. La Lune en Capricorne vous donne ce matin un visage sérieux et posé ; servez-vous-en pour asseoir une décision personnelle sur du solide. Vers 17 h, la Lune passe en Verseau et l’humeur se tourne vers le domaine de l’argent, des biens et de l’estime de soi pour la soirée.\n\nLe sextile exact de Vénus à Mars relie votre domaine des amis, des groupes et des projets à long terme au domaine des voyages, des études et des convictions : désir et action vont dans le même sens, et un pas vers quelqu’un ou vers un projet qui vous tient à cœur se fait facilement. Le trigone de Mercure à Saturne, stationnaire, relie le domaine du repos, du monde intérieur et de ce que vous gardez pour vous au domaine du foyer, de la famille et des racines et vous aide à transformer une idée en engagement tenable. Vénus reste au carré de Pluton : évitez de mettre la loyauté de l’autre à l’épreuve.\n\nUn résultat modeste est un bon résultat pour une journée comme celle-ci.",
+      "verseau": "Verseau, c’est dans le domaine du repos, du monde intérieur et de ce que vous gardez pour vous que la Lune du jour travaille pour vous. La Lune passe dans une partie discrète de votre thème, et une matinée tranquille vous aide à repérer ce qui vous fatigue vraiment. Vers 17 h, la Lune passe en Verseau et l’humeur se tourne vers le domaine de l’identité, du corps et de l’image que vous donnez pour la soirée.\n\nLe sextile exact de Vénus à Mars relie votre domaine de la carrière, de la réputation et des objectifs publics au domaine de l’argent partagé, de l’intimité et des liens profonds : désir et action vont dans le même sens, et un pas vers quelqu’un ou vers un projet qui vous tient à cœur se fait facilement. Le trigone de Mercure à Saturne, stationnaire, relie le domaine des amis, des groupes et des projets à long terme au domaine des échanges, des messages et des petits trajets et vous aide à transformer une idée en engagement tenable. Vénus reste au carré de Pluton : évitez de mettre la loyauté de l’autre à l’épreuve.\n\nDosez vos efforts : le week-end est assez long.",
+      "poissons": "Poissons, ce samedi souligne le domaine des amis, des groupes et des projets à long terme. Un ami ou un projet de groupe profite de votre sens de l’organisation, et proposer un plan concret aide tout le monde. Vers 17 h, la Lune passe en Verseau et l’humeur se tourne vers le domaine du repos, du monde intérieur et de ce que vous gardez pour vous pour la soirée.\n\nLe sextile exact de Vénus à Mars relie votre domaine des voyages, des études et des convictions au domaine du couple et des relations en face à face : désir et action vont dans le même sens, et un pas vers quelqu’un ou vers un projet qui vous tient à cœur se fait facilement. Le trigone de Mercure à Saturne, stationnaire, relie le domaine de la carrière, de la réputation et des objectifs publics au domaine de l’argent, des biens et de l’estime de soi et vous aide à transformer une idée en engagement tenable. Vénus reste au carré de Pluton : évitez de mettre la loyauté de l’autre à l’épreuve.\n\nPréférez l’option solide à l’option brillante."
+    }
+  }
+}
