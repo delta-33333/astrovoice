@@ -9,7 +9,7 @@ import { coupleAlternates, couplePath } from './couple-compat.ts';
 import { GEO_PATHS, GEO_UPDATED_ISO, geoAlternates, type GeoPage } from './geo-pages.ts';
 import { factsAlternates, factsPath } from './facts.ts';
 import { dailySitemapEntries } from './daily-horoscope.ts';
-import { SKY_EVENT_IDS, SKY_EVENT_MODIFIED, SKY_EVENT_PATHS, skyEventAlternates } from './sky-events.ts';
+import { SKY_EVENT_IDS, SKY_EVENT_MODIFIED, SKY_EVENT_PATHS, skyEventAlternates } from './sky-event-index.ts';
 import { legalNoticeAlternates, legalNoticePath } from './legal-notice.ts';
 import { privacyPath } from './privacy-copy.ts';
 import {

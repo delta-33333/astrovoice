@@ -25,6 +25,7 @@ test('sameAs fusionne SAME_AS_URLS et SITE_SAME_AS sans doublon', () => {
   assert.deepEqual(sameAsUrls({} as NodeJS.ProcessEnv), OFFICIAL);
   assert.deepEqual(siteSameAs({} as NodeJS.ProcessEnv), OFFICIAL);
   const merged = siteSameAs({
+    NODE_ENV: 'test',
     SAME_AS_URLS: ` ${OFFICIAL[0]} , https://example.com/a , http://insecure.example `,
     SITE_SAME_AS: 'https://example.com/a, https://example.com/b ',
   });

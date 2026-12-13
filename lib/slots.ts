@@ -109,9 +109,13 @@ async function loadDirectorySummary(): Promise<SummaryRow[] | null> {
 }
 
 async function loadFutureAvailableSlots(): Promise<SlotRow[]> {
+  // Repli si le RPC directory_slot_summary manque. Deux pages max : au-delà, le Worker
+  // dépasse « Too many subrequests » (plan gratuit : 50 sous-requêtes).
   const pageSize = 1000;
+  const maxPages = 2;
   const rows: SlotRow[] = [];
-  for (let from = 0; from < 20000; from += pageSize) {
+  for (let page = 0; page < maxPages; page += 1) {
+    const from = page * pageSize;
     const { data, error } = await getSupabaseAdmin()
       .from('slots')
       .select('id, advisor_id, starts_at, duration_min, status')

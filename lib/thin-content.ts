@@ -1,6 +1,7 @@
 import type { Locale } from './seo.ts';
 import { LOCALES } from './seo.ts';
-import { horoscopeModel } from './weekly-sky.ts';
+import { articleIsThin, publishedAlternates as publishAlternates } from './thin-path.ts';
+import { horoscopeModel, parisWeek } from './weekly-sky.ts';
 import { articlesFor, type ArticleModel } from './zodiac/articles.ts';
 import { weekPath } from './zodiac/signs.ts';
 
@@ -157,22 +158,44 @@ export function thinReport(): ThinReport {
   return cached;
 }
 
-export function isThinPath(path: string): boolean {
-  return thinReport().rows.some((row) => row.path === path && row.noindex);
+const WEEK_PATHS = new Set(LOCALES.map((locale) => weekPath(locale)));
+let weeklyNoindex: { key: string; paths: Set<string> } | null = null;
+
+/** Noindex de l'horoscope hebdo seulement (5 textes, ciel mémoïsé). Pas le corpus signes/compatibilités. */
+function weeklyIsThin(path: string, now: Date): boolean {
+  const key = parisWeek(now).start.toISODate() ?? '';
+  if (!weeklyNoindex || weeklyNoindex.key !== key) {
+    const texts = LOCALES.map((locale) => {
+      const model = horoscopeModel(locale, now);
+      return { path: model.path, text: model.prose };
+    });
+    const sets = texts.map((row) => shingles(row.text));
+    const paths = new Set<string>();
+    texts.forEach((row, index) => {
+      let maxJaccard = 0;
+      for (let other = 0; other < texts.length; other += 1) {
+        if (other === index) continue;
+        maxJaccard = Math.max(maxJaccard, jaccard(sets[index], sets[other]));
+      }
+      if (isThinMetrics(uniqueWordCount(row.text), maxJaccard)) paths.add(row.path);
+    });
+    weeklyNoindex = { key, paths };
+  }
+  return weeklyNoindex.paths.has(path);
+}
+
+/**
+ * Signe, ascendant, compatibilité : index figé au build (lib/article-noindex.ts), O(1).
+ * L'horoscope de la semaine dépend du ciel : calcul mémoïsé, une fois par isolate.
+ */
+export function isThinPath(path: string, now = new Date()): boolean {
+  if (WEEK_PATHS.has(path)) return weeklyIsThin(path, now);
+  return articleIsThin(path);
 }
 
 /** hreflang publié : les pages noindex ne restent pas dans le groupe des pages indexables. */
 export function publishedAlternates(locale: Locale, path: string, alternates: Record<string, string>): Record<string, string> {
-  if (isThinPath(path)) return { [locale]: path, 'x-default': path };
-  const published: Record<string, string> = {};
-  for (const item of LOCALES) {
-    const href = alternates[item];
-    if (href && !isThinPath(href)) published[item] = href;
-  }
-  if (!published[locale]) published[locale] = path;
-  const fallback = LOCALES.map((item) => published[item]).find((href): href is string => Boolean(href)) ?? path;
-  published['x-default'] = published.fr ?? fallback;
-  return published;
+  return publishAlternates(locale, path, alternates, (href) => isThinPath(href));
 }
 
 export function horoscopePaths(): Record<Locale, string> {

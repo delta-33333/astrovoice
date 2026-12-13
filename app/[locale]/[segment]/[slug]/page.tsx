@@ -11,7 +11,7 @@ import { appBaseUrl } from '@/lib/stripe';
 import { homeOfferLine } from '@/lib/home-offer';
 import { packGrid } from '@/lib/pack-offer';
 import { weeklyCurrency } from '@/lib/weekly';
-import { getAdvisorProfile, listDirectoryAdvisors } from '@/lib/slots';
+import { getAdvisorProfile, listDirectoryAdvisorsCached } from '@/lib/slots';
 import {
   advisorAlternates,
   advisorFaqs,
@@ -109,7 +109,7 @@ export default async function AdvisorSeoPage(
 
   let related: { slug: string; name: string }[] = [];
   try {
-    const directory = await listDirectoryAdvisors();
+    const directory = await listDirectoryAdvisorsCached();
     related = directory.advisors
       .filter((item) => item.id !== advisor.id && item.specialties.includes(primary) && advisorSpeaks(item.languages, locale))
       .slice(0, 6)

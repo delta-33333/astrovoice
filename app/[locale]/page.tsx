@@ -14,7 +14,7 @@ import { SIGN_IDS, signName, signPath } from '@/lib/zodiac/signs';
 import { HUB_PATHS } from '@/lib/alternatives';
 import { aboutPath } from '@/lib/about';
 import { GEO_PATHS } from '@/lib/geo-pages';
-import { SKY_EVENT_IDS, SKY_EVENT_LABELS, SKY_EVENT_PATHS, SKY_LINKS } from '@/lib/sky-events';
+import { SKY_EVENT_IDS, SKY_EVENT_LABELS, SKY_EVENT_PATHS, SKY_LINKS } from '@/lib/sky-event-index';
 import HoroscopeSignup from '@/components/HoroscopeSignup';
 import FixedPacks from '@/components/FixedPacks';
 import Commitments from '@/components/Commitments';
@@ -28,12 +28,12 @@ import SkyNowHero from '@/components/SkyNowHero';
 import TrialStickyCta from '@/components/TrialStickyCta';
 import { VIRTUAL_ADVISOR_DISCLOSURE_EN } from '@/lib/legal';
 import {
-  FEATURED_ADVISOR_LIMIT,
   HOME_DISCLOSURE,
   HOME_H1,
   HOME_SUB,
   HOME_TITLE,
   SKY_PROMISE,
+  directorySlice,
   homeDescription,
   homePrimaryCta,
 } from '@/lib/home-offer';
@@ -93,7 +93,8 @@ export default async function LocaleHome(props: {
   const orderedAll = advisors
     .filter((advisor) => advisorSpeaks(advisor.languages, locale))
     .sort((a, b) => Number(b.availability.hasImmediate) - Number(a.availability.hasImmediate));
-  const ordered = query.all === '1' ? orderedAll : orderedAll.slice(0, FEATURED_ADVISOR_LIMIT);
+  const showAll = query.all === '1';
+  const ordered = directorySlice(orderedAll, showAll);
   const faqs = homeFaqs(locale);
   const sky = locale === 'fr' || locale === 'en' ? locale : null;
   const disclosure = locale === 'fr' ? HOME_DISCLOSURE : VIRTUAL_ADVISOR_DISCLOSURE_EN;
@@ -187,7 +188,7 @@ export default async function LocaleHome(props: {
                 </Link>
               </li>
           ))}
-          {query.all !== '1' && orderedAll.length > ordered.length && (
+          {!showAll && orderedAll.length > ordered.length && (
             <li>
               <Link href="?all=1" className="text-celestial-gold underline">
                 {locale === 'en' ? 'See all advisors' : locale === 'es' ? 'Ver todos' : locale === 'de' ? 'Alle ansehen' : locale === 'it' ? 'Vedi tutti' : 'Voir tous'}

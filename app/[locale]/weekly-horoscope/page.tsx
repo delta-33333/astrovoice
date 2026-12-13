@@ -1,6 +1,5 @@
 import { notFound } from 'next/navigation';
-import { HoroscopePage, horoscopeMetadata } from '@/components/OrganicArticle';
-import { horoscopeModel } from '@/lib/weekly-sky';
+import { HoroscopePage, horoscopeMetadata, horoscopeModel } from '@/components/WeeklyHoroscopePage';
 
 export const revalidate = 86400;
 export const dynamicParams = false;

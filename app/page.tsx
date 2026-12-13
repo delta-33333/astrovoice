@@ -13,12 +13,12 @@ import SkyNowHero from '@/components/SkyNowHero';
 import TrialStickyCta from '@/components/TrialStickyCta';
 import VoiceSample from '@/components/VoiceSample';
 import {
-  FEATURED_ADVISOR_LIMIT,
   HOME_DISCLOSURE,
   HOME_TITLE,
   MEMORY_FAQ,
   SKY_PROMISE,
   homeDescription,
+  directorySlice,
   homeReassure,
   publicPerMinute,
 } from '@/lib/home-offer';
@@ -27,7 +27,7 @@ import { MARKET_PRICING, marketCodeForContext } from '@/lib/money';
 import { hreflangAlternates, localeHomePath } from '@/lib/seo';
 import { listDirectoryAdvisorsCached } from '@/lib/slots';
 import { trialPath } from '@/lib/free-call';
-import { SKY_EVENT_IDS, SKY_EVENT_LABELS, SKY_EVENT_PATHS, SKY_LINKS } from '@/lib/sky-events';
+import { SKY_EVENT_IDS, SKY_EVENT_LABELS, SKY_EVENT_PATHS, SKY_LINKS } from '@/lib/sky-event-index';
 import { VIRTUAL_ADVISOR_DISCLOSURE } from '@/lib/legal';
 import { weeklyCurrency } from '@/lib/weekly';
 
@@ -79,7 +79,7 @@ export default async function LandingPage({
   const grid = MARKET_PRICING[code];
   const currency = weeklyCurrency(grid.currency);
   const showAll = params.all === '1';
-  const featured = showAll ? advisors : advisors.slice(0, FEATURED_ADVISOR_LIMIT);
+  const featured = directorySlice(advisors, showAll);
   const memory = MEMORY_FAQ.fr;
 
   return (
