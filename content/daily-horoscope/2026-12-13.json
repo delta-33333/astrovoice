@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-13",
+  "sky": {
+    "date": "2026-12-13",
+    "computedAt": "08:00 Europe/Paris",
+    "phase": {
+      "id": "waxingCrescent",
+      "illumination": 15,
+      "waxing": true
+    },
+    "bodies": [
+      {
+        "name": "Soleil",
+        "sign": "Sagittaire",
+        "degree": 21,
+        "retrograde": false
+      },
+      {
+        "name": "Lune",
+        "sign": "Verseau",
+        "degree": 7,
+        "retrograde": false
+      },
+      {
+        "name": "Mercure",
+        "sign": "Sagittaire",
+        "degree": 10,
+        "retrograde": false
+      },
+      {
+        "name": "Vénus",
+        "sign": "Scorpion",
+        "degree": 6,
+        "retrograde": false
+      },
+      {
+        "name": "Mars",
+        "sign": "Vierge",
+        "degree": 6,
+        "retrograde": false
+      },
+      {
+        "name": "Jupiter",
+        "sign": "Lion",
+        "degree": 27,
+        "retrograde": true
+      },
+      {
+        "name": "Saturne",
+        "sign": "Bélier",
+        "degree": 7,
+        "retrograde": false
+      },
+      {
+        "name": "Uranus",
+        "sign": "Gémeaux",
+        "degree": 2,
+        "retrograde": true
+      },
+      {
+        "name": "Neptune",
+        "sign": "Bélier",
+        "degree": 1,
+        "retrograde": false
+      },
+      {
+        "name": "Pluton",
+        "sign": "Verseau",
+        "degree": 3,
+        "retrograde": false
+      },
+      {
+        "name": "Nœud nord",
+        "sign": "Verseau",
+        "degree": 23,
+        "retrograde": true
+      }
+    ],
+    "ingresses": [],
+    "aspects": [
+      {
+        "a": "Vénus",
+        "b": "Mars",
+        "aspect": "sextile",
+        "orb": 0.5
+      },
+      {
+        "a": "Lune",
+        "b": "Saturne",
+        "aspect": "sextile",
+        "orb": 0.6
+      },
+      {
+        "a": "Lune",
+        "b": "Vénus",
+        "aspect": "square",
+        "orb": 0.9
+      },
+      {
+        "a": "Soleil",
+        "b": "Nœud nord",
+        "aspect": "sextile",
+        "orb": 2.6
+      },
+      {
+        "a": "Vénus",
+        "b": "Pluton",
+        "aspect": "square",
+        "orb": 2.6
+      },
+      {
+        "a": "Mercure",
+        "b": "Saturne",
+        "aspect": "trine",
+        "orb": 2.7
+      },
+      {
+        "a": "Mars",
+        "b": "Uranus",
+        "aspect": "square",
+        "orb": 3
+      },
+      {
+        "a": "Lune",
+        "b": "Pluton",
+        "aspect": "conjunction",
+        "orb": 3.5
+      }
+    ]
+  },
+  "en": {
+    "summary": "Sunday 13 December 2026: at 8 a.m. Paris time the Moon is at 7° Aquarius, a waxing crescent about 15% lit, and stays in Aquarius all day; the Sun is at 21° Sagittarius. The Moon squares Venus at 6° Scorpio and sextiles Saturn at 7° Aries, having just passed Pluto in Aquarius. Venus still forms a close sextile to Mars at 6° Virgo, Mercury at 10° Sagittarius trines Saturn, which has just turned direct, and the Sun sextiles the North Node. Venus remains square Pluto and Mars remains square Uranus. Jupiter and Uranus are retrograde. There is no sign change today.",
+    "signs": {
+      "belier": "Aries, today’s Moon puts the spotlight on friends, groups and long-term plans. Friends and groups bring the best of the day, and a spontaneous call or meeting lifts your mood quickly.\n\nThe Moon’s square to Venus creates a small tension between that need for freedom and your area of shared money, intimacy and deep bonds: you may want two things at once, and naming both honestly is better than choosing in a hurry. Its sextile to Saturn adds a steady hand, while Venus and Mars, still in sextile, keep linking shared money, intimacy and deep bonds with daily work, health and routines. Mercury’s trine to Saturn, now moving forward again, connects travel, study and the beliefs that guide you with identity, body and first impressions and favours a clear decision you can stand by tomorrow.\n\nKeep the day simple and let one good idea carry it.",
+      "taureau": "For Taurus, this Sunday is mostly about career, reputation and public goals. Even on a Sunday your mind drifts to long-term goals, and sketching an original plan for the months ahead is time well spent.\n\nThe Moon’s square to Venus creates a small tension between that need for freedom and your area of partnerships and one-to-one relationships: you may want two things at once, and naming both honestly is better than choosing in a hurry. Its sextile to Saturn adds a steady hand, while Venus and Mars, still in sextile, keep linking partnerships and one-to-one relationships with love, pleasure and creativity. Mercury’s trine to Saturn, now moving forward again, connects shared money, intimacy and deep bonds with rest, the inner world and what you keep hidden and favours a clear decision you can stand by tomorrow.\n\nA light touch works better than effort today.",
+      "gemeaux": "Gemini, the day’s main theme is travel, study and the beliefs that guide you. Your curiosity is wide awake: an article, a documentary or a conversation about another culture feeds you more than rest.\n\nThe Moon’s square to Venus creates a small tension between that need for freedom and your area of daily work, health and routines: you may want two things at once, and naming both honestly is better than choosing in a hurry. Its sextile to Saturn adds a steady hand, while Venus and Mars, still in sextile, keep linking daily work, health and routines with home, family and private roots. Mercury’s trine to Saturn, now moving forward again, connects partnerships and one-to-one relationships with friends, groups and long-term plans and favours a clear decision you can stand by tomorrow.\n\nLeave room for the unplanned; it is where the day’s best moment hides.",
+      "cancer": "Cancer, the Aquarius Moon lights up your area of shared money, intimacy and deep bonds. Shared matters, from a joint budget to a delicate feeling, are easier to discuss when you keep the tone calm and factual.\n\nThe Moon’s square to Venus creates a small tension between that need for freedom and your area of love, pleasure and creativity: you may want two things at once, and naming both honestly is better than choosing in a hurry. Its sextile to Saturn adds a steady hand, while Venus and Mars, still in sextile, keep linking love, pleasure and creativity with conversations, messages and short trips. Mercury’s trine to Saturn, now moving forward again, connects daily work, health and routines with career, reputation and public goals and favours a clear decision you can stand by tomorrow.\n\nRest counts as progress on a Sunday like this.",
+      "lion": "The key theme for Leo this Sunday is partnerships and one-to-one relationships. Partners and close friends need some breathing room today, and giving it freely makes the bond feel lighter.\n\nThe Moon’s square to Venus creates a small tension between that need for freedom and your area of home, family and private roots: you may want two things at once, and naming both honestly is better than choosing in a hurry. Its sextile to Saturn adds a steady hand, while Venus and Mars, still in sextile, keep linking home, family and private roots with money, possessions and self-worth. Mercury’s trine to Saturn, now moving forward again, connects love, pleasure and creativity with travel, study and the beliefs that guide you and favours a clear decision you can stand by tomorrow.\n\nKeep the day simple and let one good idea carry it.",
+      "vierge": "Virgo, the Moon’s path today runs through daily work, health and routines. A small change in your routine, such as a new walking route or another bedtime, does more for your energy than a big plan.\n\nThe Moon’s square to Venus creates a small tension between that need for freedom and your area of conversations, messages and short trips: you may want two things at once, and naming both honestly is better than choosing in a hurry. Its sextile to Saturn adds a steady hand, while Venus and Mars, still in sextile, keep linking conversations, messages and short trips with identity, body and first impressions. Mercury’s trine to Saturn, now moving forward again, connects home, family and private roots with shared money, intimacy and deep bonds and favours a clear decision you can stand by tomorrow.\n\nA light touch works better than effort today.",
+      "balance": "Libra, expect love, pleasure and creativity to set the tone of the day. Play and creativity work best when they surprise you, so try something new rather than the usual weekend routine.\n\nThe Moon’s square to Venus creates a small tension between that need for freedom and your area of money, possessions and self-worth: you may want two things at once, and naming both honestly is better than choosing in a hurry. Its sextile to Saturn adds a steady hand, while Venus and Mars, still in sextile, keep linking money, possessions and self-worth with rest, the inner world and what you keep hidden. Mercury’s trine to Saturn, now moving forward again, connects conversations, messages and short trips with partnerships and one-to-one relationships and favours a clear decision you can stand by tomorrow.\n\nLeave room for the unplanned; it is where the day’s best moment hides.",
+      "scorpion": "For Scorpio, today’s sky turns attention to home, family and private roots. Home needs a little air: rearranging a corner or changing a Sunday ritual makes the space feel yours again.\n\nThe Moon’s square to Venus creates a small tension between that need for freedom and your area of identity, body and first impressions: you may want two things at once, and naming both honestly is better than choosing in a hurry. Its sextile to Saturn adds a steady hand, while Venus and Mars, still in sextile, keep linking identity, body and first impressions with friends, groups and long-term plans. Mercury’s trine to Saturn, now moving forward again, connects money, possessions and self-worth with daily work, health and routines and favours a clear decision you can stand by tomorrow.\n\nRest counts as progress on a Sunday like this.",
+      "sagittaire": "Sagittarius, this Sunday’s focus falls on conversations, messages and short trips. Conversations take an unexpected turn, and a message from someone you rarely hear from may open a useful thread.\n\nThe Moon’s square to Venus creates a small tension between that need for freedom and your area of rest, the inner world and what you keep hidden: you may want two things at once, and naming both honestly is better than choosing in a hurry. Its sextile to Saturn adds a steady hand, while Venus and Mars, still in sextile, keep linking rest, the inner world and what you keep hidden with career, reputation and public goals. Mercury’s trine to Saturn, now moving forward again, connects identity, body and first impressions with love, pleasure and creativity and favours a clear decision you can stand by tomorrow.\n\nKeep the day simple and let one good idea carry it.",
+      "capricorne": "Capricorn, the Moon brings money, possessions and self-worth to the front today. A fresh idea about money comes easily today, perhaps a subscription to cancel or a skill you could value differently.\n\nThe Moon’s square to Venus creates a small tension between that need for freedom and your area of friends, groups and long-term plans: you may want two things at once, and naming both honestly is better than choosing in a hurry. Its sextile to Saturn adds a steady hand, while Venus and Mars, still in sextile, keep linking friends, groups and long-term plans with travel, study and the beliefs that guide you. Mercury’s trine to Saturn, now moving forward again, connects rest, the inner world and what you keep hidden with home, family and private roots and favours a clear decision you can stand by tomorrow.\n\nA light touch works better than effort today.",
+      "verseau": "Aquarius, the Moon in your sign makes identity, body and first impressions the theme of the day. The Aquarius Moon in your own sky makes you want to do this Sunday your way, and a small break from habit feels refreshing.\n\nThe Moon’s square to Venus creates a small tension between that need for freedom and your area of career, reputation and public goals: you may want two things at once, and naming both honestly is better than choosing in a hurry. Its sextile to Saturn adds a steady hand, while Venus and Mars, still in sextile, keep linking career, reputation and public goals with shared money, intimacy and deep bonds. Mercury’s trine to Saturn, now moving forward again, connects friends, groups and long-term plans with conversations, messages and short trips and favours a clear decision you can stand by tomorrow.\n\nLeave room for the unplanned; it is where the day’s best moment hides.",
+      "poissons": "Pisces, today invites you to look after rest, the inner world and what you keep hidden. The Moon passes through a quiet part of your chart, so solitude, sleep and a slower pace are exactly what you need.\n\nThe Moon’s square to Venus creates a small tension between that need for freedom and your area of travel, study and the beliefs that guide you: you may want two things at once, and naming both honestly is better than choosing in a hurry. Its sextile to Saturn adds a steady hand, while Venus and Mars, still in sextile, keep linking travel, study and the beliefs that guide you with partnerships and one-to-one relationships. Mercury’s trine to Saturn, now moving forward again, connects career, reputation and public goals with money, possessions and self-worth and favours a clear decision you can stand by tomorrow.\n\nRest counts as progress on a Sunday like this."
+    }
+  },
+  "fr": {
+    "summary": "Dimanche 13 décembre 2026 : à 8 h, heure de Paris, la Lune se trouve à 7° du Verseau, en premier croissant éclairé à environ 15 %, et reste en Verseau toute la journée ; le Soleil est à 21° du Sagittaire. La Lune forme un carré à Vénus, à 6° du Scorpion, et un sextile à Saturne, à 7° du Bélier, après être passée sur Pluton en Verseau. Vénus garde un sextile serré à Mars, à 6° de la Vierge, Mercure, à 10° du Sagittaire, est en trigone à Saturne, qui vient de reprendre sa marche directe, et le Soleil est en sextile au Nœud nord. Vénus reste au carré de Pluton et Mars au carré d’Uranus. Jupiter et Uranus sont rétrogrades. Aucun changement de signe aujourd’hui.",
+    "signs": {
+      "belier": "Bélier, la Lune du jour met l’accent sur le domaine des amis, des groupes et des projets à long terme. Les amis et les groupes apportent le meilleur de la journée, et un appel ou une rencontre improvisée remonte vite le moral.\n\nLe carré de la Lune à Vénus crée une petite tension entre ce besoin de liberté et votre domaine de l’argent partagé, de l’intimité et des liens profonds : vous pouvez vouloir deux choses à la fois, et les nommer honnêtement vaut mieux que trancher dans la précipitation. Son sextile à Saturne apporte une main sûre, tandis que Vénus et Mars, toujours en sextile, relient le domaine de l’argent partagé, de l’intimité et des liens profonds au domaine du travail quotidien, de la santé et des routines. Le trigone de Mercure à Saturne, de nouveau direct, relie le domaine des voyages, des études et des convictions au domaine de l’identité, du corps et de l’image que vous donnez et favorise une décision claire que vous pourrez assumer demain.\n\nGardez une journée simple et laissez une bonne idée la porter.",
+      "taureau": "Pour le Taureau, ce dimanche tourne surtout autour du domaine de la carrière, de la réputation et des objectifs publics. Même un dimanche, votre esprit file vers vos objectifs à long terme, et esquisser un plan original pour les mois à venir est du temps bien utilisé.\n\nLe carré de la Lune à Vénus crée une petite tension entre ce besoin de liberté et votre domaine du couple et des relations en face à face : vous pouvez vouloir deux choses à la fois, et les nommer honnêtement vaut mieux que trancher dans la précipitation. Son sextile à Saturne apporte une main sûre, tandis que Vénus et Mars, toujours en sextile, relient le domaine du couple et des relations en face à face au domaine de l’amour, du plaisir et de la créativité. Le trigone de Mercure à Saturne, de nouveau direct, relie le domaine de l’argent partagé, de l’intimité et des liens profonds au domaine du repos, du monde intérieur et de ce que vous gardez pour vous et favorise une décision claire que vous pourrez assumer demain.\n\nLa légèreté réussit mieux que l’effort aujourd’hui.",
+      "gemeaux": "Gémeaux, le thème principal de la journée est le domaine des voyages, des études et des convictions. Votre curiosité est bien éveillée : un article, un documentaire ou une discussion sur une autre culture vous nourrit plus que le repos.\n\nLe carré de la Lune à Vénus crée une petite tension entre ce besoin de liberté et votre domaine du travail quotidien, de la santé et des routines : vous pouvez vouloir deux choses à la fois, et les nommer honnêtement vaut mieux que trancher dans la précipitation. Son sextile à Saturne apporte une main sûre, tandis que Vénus et Mars, toujours en sextile, relient le domaine du travail quotidien, de la santé et des routines au domaine du foyer, de la famille et des racines. Le trigone de Mercure à Saturne, de nouveau direct, relie le domaine du couple et des relations en face à face au domaine des amis, des groupes et des projets à long terme et favorise une décision claire que vous pourrez assumer demain.\n\nLaissez de la place à l’imprévu : c’est là que se cache le meilleur moment du jour.",
+      "cancer": "Cancer, la Lune en Verseau éclaire votre domaine de l’argent partagé, de l’intimité et des liens profonds. Les sujets partagés, d’un budget commun à un sentiment délicat, se discutent mieux sur un ton calme et factuel.\n\nLe carré de la Lune à Vénus crée une petite tension entre ce besoin de liberté et votre domaine de l’amour, du plaisir et de la créativité : vous pouvez vouloir deux choses à la fois, et les nommer honnêtement vaut mieux que trancher dans la précipitation. Son sextile à Saturne apporte une main sûre, tandis que Vénus et Mars, toujours en sextile, relient le domaine de l’amour, du plaisir et de la créativité au domaine des échanges, des messages et des petits trajets. Le trigone de Mercure à Saturne, de nouveau direct, relie le domaine du travail quotidien, de la santé et des routines au domaine de la carrière, de la réputation et des objectifs publics et favorise une décision claire que vous pourrez assumer demain.\n\nUn dimanche comme celui-ci, le repos compte aussi comme un progrès.",
+      "lion": "Le thème clé du Lion ce dimanche est le domaine du couple et des relations en face à face. Votre partenaire ou vos proches ont besoin d’un peu d’espace aujourd’hui, et le leur laisser de bon cœur allège le lien.\n\nLe carré de la Lune à Vénus crée une petite tension entre ce besoin de liberté et votre domaine du foyer, de la famille et des racines : vous pouvez vouloir deux choses à la fois, et les nommer honnêtement vaut mieux que trancher dans la précipitation. Son sextile à Saturne apporte une main sûre, tandis que Vénus et Mars, toujours en sextile, relient le domaine du foyer, de la famille et des racines au domaine de l’argent, des biens et de l’estime de soi. Le trigone de Mercure à Saturne, de nouveau direct, relie le domaine de l’amour, du plaisir et de la créativité au domaine des voyages, des études et des convictions et favorise une décision claire que vous pourrez assumer demain.\n\nGardez une journée simple et laissez une bonne idée la porter.",
+      "vierge": "Vierge, la Lune traverse aujourd’hui le domaine du travail quotidien, de la santé et des routines. Un petit changement de routine, un autre itinéraire de promenade ou une autre heure de coucher, vous redonne plus d’énergie qu’un grand plan.\n\nLe carré de la Lune à Vénus crée une petite tension entre ce besoin de liberté et votre domaine des échanges, des messages et des petits trajets : vous pouvez vouloir deux choses à la fois, et les nommer honnêtement vaut mieux que trancher dans la précipitation. Son sextile à Saturne apporte une main sûre, tandis que Vénus et Mars, toujours en sextile, relient le domaine des échanges, des messages et des petits trajets au domaine de l’identité, du corps et de l’image que vous donnez. Le trigone de Mercure à Saturne, de nouveau direct, relie le domaine du foyer, de la famille et des racines au domaine de l’argent partagé, de l’intimité et des liens profonds et favorise une décision claire que vous pourrez assumer demain.\n\nLa légèreté réussit mieux que l’effort aujourd’hui.",
+      "balance": "Balance, le domaine de l’amour, du plaisir et de la créativité donne le ton de la journée. Le jeu et la créativité fonctionnent mieux quand ils vous surprennent : essayez quelque chose de nouveau plutôt que le programme habituel.\n\nLe carré de la Lune à Vénus crée une petite tension entre ce besoin de liberté et votre domaine de l’argent, des biens et de l’estime de soi : vous pouvez vouloir deux choses à la fois, et les nommer honnêtement vaut mieux que trancher dans la précipitation. Son sextile à Saturne apporte une main sûre, tandis que Vénus et Mars, toujours en sextile, relient le domaine de l’argent, des biens et de l’estime de soi au domaine du repos, du monde intérieur et de ce que vous gardez pour vous. Le trigone de Mercure à Saturne, de nouveau direct, relie le domaine des échanges, des messages et des petits trajets au domaine du couple et des relations en face à face et favorise une décision claire que vous pourrez assumer demain.\n\nLaissez de la place à l’imprévu : c’est là que se cache le meilleur moment du jour.",
+      "scorpion": "Pour le Scorpion, le ciel du jour attire l’attention sur le domaine du foyer, de la famille et des racines. Le foyer a besoin d’air : déplacer un meuble ou changer un rituel du dimanche vous rend l’espace plus personnel.\n\nLe carré de la Lune à Vénus crée une petite tension entre ce besoin de liberté et votre domaine de l’identité, du corps et de l’image que vous donnez : vous pouvez vouloir deux choses à la fois, et les nommer honnêtement vaut mieux que trancher dans la précipitation. Son sextile à Saturne apporte une main sûre, tandis que Vénus et Mars, toujours en sextile, relient le domaine de l’identité, du corps et de l’image que vous donnez au domaine des amis, des groupes et des projets à long terme. Le trigone de Mercure à Saturne, de nouveau direct, relie le domaine de l’argent, des biens et de l’estime de soi au domaine du travail quotidien, de la santé et des routines et favorise une décision claire que vous pourrez assumer demain.\n\nUn dimanche comme celui-ci, le repos compte aussi comme un progrès.",
+      "sagittaire": "Sagittaire, ce dimanche met en avant le domaine des échanges, des messages et des petits trajets. Les échanges prennent un tour inattendu, et un message de quelqu’un que vous lisez rarement peut ouvrir une piste utile.\n\nLe carré de la Lune à Vénus crée une petite tension entre ce besoin de liberté et votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous : vous pouvez vouloir deux choses à la fois, et les nommer honnêtement vaut mieux que trancher dans la précipitation. Son sextile à Saturne apporte une main sûre, tandis que Vénus et Mars, toujours en sextile, relient le domaine du repos, du monde intérieur et de ce que vous gardez pour vous au domaine de la carrière, de la réputation et des objectifs publics. Le trigone de Mercure à Saturne, de nouveau direct, relie le domaine de l’identité, du corps et de l’image que vous donnez au domaine de l’amour, du plaisir et de la créativité et favorise une décision claire que vous pourrez assumer demain.\n\nGardez une journée simple et laissez une bonne idée la porter.",
+      "capricorne": "Capricorne, la Lune place au premier plan le domaine de l’argent, des biens et de l’estime de soi. Une idée neuve sur l’argent vient facilement aujourd’hui : un abonnement à résilier ou un savoir-faire à valoriser autrement.\n\nLe carré de la Lune à Vénus crée une petite tension entre ce besoin de liberté et votre domaine des amis, des groupes et des projets à long terme : vous pouvez vouloir deux choses à la fois, et les nommer honnêtement vaut mieux que trancher dans la précipitation. Son sextile à Saturne apporte une main sûre, tandis que Vénus et Mars, toujours en sextile, relient le domaine des amis, des groupes et des projets à long terme au domaine des voyages, des études et des convictions. Le trigone de Mercure à Saturne, de nouveau direct, relie le domaine du repos, du monde intérieur et de ce que vous gardez pour vous au domaine du foyer, de la famille et des racines et favorise une décision claire que vous pourrez assumer demain.\n\nLa légèreté réussit mieux que l’effort aujourd’hui.",
+      "verseau": "Verseau, la Lune dans votre signe fait du domaine de l’identité, du corps et de l’image que vous donnez le thème du jour. La Lune en Verseau dans votre propre ciel vous donne envie de vivre ce dimanche à votre façon, et sortir un peu de l’habitude fait du bien.\n\nLe carré de la Lune à Vénus crée une petite tension entre ce besoin de liberté et votre domaine de la carrière, de la réputation et des objectifs publics : vous pouvez vouloir deux choses à la fois, et les nommer honnêtement vaut mieux que trancher dans la précipitation. Son sextile à Saturne apporte une main sûre, tandis que Vénus et Mars, toujours en sextile, relient le domaine de la carrière, de la réputation et des objectifs publics au domaine de l’argent partagé, de l’intimité et des liens profonds. Le trigone de Mercure à Saturne, de nouveau direct, relie le domaine des amis, des groupes et des projets à long terme au domaine des échanges, des messages et des petits trajets et favorise une décision claire que vous pourrez assumer demain.\n\nLaissez de la place à l’imprévu : c’est là que se cache le meilleur moment du jour.",
+      "poissons": "Poissons, la journée vous invite à prendre soin du domaine du repos, du monde intérieur et de ce que vous gardez pour vous. La Lune traverse une zone discrète de votre thème : solitude, sommeil et rythme ralenti sont exactement ce qu’il vous faut.\n\nLe carré de la Lune à Vénus crée une petite tension entre ce besoin de liberté et votre domaine des voyages, des études et des convictions : vous pouvez vouloir deux choses à la fois, et les nommer honnêtement vaut mieux que trancher dans la précipitation. Son sextile à Saturne apporte une main sûre, tandis que Vénus et Mars, toujours en sextile, relient le domaine des voyages, des études et des convictions au domaine du couple et des relations en face à face. Le trigone de Mercure à Saturne, de nouveau direct, relie le domaine de la carrière, de la réputation et des objectifs publics au domaine de l’argent, des biens et de l’estime de soi et favorise une décision claire que vous pourrez assumer demain.\n\nUn dimanche comme celui-ci, le repos compte aussi comme un progrès."
+    }
+  }
+}
