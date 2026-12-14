@@ -7,6 +7,16 @@ import type { WeeklyCurrency } from './weekly.ts';
 /** Accueil : au plus douze fiches, le reste passe par « voir tous ». */
 export const FEATURED_ADVISOR_LIMIT = 12;
 
+/**
+ * Plafond de « ?all=1 ». Le catalogue vient de la base, sans limite SQL :
+ * un crawl de /es?all=1 ne doit pas rendre des centaines de fiches.
+ */
+export const DIRECTORY_RENDER_CAP = 48;
+
+export function directorySlice<T>(advisors: readonly T[], showAll: boolean): T[] {
+  return advisors.slice(0, showAll ? DIRECTORY_RENDER_CAP : FEATURED_ADVISOR_LIMIT);
+}
+
 export const HOME_TITLE: Record<Locale, string> = {
   fr: 'Astrologue IA par téléphone, selon votre thème | Callastral',
   en: 'AI astrologer by phone, from your birth chart | Callastral',

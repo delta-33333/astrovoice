@@ -76,8 +76,13 @@ function sampleAt(instant: DateTime): { bodies: SkyBody[]; engine: EphemerisEngi
   return skyAtUtc(utc.year, utc.month, utc.day, utc.hour, utc.minute);
 }
 
+const weekSkyCache = new Map<string, WeekSky>();
+
 export function buildWeekSky(now: Date): WeekSky {
   const { start, end } = parisWeek(now);
+  const cacheKey = start.toISODate() ?? '';
+  const cached = weekSkyCache.get(cacheKey);
+  if (cached) return cached;
   const samples: SkySample[] = [];
   let engine: EphemerisEngine = 'swisseph';
   for (let cursor = start; cursor <= end; cursor = cursor.plus({ hours: 6 })) {
@@ -97,7 +102,7 @@ export function buildWeekSky(now: Date): WeekSky {
   }
   const thursday = start.plus({ days: 3, hours: 12 });
   const snapshot = sampleAt(thursday).bodies;
-  return {
+  const sky: WeekSky = {
     start: start.toISODate() ?? '',
     end: end.minus({ days: 1 }).toISODate() ?? '',
     engine,
@@ -105,6 +110,8 @@ export function buildWeekSky(now: Date): WeekSky {
     ingresses,
     snapshot,
   };
+  weekSkyCache.set(cacheKey, sky);
+  return sky;
 }
 
 function aspectTo(target: SignId, occupant: SignId): 'conjunction' | 'opposition' | 'square' | 'trine' | 'sextile' | null {
@@ -156,7 +163,13 @@ const COPY = {
   },
 } as const;
 
+const horoscopeCache = new Map<string, HoroscopeModel>();
+
 export function horoscopeModel(locale: Locale, now: Date): HoroscopeModel {
+  const weekKey = parisWeek(now).start.toISODate() ?? '';
+  const modelKey = `${locale}:${weekKey}`;
+  const cached = horoscopeCache.get(modelKey);
+  if (cached) return cached;
   const sky = buildWeekSky(now);
   const range = `${formatDay(locale, sky.start)} – ${formatDay(locale, sky.end)}`;
   const title = `${COPY.h1[locale]} · ${range}`;
@@ -282,7 +295,7 @@ export function horoscopeModel(locale: Locale, now: Date): HoroscopeModel {
   });
 
   const prose = [COPY.entertainment[locale], ...skyParagraphs, ...sections.flatMap((section) => section.paragraphs)].join(' ');
-  return {
+  const model: HoroscopeModel = {
     locale,
     path: weekPath(locale),
     title,
@@ -296,4 +309,6 @@ export function horoscopeModel(locale: Locale, now: Date): HoroscopeModel {
     sections,
     prose,
   };
+  horoscopeCache.set(modelKey, model);
+  return model;
 }

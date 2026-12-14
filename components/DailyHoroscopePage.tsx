@@ -28,7 +28,7 @@ import {
 import { SIGN_IDS, type SignId } from '@/lib/zodiac/signs';
 import { dailyInsights } from '@/lib/daily-horoscope-insights';
 import { DateTime } from 'luxon';
-import { SKY_EVENT_LABELS, SKY_EVENT_PATHS, type SkyEventId } from '@/lib/sky-events';
+import { SKY_EVENT_LABELS, SKY_EVENT_PATHS, type SkyEventId } from '@/lib/sky-event-index';
 
 const h2 = 'font-[family-name:var(--font-cinzel)] text-2xl text-white';
 

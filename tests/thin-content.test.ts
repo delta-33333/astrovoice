@@ -15,6 +15,8 @@ import {
   thinReport,
   uniqueWordCount,
 } from '../lib/thin-content.ts';
+import { ARTICLE_NOINDEX } from '../lib/article-noindex.ts';
+import { articleIsThin } from '../lib/thin-path.ts';
 import { clusterSitemap } from '../lib/zodiac/articles.ts';
 
 test('seuils : mots uniques et Jaccard des shingles', () => {
@@ -81,4 +83,22 @@ test('hreflang publié : réciproque, x-default, sans page noindex', () => {
       }
     }
   }
+});
+
+test('l’index noindex des articles est figé et identique au calcul complet', () => {
+  const report = thinReport();
+  const live = report.rows.filter((row) => row.kind !== 'horoscope' && row.noindex).map((row) => row.path).sort();
+  assert.deepEqual([...ARTICLE_NOINDEX].sort(), live);
+  for (const path of live) assert.equal(articleIsThin(path), true, path);
+  for (const row of report.rows) {
+    if (row.kind === 'horoscope') continue;
+    assert.equal(articleIsThin(row.path), row.noindex, row.path);
+    assert.equal(isThinPath(row.path), row.noindex, row.path);
+  }
+  const organic = fs.readFileSync(new URL('../components/OrganicArticle.tsx', import.meta.url), 'utf8');
+  assert.equal(organic.includes('weekly-sky'), false);
+  assert.equal(organic.includes('thin-content'), false);
+  const daily = fs.readFileSync(new URL('../components/DailyHoroscopePage.tsx', import.meta.url), 'utf8');
+  assert.equal(daily.includes('sky-event-index'), true);
+  assert.equal(/sky-events['"]/.test(daily), false);
 });

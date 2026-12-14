@@ -3,7 +3,7 @@ import Link from 'next/link';
 import ChatCta from '@/components/ChatCta';
 import { notFound } from 'next/navigation';
 import { Chrome, Disclaimer, SignChips, SkyTable, TrialCta } from '@/components/Horoscope2027View';
-import { SKY_EVENT_IDS, SKY_EVENT_LABELS, SKY_EVENT_PATHS, SKY_LINKS } from '@/lib/sky-events';
+import { SKY_EVENT_IDS, SKY_EVENT_LABELS, SKY_EVENT_PATHS, SKY_LINKS } from '@/lib/sky-event-index';
 import { H2027_BASE, H2027_ORIGIN, H2027_SIGNS, h2027JsonLd, h2027Model, isH2027Sign } from '@/lib/horoscope-2027';
 
 export const dynamicParams = false;

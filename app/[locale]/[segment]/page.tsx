@@ -10,7 +10,7 @@ import { quoteAdvisor } from '@/lib/money';
 import { ascendantHubNote } from '@/lib/ascendant-copy';
 import { ascendantPath } from '@/lib/ascendant-tool';
 import { appBaseUrl } from '@/lib/stripe';
-import { listDirectoryAdvisors } from '@/lib/slots';
+import { listDirectoryAdvisorsCached } from '@/lib/slots';
 import {
   advisorPath,
   advisorSpeaks,
@@ -86,9 +86,9 @@ export default async function SpecialtyHub(props: { params: Promise<{ locale: st
 
   const currency = localeCurrency(locale);
   const rates = readRates();
-  let advisors: Awaited<ReturnType<typeof listDirectoryAdvisors>>['advisors'] = [];
+  let advisors: Awaited<ReturnType<typeof listDirectoryAdvisorsCached>>['advisors'] = [];
   try {
-    advisors = (await listDirectoryAdvisors()).advisors;
+    advisors = (await listDirectoryAdvisorsCached()).advisors;
   } catch {
     advisors = [];
   }

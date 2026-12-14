@@ -13,7 +13,7 @@ import type { Locale } from '@/lib/seo';
 import { appBaseUrl } from '@/lib/stripe';
 import { trialPath } from '@/lib/free-call';
 import { couplePath } from '@/lib/couple-compat';
-import { SKY_EVENT_PATHS, SKY_LINKS } from '@/lib/sky-events';
+import { SKY_EVENT_PATHS, SKY_LINKS } from '@/lib/sky-event-index';
 
 function aboutSkyLinks(locale: Locale): { title: string; links: { href: string; label: string }[] } | null {
   if (locale !== 'fr' && locale !== 'en') return null;

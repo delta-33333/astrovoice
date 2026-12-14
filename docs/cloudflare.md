@@ -71,3 +71,35 @@ Non repris : `VERCEL_ANALYTICS_TOKEN` (inutile hors Vercel), `ASTROLOGY_API_KEY`
 3. Déplacer la zone callastral.com (Cloudflare → « Move domain » ou re-ajout + nouveaux nameservers
    chez Hostinger), puis rattacher le domaine personnalisé `callastral.com` au Worker.
 4. Mettre à jour `MEDIA_ORIGIN` dans `worker/entry.ts` si `callastral-media` change d'URL.
+
+## Cache HTML à la bordure
+
+Les pages publiques anonymes (horoscope du jour, compatibilité, signes, ascendants, fiches conseiller, accueil de langue) sont mises en cache par le Worker (`caches.default`, voir `worker/entry.ts` et `lib/public-cache.ts`). Le HTML des visiteurs connectés, de `/api/*`, `/auth`, du checkout, du chat et de la réservation n'est pas mis en cache. Une réponse qui pose un cookie (`Set-Cookie`) n'est pas stockée. La première visite d'un humain passe par l'origine pour que le middleware pose `cl_vid` et `cl_ft` ; les robots et les visites suivantes peuvent être servies depuis le cache. Les événements `callastral.events` partent du navigateur, pas du HTML mis en cache.
+
+TTL (`Cache-Control: public, s-maxage=…, stale-while-revalidate=…`, heure de Paris) :
+
+| Page | TTL |
+|---|---|
+| Horoscope du jour, date passée | 30 jours |
+| Horoscope du jour, aujourd'hui (URL datée du jour ou sans date) | jusqu'à minuit |
+| Horoscope de la semaine | jusqu'au lundi 00:00 |
+| Compatibilité, signes, ascendants, fiche conseiller | 24 h |
+| Accueil `/fr`, `/en`, `/es`, `/de`, `/it` (et `?all=1`) | 10 min |
+
+`?all=1` sur l'accueil affiche au plus 48 fiches (`DIRECTORY_RENDER_CAP`).
+
+Vérification :
+
+```bash
+curl -sI -A 'Mozilla/5.0 (compatible; Googlebot/2.1)' https://callastral.com/fr/horoscope-du-jour/2026-11-14/balance
+curl -sI -A 'Mozilla/5.0 (compatible; Googlebot/2.1)' https://callastral.com/it/compatibilita/gemelli-acquario
+```
+
+Le premier appel renvoie `cf-cache-status: MISS`, le suivant `HIT`. Un `Cache-Control: no-cache` sur la requête, ou un cookie `lunara_session`, force l'origine.
+
+Purge après un déploiement (le cache survit au nouveau Worker) :
+
+1. Dashboard Cloudflare → zone `callastral.com` → Caching → Configuration → Purge Everything, ou Purge by URL.
+2. API : `POST /zones/$ZONE_ID/purge_cache` avec `{"purge_everything":true}` ou `{"files":["https://callastral.com/es"]}` (jeton « Cache Purge »). Ça vide aussi `caches.default`.
+
+L'index noindex des pages signes / compatibilités est figé dans `lib/article-noindex.ts` (régénérer avec `node --experimental-strip-types scripts/build-article-noindex.ts` quand le texte de ces pages change). L'horoscope hebdomadaire, lui, reste calculé à la volée.
