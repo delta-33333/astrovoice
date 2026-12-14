@@ -10,7 +10,7 @@ import { getCopy } from '@/lib/ascendant-copy';
 import { ASCENDANT_SIGNS, type FrenchSign } from '@/lib/ascendant-tool';
 import { skyAtUtc } from '@/lib/chart-calc';
 import { BIG_THREE, COMMON, MOON } from '@/lib/free-tools-copy';
-import { bigThreePath, hoursToNextSign, moonPath, moonPhase, type ToolLang } from '@/lib/free-tools';
+import { bigThreePath, hoursToNextSign, moonPath, moonPhase, skyTonightPath, type ToolLang } from '@/lib/free-tools';
 import { hreflangAlternates, isLocale, localeHomePath } from '@/lib/seo';
 import { appBaseUrl } from '@/lib/stripe';
 import { signByFrench, signPath } from '@/lib/zodiac/signs';
@@ -103,6 +103,14 @@ export default async function MoonTodayScreen(props: { params: Promise<{ locale:
         </nav>
         <h1 className="font-[family-name:var(--font-cinzel)] text-3xl sm:text-4xl text-glow">{copy.h1}</h1>
         <p className="mt-4 text-lg text-white/90 leading-relaxed" data-testid="moon-answer">{answer}</p>
+        {locale === 'fr' || locale === 'en' ? (
+          <p className="mt-3 text-white/80">
+            <Link href={skyTonightPath(locale)} className="underline text-celestial-gold">{COMMON[locale].skyTool}</Link>
+            {locale === 'fr'
+              ? ' : coucher du Soleil, Lune et planètes visibles, calculés pour ce soir.'
+              : ': sunset, the Moon and the planets visible tonight.'}
+          </p>
+        ) : null}
         <section className="mt-6 grid gap-3 sm:grid-cols-3">
           <div className="card-glow rounded-2xl border border-celestial-gold/30 bg-celestial-purple/10 p-4">
             <p className="text-xs uppercase tracking-widest text-celestial-gold">{copy.inSign}</p>
