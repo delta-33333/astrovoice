@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-14",
+  "sky": {
+    "date": "2026-12-14",
+    "computedAt": "08:00 Europe/Paris",
+    "phase": {
+      "id": "waxingCrescent",
+      "illumination": 23,
+      "waxing": true
+    },
+    "bodies": [
+      {
+        "name": "Soleil",
+        "sign": "Sagittaire",
+        "degree": 22,
+        "retrograde": false
+      },
+      {
+        "name": "Lune",
+        "sign": "Verseau",
+        "degree": 19,
+        "retrograde": false
+      },
+      {
+        "name": "Mercure",
+        "sign": "Sagittaire",
+        "degree": 12,
+        "retrograde": false
+      },
+      {
+        "name": "Vénus",
+        "sign": "Scorpion",
+        "degree": 7,
+        "retrograde": false
+      },
+      {
+        "name": "Mars",
+        "sign": "Vierge",
+        "degree": 6,
+        "retrograde": false
+      },
+      {
+        "name": "Jupiter",
+        "sign": "Lion",
+        "degree": 27,
+        "retrograde": true
+      },
+      {
+        "name": "Saturne",
+        "sign": "Bélier",
+        "degree": 7,
+        "retrograde": false
+      },
+      {
+        "name": "Uranus",
+        "sign": "Gémeaux",
+        "degree": 2,
+        "retrograde": true
+      },
+      {
+        "name": "Neptune",
+        "sign": "Bélier",
+        "degree": 1,
+        "retrograde": false
+      },
+      {
+        "name": "Pluton",
+        "sign": "Verseau",
+        "degree": 3,
+        "retrograde": false
+      },
+      {
+        "name": "Nœud nord",
+        "sign": "Verseau",
+        "degree": 23,
+        "retrograde": true
+      }
+    ],
+    "ingresses": [],
+    "aspects": [
+      {
+        "a": "Vénus",
+        "b": "Mars",
+        "aspect": "sextile",
+        "orb": 1
+      },
+      {
+        "a": "Soleil",
+        "b": "Nœud nord",
+        "aspect": "sextile",
+        "orb": 1.5
+      },
+      {
+        "a": "Vénus",
+        "b": "Pluton",
+        "aspect": "square",
+        "orb": 3.4
+      },
+      {
+        "a": "Mars",
+        "b": "Uranus",
+        "aspect": "square",
+        "orb": 3.4
+      },
+      {
+        "a": "Lune",
+        "b": "Nœud nord",
+        "aspect": "conjunction",
+        "orb": 4.6
+      }
+    ]
+  },
+  "en": {
+    "summary": "Monday 14 December 2026: at 8 a.m. Paris time the Moon is at 19° Aquarius, a waxing crescent about 23% lit, and stays in Aquarius all day while it moves toward a conjunction with the North Node at 23° Aquarius. The Sun is at 22° Sagittarius in sextile to the North Node. Venus at 7° Scorpio forms a sextile to Mars at 6° Virgo, while Venus remains square Pluto in Aquarius and Mars remains square Uranus in Gemini. Mercury is at 12° Sagittarius. Jupiter and Uranus are retrograde. There is no sign change today.",
+    "signs": {
+      "belier": "Aries, this Monday’s Moon puts the spotlight on friends, groups and long-term plans. Friends, colleagues and the groups you belong to show you where you fit best, and a shared project gains momentum.\n\nThe Sun’s sextile to the North Node links your area of travel, study and the beliefs that guide you with that same sense of direction, so what you learn there feeds your next move. Venus and Mars, in sextile, connect shared money, intimacy and deep bonds with daily work, health and routines and make cooperation easier than usual. Venus’s square to Pluto can bring strong feelings about shared money, intimacy and deep bonds: stay curious rather than controlling. Mars’s square to Uranus adds restlessness around conversations, messages and short trips, so build in a little margin before reacting to surprises.\n\nChoose one direction for the week and give it your first hour.",
+      "taureau": "For Taurus, the week opens with a focus on career, reputation and public goals. Your professional direction comes into focus at the start of the week, and taking one visible step toward a long-term goal pays off.\n\nThe Sun’s sextile to the North Node links your area of shared money, intimacy and deep bonds with that same sense of direction, so what you learn there feeds your next move. Venus and Mars, in sextile, connect partnerships and one-to-one relationships with love, pleasure and creativity and make cooperation easier than usual. Venus’s square to Pluto can bring strong feelings about partnerships and one-to-one relationships: stay curious rather than controlling. Mars’s square to Uranus adds restlessness around money, possessions and self-worth, so build in a little margin before reacting to surprises.\n\nSmall, clear steps carry further than grand plans today.",
+      "gemeaux": "Gemini, today’s key theme is travel, study and the beliefs that guide you. A wider horizon calls you, whether a course, a trip to plan or a book that changes your perspective.\n\nThe Sun’s sextile to the North Node links your area of partnerships and one-to-one relationships with that same sense of direction, so what you learn there feeds your next move. Venus and Mars, in sextile, connect daily work, health and routines with home, family and private roots and make cooperation easier than usual. Venus’s square to Pluto can bring strong feelings about daily work, health and routines: stay curious rather than controlling. Mars’s square to Uranus adds restlessness around identity, body and first impressions, so build in a little margin before reacting to surprises.\n\nTrust what feels right, then check it against the facts.",
+      "cancer": "Cancer, the Aquarius Moon highlights your area of shared money, intimacy and deep bonds. A shared matter, money or feeling, asks for honesty this Monday, and a frank exchange clears more than it costs.\n\nThe Sun’s sextile to the North Node links your area of daily work, health and routines with that same sense of direction, so what you learn there feeds your next move. Venus and Mars, in sextile, connect love, pleasure and creativity with conversations, messages and short trips and make cooperation easier than usual. Venus’s square to Pluto can bring strong feelings about love, pleasure and creativity: stay curious rather than controlling. Mars’s square to Uranus adds restlessness around rest, the inner world and what you keep hidden, so build in a little margin before reacting to surprises.\n\nPace yourself; the week is long and the Moon is still growing.",
+      "lion": "The main theme for Leo this Monday is partnerships and one-to-one relationships. Someone close to you plays a key part in your plans today, and listening to their view helps you see the next step more clearly.\n\nThe Sun’s sextile to the North Node links your area of love, pleasure and creativity with that same sense of direction, so what you learn there feeds your next move. Venus and Mars, in sextile, connect home, family and private roots with money, possessions and self-worth and make cooperation easier than usual. Venus’s square to Pluto can bring strong feelings about home, family and private roots: stay curious rather than controlling. Mars’s square to Uranus adds restlessness around friends, groups and long-term plans, so build in a little margin before reacting to surprises.\n\nChoose one direction for the week and give it your first hour.",
+      "vierge": "Virgo, the Moon’s path today crosses daily work, health and routines. The week starts best with one healthy change you can keep, rather than a long list of resolutions.\n\nThe Sun’s sextile to the North Node links your area of home, family and private roots with that same sense of direction, so what you learn there feeds your next move. Venus and Mars, in sextile, connect conversations, messages and short trips with identity, body and first impressions and make cooperation easier than usual. Venus’s square to Pluto can bring strong feelings about conversations, messages and short trips: stay curious rather than controlling. Mars’s square to Uranus adds restlessness around career, reputation and public goals, so build in a little margin before reacting to surprises.\n\nSmall, clear steps carry further than grand plans today.",
+      "balance": "Libra, love, pleasure and creativity set the tone for the start of the week. Your heart knows what it wants today, and following a creative or romantic impulse feels more like a direction than a whim.\n\nThe Sun’s sextile to the North Node links your area of conversations, messages and short trips with that same sense of direction, so what you learn there feeds your next move. Venus and Mars, in sextile, connect money, possessions and self-worth with rest, the inner world and what you keep hidden and make cooperation easier than usual. Venus’s square to Pluto can bring strong feelings about money, possessions and self-worth: stay curious rather than controlling. Mars’s square to Uranus adds restlessness around travel, study and the beliefs that guide you, so build in a little margin before reacting to surprises.\n\nTrust what feels right, then check it against the facts.",
+      "scorpion": "For Scorpio, today’s sky draws attention to home, family and private roots. Your attention turns homeward, and a calm talk with family about what needs to change at home brings real relief.\n\nThe Sun’s sextile to the North Node links your area of money, possessions and self-worth with that same sense of direction, so what you learn there feeds your next move. Venus and Mars, in sextile, connect identity, body and first impressions with friends, groups and long-term plans and make cooperation easier than usual. Venus’s square to Pluto can bring strong feelings about identity, body and first impressions: stay curious rather than controlling. Mars’s square to Uranus adds restlessness around shared money, intimacy and deep bonds, so build in a little margin before reacting to surprises.\n\nPace yourself; the week is long and the Moon is still growing.",
+      "sagittaire": "Sagittarius, this Monday’s focus falls on conversations, messages and short trips. The right words come at the right time, and a message you send this Monday could set a useful conversation in motion for weeks.\n\nThe Sun’s sextile to the North Node links your area of identity, body and first impressions with that same sense of direction, so what you learn there feeds your next move. Venus and Mars, in sextile, connect rest, the inner world and what you keep hidden with career, reputation and public goals and make cooperation easier than usual. Venus’s square to Pluto can bring strong feelings about rest, the inner world and what you keep hidden: stay curious rather than controlling. Mars’s square to Uranus adds restlessness around partnerships and one-to-one relationships, so build in a little margin before reacting to surprises.\n\nChoose one direction for the week and give it your first hour.",
+      "capricorne": "Capricorn, the Moon brings money, possessions and self-worth to the foreground today. A clearer sense of what your work is worth emerges today, and one practical step, such as reviewing a price or a budget line, points you in the right direction.\n\nThe Sun’s sextile to the North Node links your area of rest, the inner world and what you keep hidden with that same sense of direction, so what you learn there feeds your next move. Venus and Mars, in sextile, connect friends, groups and long-term plans with travel, study and the beliefs that guide you and make cooperation easier than usual. Venus’s square to Pluto can bring strong feelings about friends, groups and long-term plans: stay curious rather than controlling. Mars’s square to Uranus adds restlessness around daily work, health and routines, so build in a little margin before reacting to surprises.\n\nSmall, clear steps carry further than grand plans today.",
+      "verseau": "Aquarius, the Moon in your sign makes identity, body and first impressions the theme of the day. With the Moon meeting the North Node in your sign, this Monday is a good moment to decide what kind of person you want to be in the year ahead.\n\nThe Sun’s sextile to the North Node links your area of friends, groups and long-term plans with that same sense of direction, so what you learn there feeds your next move. Venus and Mars, in sextile, connect career, reputation and public goals with shared money, intimacy and deep bonds and make cooperation easier than usual. Venus’s square to Pluto can bring strong feelings about career, reputation and public goals: stay curious rather than controlling. Mars’s square to Uranus adds restlessness around love, pleasure and creativity, so build in a little margin before reacting to surprises.\n\nTrust what feels right, then check it against the facts.",
+      "poissons": "Pisces, the start of the week invites you to care for rest, the inner world and what you keep hidden. The Moon moves through your most private sector, so a slower start to the week and some time alone help you hear what you really want.\n\nThe Sun’s sextile to the North Node links your area of career, reputation and public goals with that same sense of direction, so what you learn there feeds your next move. Venus and Mars, in sextile, connect travel, study and the beliefs that guide you with partnerships and one-to-one relationships and make cooperation easier than usual. Venus’s square to Pluto can bring strong feelings about travel, study and the beliefs that guide you: stay curious rather than controlling. Mars’s square to Uranus adds restlessness around home, family and private roots, so build in a little margin before reacting to surprises.\n\nPace yourself; the week is long and the Moon is still growing."
+    }
+  },
+  "fr": {
+    "summary": "Lundi 14 décembre 2026 : à 8 h, heure de Paris, la Lune se trouve à 19° du Verseau, en premier croissant éclairé à environ 23 %, et reste en Verseau toute la journée en se rapprochant d’une conjonction au Nœud nord, à 23° du Verseau. Le Soleil, à 22° du Sagittaire, est en sextile au Nœud nord. Vénus, à 7° du Scorpion, forme un sextile à Mars, à 6° de la Vierge, tandis que Vénus reste au carré de Pluton en Verseau et Mars au carré d’Uranus en Gémeaux. Mercure est à 12° du Sagittaire. Jupiter et Uranus sont rétrogrades. Aucun changement de signe aujourd’hui.",
+    "signs": {
+      "belier": "Bélier, la Lune de ce lundi met l’accent sur le domaine des amis, des groupes et des projets à long terme. Les amis, les collègues et les groupes auxquels vous appartenez vous montrent où vous êtes le mieux à votre place, et un projet commun prend de l’élan.\n\nLe sextile du Soleil au Nœud nord relie votre domaine des voyages, des études et des convictions à ce même sens de l’orientation : ce que vous y apprenez nourrit votre prochain pas. Vénus et Mars, en sextile, relient le domaine de l’argent partagé, de l’intimité et des liens profonds au domaine du travail quotidien, de la santé et des routines et facilitent la coopération. Le carré de Vénus à Pluton peut susciter des émotions fortes dans le domaine de l’argent partagé, de l’intimité et des liens profonds : restez curieux plutôt que de vouloir tout contrôler. Le carré de Mars à Uranus ajoute de la nervosité dans le domaine des échanges, des messages et des petits trajets, alors gardez un peu de marge avant de réagir aux imprévus.\n\nChoisissez une direction pour la semaine et donnez-lui votre première heure.",
+      "taureau": "Pour le Taureau, la semaine s’ouvre sur le domaine de la carrière, de la réputation et des objectifs publics. Votre orientation professionnelle se précise en ce début de semaine, et faire un pas visible vers un objectif à long terme porte ses fruits.\n\nLe sextile du Soleil au Nœud nord relie votre domaine de l’argent partagé, de l’intimité et des liens profonds à ce même sens de l’orientation : ce que vous y apprenez nourrit votre prochain pas. Vénus et Mars, en sextile, relient le domaine du couple et des relations en face à face au domaine de l’amour, du plaisir et de la créativité et facilitent la coopération. Le carré de Vénus à Pluton peut susciter des émotions fortes dans le domaine du couple et des relations en face à face : restez curieux plutôt que de vouloir tout contrôler. Le carré de Mars à Uranus ajoute de la nervosité dans le domaine de l’argent, des biens et de l’estime de soi, alors gardez un peu de marge avant de réagir aux imprévus.\n\nDe petits pas clairs portent plus loin que les grands plans aujourd’hui.",
+      "gemeaux": "Gémeaux, le thème clé du jour est le domaine des voyages, des études et des convictions. Un horizon plus large vous appelle : une formation, un voyage à préparer ou une lecture qui change votre regard.\n\nLe sextile du Soleil au Nœud nord relie votre domaine du couple et des relations en face à face à ce même sens de l’orientation : ce que vous y apprenez nourrit votre prochain pas. Vénus et Mars, en sextile, relient le domaine du travail quotidien, de la santé et des routines au domaine du foyer, de la famille et des racines et facilitent la coopération. Le carré de Vénus à Pluton peut susciter des émotions fortes dans le domaine du travail quotidien, de la santé et des routines : restez curieux plutôt que de vouloir tout contrôler. Le carré de Mars à Uranus ajoute de la nervosité dans le domaine de l’identité, du corps et de l’image que vous donnez, alors gardez un peu de marge avant de réagir aux imprévus.\n\nFiez-vous à ce qui vous semble juste, puis vérifiez-le avec les faits.",
+      "cancer": "Cancer, la Lune en Verseau éclaire votre domaine de l’argent partagé, de l’intimité et des liens profonds. Un sujet partagé, d’argent ou de sentiment, demande de l’honnêteté ce lundi, et un échange franc libère plus qu’il ne coûte.\n\nLe sextile du Soleil au Nœud nord relie votre domaine du travail quotidien, de la santé et des routines à ce même sens de l’orientation : ce que vous y apprenez nourrit votre prochain pas. Vénus et Mars, en sextile, relient le domaine de l’amour, du plaisir et de la créativité au domaine des échanges, des messages et des petits trajets et facilitent la coopération. Le carré de Vénus à Pluton peut susciter des émotions fortes dans le domaine de l’amour, du plaisir et de la créativité : restez curieux plutôt que de vouloir tout contrôler. Le carré de Mars à Uranus ajoute de la nervosité dans le domaine du repos, du monde intérieur et de ce que vous gardez pour vous, alors gardez un peu de marge avant de réagir aux imprévus.\n\nMénagez votre rythme : la semaine est longue et la Lune continue de croître.",
+      "lion": "Le thème principal du Lion ce lundi est le domaine du couple et des relations en face à face. Une personne proche joue un rôle clé dans vos projets aujourd’hui, et écouter son avis vous aide à voir plus nettement la prochaine étape.\n\nLe sextile du Soleil au Nœud nord relie votre domaine de l’amour, du plaisir et de la créativité à ce même sens de l’orientation : ce que vous y apprenez nourrit votre prochain pas. Vénus et Mars, en sextile, relient le domaine du foyer, de la famille et des racines au domaine de l’argent, des biens et de l’estime de soi et facilitent la coopération. Le carré de Vénus à Pluton peut susciter des émotions fortes dans le domaine du foyer, de la famille et des racines : restez curieux plutôt que de vouloir tout contrôler. Le carré de Mars à Uranus ajoute de la nervosité dans le domaine des amis, des groupes et des projets à long terme, alors gardez un peu de marge avant de réagir aux imprévus.\n\nChoisissez une direction pour la semaine et donnez-lui votre première heure.",
+      "vierge": "Vierge, la Lune traverse aujourd’hui le domaine du travail quotidien, de la santé et des routines. La semaine commence mieux avec un seul changement sain que vous pourrez tenir, plutôt qu’avec une longue liste de résolutions.\n\nLe sextile du Soleil au Nœud nord relie votre domaine du foyer, de la famille et des racines à ce même sens de l’orientation : ce que vous y apprenez nourrit votre prochain pas. Vénus et Mars, en sextile, relient le domaine des échanges, des messages et des petits trajets au domaine de l’identité, du corps et de l’image que vous donnez et facilitent la coopération. Le carré de Vénus à Pluton peut susciter des émotions fortes dans le domaine des échanges, des messages et des petits trajets : restez curieux plutôt que de vouloir tout contrôler. Le carré de Mars à Uranus ajoute de la nervosité dans le domaine de la carrière, de la réputation et des objectifs publics, alors gardez un peu de marge avant de réagir aux imprévus.\n\nDe petits pas clairs portent plus loin que les grands plans aujourd’hui.",
+      "balance": "Balance, le domaine de l’amour, du plaisir et de la créativité donne le ton de ce début de semaine. Votre cœur sait ce qu’il veut aujourd’hui, et suivre un élan créatif ou amoureux ressemble davantage à une direction qu’à un caprice.\n\nLe sextile du Soleil au Nœud nord relie votre domaine des échanges, des messages et des petits trajets à ce même sens de l’orientation : ce que vous y apprenez nourrit votre prochain pas. Vénus et Mars, en sextile, relient le domaine de l’argent, des biens et de l’estime de soi au domaine du repos, du monde intérieur et de ce que vous gardez pour vous et facilitent la coopération. Le carré de Vénus à Pluton peut susciter des émotions fortes dans le domaine de l’argent, des biens et de l’estime de soi : restez curieux plutôt que de vouloir tout contrôler. Le carré de Mars à Uranus ajoute de la nervosité dans le domaine des voyages, des études et des convictions, alors gardez un peu de marge avant de réagir aux imprévus.\n\nFiez-vous à ce qui vous semble juste, puis vérifiez-le avec les faits.",
+      "scorpion": "Pour le Scorpion, le ciel du jour attire l’attention sur le domaine du foyer, de la famille et des racines. Votre attention se tourne vers la maison, et une discussion calme en famille sur ce qui doit changer apporte un vrai soulagement.\n\nLe sextile du Soleil au Nœud nord relie votre domaine de l’argent, des biens et de l’estime de soi à ce même sens de l’orientation : ce que vous y apprenez nourrit votre prochain pas. Vénus et Mars, en sextile, relient le domaine de l’identité, du corps et de l’image que vous donnez au domaine des amis, des groupes et des projets à long terme et facilitent la coopération. Le carré de Vénus à Pluton peut susciter des émotions fortes dans le domaine de l’identité, du corps et de l’image que vous donnez : restez curieux plutôt que de vouloir tout contrôler. Le carré de Mars à Uranus ajoute de la nervosité dans le domaine de l’argent partagé, de l’intimité et des liens profonds, alors gardez un peu de marge avant de réagir aux imprévus.\n\nMénagez votre rythme : la semaine est longue et la Lune continue de croître.",
+      "sagittaire": "Sagittaire, ce lundi met en avant le domaine des échanges, des messages et des petits trajets. Les bons mots viennent au bon moment, et un message envoyé ce lundi peut lancer un échange utile pour plusieurs semaines.\n\nLe sextile du Soleil au Nœud nord relie votre domaine de l’identité, du corps et de l’image que vous donnez à ce même sens de l’orientation : ce que vous y apprenez nourrit votre prochain pas. Vénus et Mars, en sextile, relient le domaine du repos, du monde intérieur et de ce que vous gardez pour vous au domaine de la carrière, de la réputation et des objectifs publics et facilitent la coopération. Le carré de Vénus à Pluton peut susciter des émotions fortes dans le domaine du repos, du monde intérieur et de ce que vous gardez pour vous : restez curieux plutôt que de vouloir tout contrôler. Le carré de Mars à Uranus ajoute de la nervosité dans le domaine du couple et des relations en face à face, alors gardez un peu de marge avant de réagir aux imprévus.\n\nChoisissez une direction pour la semaine et donnez-lui votre première heure.",
+      "capricorne": "Capricorne, la Lune place au premier plan le domaine de l’argent, des biens et de l’estime de soi. Vous voyez plus clairement ce que vaut votre travail aujourd’hui, et un geste concret, comme revoir un tarif ou une ligne de budget, vous met sur la bonne voie.\n\nLe sextile du Soleil au Nœud nord relie votre domaine du repos, du monde intérieur et de ce que vous gardez pour vous à ce même sens de l’orientation : ce que vous y apprenez nourrit votre prochain pas. Vénus et Mars, en sextile, relient le domaine des amis, des groupes et des projets à long terme au domaine des voyages, des études et des convictions et facilitent la coopération. Le carré de Vénus à Pluton peut susciter des émotions fortes dans le domaine des amis, des groupes et des projets à long terme : restez curieux plutôt que de vouloir tout contrôler. Le carré de Mars à Uranus ajoute de la nervosité dans le domaine du travail quotidien, de la santé et des routines, alors gardez un peu de marge avant de réagir aux imprévus.\n\nDe petits pas clairs portent plus loin que les grands plans aujourd’hui.",
+      "verseau": "Verseau, la Lune dans votre signe fait du domaine de l’identité, du corps et de l’image que vous donnez le thème du jour. Avec la Lune qui rejoint le Nœud nord dans votre signe, ce lundi est le bon moment pour décider de la personne que vous voulez être dans l’année qui vient.\n\nLe sextile du Soleil au Nœud nord relie votre domaine des amis, des groupes et des projets à long terme à ce même sens de l’orientation : ce que vous y apprenez nourrit votre prochain pas. Vénus et Mars, en sextile, relient le domaine de la carrière, de la réputation et des objectifs publics au domaine de l’argent partagé, de l’intimité et des liens profonds et facilitent la coopération. Le carré de Vénus à Pluton peut susciter des émotions fortes dans le domaine de la carrière, de la réputation et des objectifs publics : restez curieux plutôt que de vouloir tout contrôler. Le carré de Mars à Uranus ajoute de la nervosité dans le domaine de l’amour, du plaisir et de la créativité, alors gardez un peu de marge avant de réagir aux imprévus.\n\nFiez-vous à ce qui vous semble juste, puis vérifiez-le avec les faits.",
+      "poissons": "Poissons, ce début de semaine vous invite à prendre soin du domaine du repos, du monde intérieur et de ce que vous gardez pour vous. La Lune traverse votre secteur le plus intime : un début de semaine plus lent et un peu de solitude vous aident à entendre ce que vous voulez vraiment.\n\nLe sextile du Soleil au Nœud nord relie votre domaine de la carrière, de la réputation et des objectifs publics à ce même sens de l’orientation : ce que vous y apprenez nourrit votre prochain pas. Vénus et Mars, en sextile, relient le domaine des voyages, des études et des convictions au domaine du couple et des relations en face à face et facilitent la coopération. Le carré de Vénus à Pluton peut susciter des émotions fortes dans le domaine des voyages, des études et des convictions : restez curieux plutôt que de vouloir tout contrôler. Le carré de Mars à Uranus ajoute de la nervosité dans le domaine du foyer, de la famille et des racines, alors gardez un peu de marge avant de réagir aux imprévus.\n\nMénagez votre rythme : la semaine est longue et la Lune continue de croître."
+    }
+  }
+}
