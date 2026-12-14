@@ -7,9 +7,9 @@ import { SIGN_IDS, signPath, weekPath, type SignId } from './zodiac/signs.ts';
  * positions géocentriques apparentes), recoupées avec des tables publiées (astro-seek, otldr).
  */
 export type SkyLocale = 'fr' | 'en';
-export type SkyEventId = 'leonids2026' | 'mercuryVenusDirect' | 'newMoonScorpio' | 'fullMoonGemini' | 'sagittariusSeason' | 'mercuryRetrograde2027' | 'eclipses2027' | 'marsRetrograde2027' | 'fullMoons2027' | 'newMoons2027' | 'jupiterVirgo2027' | 'saturnRetrograde2027' | 'uranusGemini2027' | 'neptuneAries2027' | 'retrogrades2027' | 'equinoxes2027' | 'venus2027';
+export type SkyEventId = 'leonids2026' | 'mercuryVenusDirect' | 'newMoonScorpio' | 'fullMoonGemini' | 'sagittariusSeason' | 'mercuryRetrograde2027' | 'eclipses2027' | 'marsRetrograde2027' | 'fullMoons2027' | 'newMoons2027' | 'jupiterVirgo2027' | 'saturnRetrograde2027' | 'uranusGemini2027' | 'neptuneAries2027' | 'retrogrades2027' | 'equinoxes2027' | 'venus2027' | 'supermoons2027' | 'lunarNodes2027';
 
-export const SKY_EVENT_IDS: SkyEventId[] = ['leonids2026', 'mercuryVenusDirect', 'newMoonScorpio', 'fullMoonGemini', 'sagittariusSeason', 'mercuryRetrograde2027', 'eclipses2027', 'marsRetrograde2027', 'fullMoons2027', 'newMoons2027', 'jupiterVirgo2027', 'saturnRetrograde2027', 'uranusGemini2027', 'neptuneAries2027', 'retrogrades2027', 'equinoxes2027', 'venus2027'];
+export const SKY_EVENT_IDS: SkyEventId[] = ['leonids2026', 'mercuryVenusDirect', 'newMoonScorpio', 'fullMoonGemini', 'sagittariusSeason', 'mercuryRetrograde2027', 'eclipses2027', 'marsRetrograde2027', 'fullMoons2027', 'newMoons2027', 'jupiterVirgo2027', 'saturnRetrograde2027', 'uranusGemini2027', 'neptuneAries2027', 'retrogrades2027', 'equinoxes2027', 'venus2027', 'supermoons2027', 'lunarNodes2027'];
 export const SKY_EVENTS_ORIGIN = 'https://callastral.com';
 export const SKY_EVENTS_PUBLISHED = '2026-10-30';
 
@@ -32,6 +32,8 @@ export const SKY_EVENT_PUBLISHED: Record<SkyEventId, string> = {
   retrogrades2027: '2026-11-20',
   equinoxes2027: '2026-12-07',
   venus2027: '2026-12-07',
+  supermoons2027: '2026-12-14',
+  lunarNodes2027: '2026-12-14',
 };
 
 /** Dernière modification (titres et maillage revus le 02/11/2026). */
@@ -39,20 +41,22 @@ export const SKY_EVENT_MODIFIED: Record<SkyEventId, string> = {
   leonids2026: '2026-11-17',
   mercuryVenusDirect: '2026-11-02',
   newMoonScorpio: '2026-11-02',
-  fullMoonGemini: '2026-11-02',
+  fullMoonGemini: '2026-12-14',
   sagittariusSeason: '2026-11-02',
   mercuryRetrograde2027: '2026-12-07',
   eclipses2027: '2026-12-07',
   marsRetrograde2027: '2026-12-07',
   fullMoons2027: '2026-12-07',
   newMoons2027: '2026-11-16',
-  jupiterVirgo2027: '2026-11-16',
-  saturnRetrograde2027: '2026-11-18',
+  jupiterVirgo2027: '2026-12-14',
+  saturnRetrograde2027: '2026-12-14',
   uranusGemini2027: '2026-11-18',
   neptuneAries2027: '2026-12-07',
-  retrogrades2027: '2026-11-20',
+  retrogrades2027: '2026-12-14',
   equinoxes2027: '2026-12-07',
   venus2027: '2026-12-07',
+  supermoons2027: '2026-12-14',
+  lunarNodes2027: '2026-12-14',
 };
 
 export const SKY_EVENT_PATHS: Record<SkyEventId, Record<SkyLocale, string>> = {
@@ -73,6 +77,8 @@ export const SKY_EVENT_PATHS: Record<SkyEventId, Record<SkyLocale, string>> = {
   retrogrades2027: { en: '/en/retrograde-planets-2027', fr: '/fr/planetes-retrogrades-2027' },
   equinoxes2027: { en: '/en/equinox-solstice-2027', fr: '/fr/equinoxes-solstices-2027' },
   venus2027: { en: '/en/venus-2027', fr: '/fr/venus-2027' },
+  supermoons2027: { en: '/en/supermoons-2027', fr: '/fr/super-lunes-2027' },
+  lunarNodes2027: { en: '/en/lunar-nodes-2027', fr: '/fr/noeuds-lunaires-2027' },
 };
 
 /** Même convention que les pages GEO : x-default = FR. */
@@ -427,6 +433,8 @@ export function signRows(event: SkyEventId, locale: SkyLocale): SkySignRow[] {
       text = signRows2027e(event, locale, index);
     } else if (event === 'equinoxes2027' || event === 'venus2027') {
       text = signRows2027f(event, locale, index);
+    } else if (event === 'supermoons2027' || event === 'lunarNodes2027') {
+      text = signRows2027g(event, locale, index);
     } else if (event === 'leonids2026') {
       const h = solarHouse(index, 4);
       text = locale === 'fr'
@@ -881,6 +889,8 @@ export const SKY_EVENT_LABELS: Record<SkyEventId, Record<SkyLocale, string>> = {
   retrogrades2027: { en: 'Retrograde planets 2027: the full calendar', fr: 'Planètes rétrogrades 2027 : le calendrier complet' },
   equinoxes2027: { en: 'Equinoxes and solstices 2027: exact dates and times', fr: 'Équinoxes et solstices 2027 : dates et heures exactes' },
   venus2027: { en: 'Venus 2027: dates in every sign, no retrograde', fr: 'Vénus 2027 : dates dans chaque signe, sans rétrograde' },
+  supermoons2027: { en: 'Supermoons 2027: dates, Blue Moon and Black Moon', fr: 'Super Lunes 2027 : dates, Lune bleue et Lune noire' },
+  lunarNodes2027: { en: 'Lunar nodes 2027: North Node in Aquarius all year', fr: 'Nœuds lunaires 2027 : Nœud Nord en Verseau toute l’année' },
 };
 
 function fullMoonCopy(locale: SkyLocale): SkyEventCopy {
@@ -963,7 +973,7 @@ function fullMoonCopy(locale: SkyLocale): SkyEventCopy {
       ctaButton: '3 min offertes, sans carte',
       linksTitle: 'Aller plus loin',
       links: commonLinks('fr'),
-      related: { href: SKY_EVENT_PATHS.sagittariusSeason.fr, label: SKY_EVENT_LABELS.sagittariusSeason.fr },
+      related: { href: SKY_EVENT_PATHS.supermoons2027.fr, label: SKY_EVENT_LABELS.supermoons2027.fr },
       home: 'Accueil',
       disclaimer: DISCLAIMER.fr,
     };
@@ -1044,7 +1054,7 @@ function fullMoonCopy(locale: SkyLocale): SkyEventCopy {
     ctaButton: '3 free minutes, no card',
     linksTitle: 'Go further',
     links: commonLinks('en'),
-    related: { href: SKY_EVENT_PATHS.sagittariusSeason.en, label: SKY_EVENT_LABELS.sagittariusSeason.en },
+    related: { href: SKY_EVENT_PATHS.supermoons2027.en, label: SKY_EVENT_LABELS.supermoons2027.en },
     home: 'Home',
     disclaimer: DISCLAIMER.en,
   };
@@ -2509,8 +2519,8 @@ function jupiterVirgo2027Copy(locale: SkyLocale): SkyEventCopy {
       id: 'jupiterVirgo2027',
       locale,
       path,
-      title: 'Jupiter en Vierge 2027 : date, rétrograde et 12 signes',
-      description: 'Jupiter entre en Vierge le 26 juillet 2027 à 6 h 49 (Paris) et y reste jusqu’au 24 août 2028. Jupiter 2027 : rétrograde, trigone à Saturne et 12 signes.',
+      title: 'Quand Jupiter entre-t-il en Vierge ? Le 26 juillet 2027',
+      description: 'Jupiter entre en Vierge le 26 juillet 2027 à 6 h 49 (Paris) pour 13 mois, après sa rétrogradation en Lion. Ce que ça change pour votre signe, dates calculées.',
       h1: 'Jupiter en Vierge 2027 : dates, heures et effets par signe',
       breadcrumb: 'Jupiter en Vierge 2027',
       answer: [
@@ -2596,8 +2606,8 @@ function jupiterVirgo2027Copy(locale: SkyLocale): SkyEventCopy {
     id: 'jupiterVirgo2027',
     locale,
     path,
-    title: 'Jupiter in Virgo 2027: Dates, Retrograde and 12 Signs',
-    description: 'Jupiter enters Virgo on 26 July 2027 at 04:49 UTC and stays until 24 August 2028. Jupiter 2027: retrograde, trine to Saturn and effects for all 12 signs.',
+    title: 'When Does Jupiter Enter Virgo? 26 July 2027',
+    description: 'Jupiter enters Virgo on 26 July 2027 at 04:49 UTC for 13 months, after its retrograde in Leo. What it means for your sign, with calculated dates.',
     h1: 'Jupiter in Virgo 2027: dates, times and effects by sign',
     breadcrumb: 'Jupiter in Virgo 2027',
     answer: [
@@ -2796,8 +2806,8 @@ function saturnRetro2027Copy(locale: SkyLocale): SkyEventCopy {
       id: 'saturnRetrograde2027',
       locale,
       path,
-      title: 'Saturne rétrograde 2027 : dates, ombre et 12 signes',
-      description: 'Saturne est rétrograde du 9 août au 24 décembre 2027, de 27°53′ à 21°01′ Bélier. Heures de Paris et UTC, période d’ombre et effets pour les 12 signes.',
+      title: 'Saturne rétrograde 2027 : du 9 août au 24 décembre',
+      description: 'Quand Saturne est-il rétrograde en 2027 ? Du 9 août (20 h 06, Paris) au 24 décembre, en Bélier. Période d’ombre, ce que ça change pour votre signe.',
       h1: 'Saturne rétrograde 2027 : dates, heures et effets par signe',
       breadcrumb: 'Saturne rétrograde 2027',
       answer: [
@@ -2882,8 +2892,8 @@ function saturnRetro2027Copy(locale: SkyLocale): SkyEventCopy {
     id: 'saturnRetrograde2027',
     locale,
     path,
-    title: 'Saturn Retrograde 2027: Dates, Shadow and 12 Signs',
-    description: 'Saturn is retrograde from 9 August to 24 December 2027, from 27°53′ to 21°01′ Aries. Exact UTC and Paris times, shadow dates and effects for all 12 signs.',
+    title: 'Saturn Retrograde 2027: 9 August to 24 December',
+    description: 'When is Saturn retrograde in 2027? From 9 August (18:06 UTC) to 24 December, in Aries. Shadow period and what it changes for your sign.',
     h1: 'Saturn retrograde 2027: dates, times and effects by sign',
     breadcrumb: 'Saturn retrograde 2027',
     answer: [
@@ -3469,8 +3479,8 @@ function retrogrades2027Copy(locale: SkyLocale): SkyEventCopy {
       id: 'retrogrades2027',
       locale,
       path,
-      title: 'Planètes rétrogrades 2027 : calendrier complet et dates',
-      description: 'Les planètes rétrogrades de 2027 : Mercure 3 fois, Mars, Jupiter, Saturne, Uranus, Neptune, Pluton. Heures Paris et UTC, pas de Vénus rétrograde.',
+      title: 'Planètes rétrogrades 2027 : le calendrier mois par mois',
+      description: 'Quelles planètes sont rétrogrades en 2027 ? Mercure 3 fois, Mars, Jupiter, Saturne, Uranus, Neptune, Pluton ; aucune du 13 avril au 8 mai. Heures de Paris.',
       h1: 'Planètes rétrogrades 2027 : le calendrier complet',
       breadcrumb: 'Planètes rétrogrades 2027',
       answer: [
@@ -3574,8 +3584,8 @@ function retrogrades2027Copy(locale: SkyLocale): SkyEventCopy {
     id: 'retrogrades2027',
     locale,
     path,
-    title: 'Retrograde planets 2027: full calendar and dates',
-    description: 'Every retrograde planet in 2027: Mercury three times, Mars, Jupiter, Saturn, Uranus, Neptune and Pluto. Paris and UTC times, no Venus retrograde.',
+    title: 'Retrograde Planets 2027: Month-by-Month Calendar',
+    description: 'Which planets are retrograde in 2027? Mercury three times, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto; none from 13 April to 8 May. UTC times.',
     h1: 'Retrograde planets 2027: the full calendar',
     breadcrumb: 'Retrograde planets 2027',
     answer: [
@@ -4428,6 +4438,8 @@ export function skyEventCopy(id: SkyEventId, locale: SkyLocale): SkyEventCopy {
   else if (id === 'retrogrades2027') copy = retrogrades2027Copy(locale);
   else if (id === 'equinoxes2027') copy = equinoxes2027Copy(locale);
   else if (id === 'venus2027') copy = venus2027Copy(locale);
+  else if (id === 'supermoons2027') copy = supermoons2027Copy(locale);
+  else if (id === 'lunarNodes2027') copy = lunarNodes2027Copy(locale);
   else copy = sagittariusSeasonCopy(locale);
   // Maillage : chaque page événement renvoie vers les autres pages du ciel de la saison.
   const others = SKY_EVENT_IDS.filter((other) => other !== id && SKY_EVENT_PATHS[other][locale] !== copy.related.href);
@@ -4470,5 +4482,484 @@ export function skyEventJsonLd(copy: SkyEventCopy): Record<string, unknown> {
         })),
       },
     ],
+  };
+}
+
+/** Super Lunes, Lune bleue, Lune noire et nœuds lunaires 2027 (UTC), DE440, calculé le 14/12/2026 (/workspace/callastral-growth/moon-nodes-2027.py, sortie moon-nodes-2027.out). */
+export const SM2027 = {
+  fullDec2026: '2026-12-24T01:28:00Z',
+  perigeeDec2026: '2026-12-24T08:38:00Z',
+  fullJan: '2027-01-22T12:17:00Z',
+  perigeeJan: '2027-01-21T21:55:00Z',
+  fullFeb: '2027-02-20T23:24:00Z',
+  blueMay: '2027-05-20T10:59:00Z',
+  newJun: '2027-06-04T19:40:00Z',
+  newJul: '2027-07-04T03:02:00Z',
+  microJul: '2027-07-18T15:45:00Z',
+  newAug: '2027-08-02T10:05:00Z',
+  blackAug: '2027-08-31T17:41:00Z',
+  fullJan2028: '2028-01-12T04:03:00Z',
+  apogeeJan: '2027-01-07T08:25:00Z',
+} as const;
+
+export const NODES2027 = {
+  trueAquarius: '2026-07-27T00:48:00Z',
+  meanAquarius: '2026-08-18T19:24:00Z',
+  sunNorth: '2027-02-09T17:36:00Z',
+  jupiterSouth1: '2027-03-01T12:19:00Z',
+  jupiterSouth2: '2027-04-19T23:51:00Z',
+  sunSouth: '2027-08-04T00:37:00Z',
+  plutoNorthTrue: '2027-11-16T06:42:00Z',
+  plutoNorth: '2027-11-30T10:41:00Z',
+  meanCapricorn: '2028-03-07T08:11:00Z',
+  trueCapricorn: '2028-03-26T16:03:00Z',
+} as const;
+
+const SIGN_VIRGO_I = 5;
+const SIGN_SCORPIO_I = 7;
+const SIGN_AQUARIUS_I = 10;
+
+const SUPERMOON_2027_EXTRA: Record<SkyLocale, Partial<Record<number, string>>> = {
+  en: {
+    4: 'The 22 January supermoon and the 2 August total eclipse both fall in your sign: the strongest lunar moments of your year, one to see what has grown, one to start a new chapter.',
+    10: 'The 22 January supermoon falls opposite your sign while the Sun is in Aquarius: a classic moment to balance your own needs with those of a partner.',
+    5: 'The Black Moon of 31 August is a New Moon in your sign, close to Jupiter: a fresh start for a project you have been preparing.',
+    7: 'The seasonal Blue Moon of 20 May is a Full Moon at 29° Scorpio, the very end of your sign: something you have carried for a while can come to a close.',
+  },
+  fr: {
+    4: 'La super Lune du 22 janvier et l’éclipse totale du 2 août tombent toutes deux dans votre signe : les moments lunaires les plus forts de votre année, l’un pour voir ce qui a mûri, l’autre pour ouvrir un nouveau chapitre.',
+    10: 'La super Lune du 22 janvier tombe en face de votre signe pendant que le Soleil est en Verseau : un moment classique pour équilibrer vos besoins et ceux d’un partenaire.',
+    5: 'La Lune noire du 31 août est une Nouvelle Lune dans votre signe, près de Jupiter : un nouveau départ pour un projet que vous préparez depuis un moment.',
+    7: 'La Lune bleue saisonnière du 20 mai est une Pleine Lune à 29° Scorpion, tout à la fin de votre signe : quelque chose que vous portez depuis longtemps peut se conclure.',
+  },
+};
+
+const NODES_2027_EXTRA: Record<SkyLocale, Partial<Record<number, string>>> = {
+  en: {
+    10: 'The North Node crosses your own sign all year, and the 6 February annular eclipse happens in Aquarius: 2027 is read as a year to step forward under your own name and to choose the people and causes you want to build with.',
+    4: 'The South Node crosses your own sign all year, and the total eclipse of 2 August falls in Leo: astrologers read it as a year to let go of an old role or a need for approval, and to share the spotlight.',
+    1: 'The nodal axis squares your sign, in your career and home sectors: decisions about work and family can feel like a crossroads rather than a routine choice.',
+    7: 'The nodal axis squares your sign, in your home and career sectors: a family or housing question can push you to rethink the balance with your working life.',
+  },
+  fr: {
+    10: 'Le Nœud Nord traverse votre propre signe toute l’année, et l’éclipse annulaire du 6 février a lieu en Verseau : 2027 se lit comme une année pour avancer en votre nom et choisir les personnes et les causes avec lesquelles construire.',
+    4: 'Le Nœud Sud traverse votre propre signe toute l’année, et l’éclipse totale du 2 août tombe en Lion : les astrologues y lisent une année pour lâcher un vieux rôle ou un besoin d’approbation, et partager la lumière.',
+    1: 'L’axe des nœuds forme un carré à votre signe, dans vos secteurs de la carrière et du foyer : les décisions entre travail et famille peuvent ressembler à un carrefour plutôt qu’à un choix de routine.',
+    7: 'L’axe des nœuds forme un carré à votre signe, dans vos secteurs du foyer et de la carrière : une question de famille ou de logement peut vous pousser à revoir l’équilibre avec votre vie professionnelle.',
+  },
+};
+
+export function signRows2027g(event: 'supermoons2027' | 'lunarNodes2027', locale: SkyLocale, index: number): string {
+  const name = SIGN_NAMES[locale][index];
+  const topic = (h: number) => HOUSE_TOPIC[locale][h - 1];
+  const o = (h: number) => ordinal(h, locale);
+  if (event === 'supermoons2027') {
+    const hLeo = solarHouse(index, SIGN_LEO);
+    const hVir = solarHouse(index, SIGN_VIRGO_I);
+    const hSco = solarHouse(index, SIGN_SCORPIO_I);
+    const extra = SUPERMOON_2027_EXTRA[locale][index];
+    return locale === 'fr'
+      ? `Pour ${FR_ARTICLE[index]}${name}, la super Lune du 22 janvier (Pleine Lune en Lion) éclaire votre maison solaire ${hLeo}, celle de ${topic(hLeo)} ; la super Nouvelle Lune du 2 août, jour de l’éclipse totale, relance ce même secteur. La Lune noire du 31 août (Vierge) tombe dans votre maison ${hVir} (${topic(hVir)}) et la Lune bleue du 20 mai (Scorpion) dans votre maison ${hSco} (${topic(hSco)}).${extra ? ` ${extra}` : ''}`
+      : `For ${name}, the 22 January supermoon (Full Moon in Leo) lights up your ${o(hLeo)} solar house, the area of ${topic(hLeo)}; the super New Moon of 2 August, the day of the total eclipse, restarts the same area. The Black Moon of 31 August (Virgo) falls in your ${o(hVir)} house (${topic(hVir)}) and the Blue Moon of 20 May (Scorpio) in your ${o(hSco)} house (${topic(hSco)}).${extra ? ` ${extra}` : ''}`;
+  }
+  const hN = solarHouse(index, SIGN_AQUARIUS_I);
+  const hS = solarHouse(index, SIGN_LEO);
+  const extra = NODES_2027_EXTRA[locale][index];
+  return locale === 'fr'
+    ? `Pour ${FR_ARTICLE[index]}${name}, le Nœud Nord en Verseau traverse votre maison solaire ${hN} toute l’année : la direction de croissance passe par ${topic(hN)}. Le Nœud Sud en Lion occupe votre maison ${hS}, celle de ${topic(hS)} : un terrain connu, à utiliser sans vous y enfermer.${extra ? ` ${extra}` : ''}`
+    : `For ${name}, the North Node in Aquarius crosses your ${o(hN)} solar house all year: growth comes through ${topic(hN)}. The South Node in Leo sits in your ${o(hS)} house, the area of ${topic(hS)}: familiar ground to use without getting stuck in it.${extra ? ` ${extra}` : ''}`;
+}
+
+const METHOD_MOON: Record<SkyLocale, string> = {
+  en: 'Method: Full and New Moon times, Earth–Moon distances (centre to centre), perigees and apogees were computed by Callastral with the NASA JPL DE440 ephemeris and rounded to the nearest minute and kilometre. Seasons use the astronomical equinoxes and solstices. Eclipse facts follow the NASA eclipse catalogue. Paris time is UTC+1 in winter and UTC+2 from 28 March to 31 October 2027.',
+  fr: 'Méthode : heures des Pleines et Nouvelles Lunes, distances Terre-Lune (centre à centre), périgées et apogées calculés par Callastral avec l’éphéméride NASA JPL DE440, arrondis à la minute et au kilomètre. Les saisons suivent les équinoxes et solstices astronomiques. Les données d’éclipse suivent le catalogue d’éclipses de la NASA. L’heure de Paris est UTC+1 en hiver et UTC+2 du 28 mars au 31 octobre 2027.',
+};
+
+const METHOD_NODES: Record<SkyLocale, string> = {
+  en: 'Method: the mean node uses the standard polynomial (Meeus); the true node is the osculating node of the Moon’s orbit computed from the NASA JPL DE440 ephemeris, ecliptic of date, tropical zodiac. Conjunctions are given with the mean node unless stated. Our sign changes match published Swiss Ephemeris values to within a minute. Eclipse times are greatest eclipse from the NASA catalogue. Paris time is UTC+1 in winter and UTC+2 from 28 March to 31 October 2027.',
+  fr: 'Méthode : le nœud moyen suit la formule de référence (Meeus) ; le nœud vrai est le nœud osculateur de l’orbite lunaire calculé avec l’éphéméride NASA JPL DE440, écliptique de la date, zodiaque tropical. Les conjonctions sont données avec le nœud moyen sauf mention contraire. Nos changements de signe concordent à la minute près avec les valeurs publiées de la Swiss Ephemeris. Heures d’éclipse : maximum de l’éclipse selon le catalogue de la NASA. L’heure de Paris est UTC+1 en hiver et UTC+2 du 28 mars au 31 octobre 2027.',
+};
+
+function supermoonRows(locale: SkyLocale): SkyRow[] {
+  const fr = locale === 'fr';
+  const r = (iso: string, l: [string, string], d: [string, string]) => rowIso(iso, locale, fr ? l[0] : l[1], fr ? d[0] : d[1]);
+  return [
+    r(SM2027.fullDec2026, ['Super Lune de Noël 2026', 'Christmas 2026 supermoon'], ['356 738 km, Cancer', '356,738 km, Cancer']),
+    r(SM2027.fullJan, ['Super Lune du Loup (la plus proche de 2027)', 'Wolf supermoon (closest of 2027)'], ['357 644 km, Lion', '357,644 km, Leo']),
+    r(SM2027.fullFeb, ['Pleine Lune des Neiges (super Lune limite)', 'Snow Moon (borderline supermoon)'], ['363 306 km, Vierge', '363,306 km, Virgo']),
+    r(SM2027.blueMay, ['Lune bleue saisonnière', 'Seasonal Blue Moon'], ['393 901 km, Scorpion', '393,901 km, Scorpio']),
+    r(SM2027.newJun, ['Nouvelle Lune proche du périgée', 'New Moon near perigee'], ['364 260 km, Gémeaux', '364,260 km, Gemini']),
+    r(SM2027.newJul, ['Super Nouvelle Lune', 'Super New Moon'], ['358 804 km, Cancer', '358,804 km, Cancer']),
+    r(SM2027.microJul, ['Micro Lune (Pleine Lune la plus lointaine)', 'Micromoon (farthest Full Moon)'], ['405 979 km, Capricorne', '405,979 km, Capricorn']),
+    r(SM2027.newAug, ['Super Nouvelle Lune et éclipse totale', 'Super New Moon and total eclipse'], ['357 384 km, Lion', '357,384 km, Leo']),
+    r(SM2027.blackAug, ['Lune noire (2e Nouvelle Lune d’août)', 'Black Moon (2nd New Moon of August)'], ['360 263 km, Vierge', '360,263 km, Virgo']),
+    r(SM2027.fullJan2028, ['Super Lune suivante', 'Next supermoon'], ['360 268 km, Cancer', '360,268 km, Cancer']),
+  ];
+}
+
+function nodeRows(locale: SkyLocale): SkyRow[] {
+  const fr = locale === 'fr';
+  const r = (iso: string, l: [string, string], d: [string, string]) => rowIso(iso, locale, fr ? l[0] : l[1], fr ? d[0] : d[1]);
+  return [
+    r(NODES2027.trueAquarius, ['Le Nœud Nord vrai entre en Verseau', 'True North Node enters Aquarius'], ['0° Verseau', '0° Aquarius']),
+    r(NODES2027.meanAquarius, ['Le Nœud Nord moyen entre en Verseau', 'Mean North Node enters Aquarius'], ['0° Verseau', '0° Aquarius']),
+    r(T2027.annular, ['Éclipse de Soleil annulaire, près du Nœud Nord', 'Annular solar eclipse, near the North Node'], ['17°38′ Verseau', '17°38′ Aquarius']),
+    r(NODES2027.sunNorth, ['Le Soleil rejoint le Nœud Nord', 'Sun conjunct the North Node'], ['20°44′ Verseau', '20°44′ Aquarius']),
+    r(T2027.lunarFeb, ['Éclipse de Lune pénombrale', 'Penumbral lunar eclipse'], ['1°59′ Vierge', '1°59′ Virgo']),
+    r(NODES2027.jupiterSouth1, ['Jupiter rétrograde rejoint le Nœud Sud', 'Retrograde Jupiter conjunct the South Node'], ['19°41′ Lion', '19°41′ Leo']),
+    r(NODES2027.jupiterSouth2, ['Jupiter repasse sur le Nœud Sud', 'Jupiter back on the South Node'], ['17°04′ Lion', '17°04′ Leo']),
+    r(T2027.lunarJul, ['Éclipse de Lune pénombrale (juillet)', 'Penumbral lunar eclipse (July)'], ['25°58′ Capricorne', '25°58′ Capricorn']),
+    r(T2027.total, ['Éclipse de Soleil totale, près du Nœud Sud', 'Total solar eclipse, near the South Node'], ['9°55′ Lion', '9°55′ Leo']),
+    r(NODES2027.sunSouth, ['Le Soleil rejoint le Nœud Sud', 'Sun conjunct the South Node'], ['11°27′ Lion', '11°27′ Leo']),
+    r(T2027.lunarAug, ['Éclipse de Lune pénombrale (août)', 'Penumbral lunar eclipse (August)'], ['24°05′ Verseau', '24°05′ Aquarius']),
+    r(NODES2027.plutoNorth, ['Pluton rejoint le Nœud Nord', 'Pluto conjunct the North Node'], ['5°11′ Verseau', '5°11′ Aquarius']),
+    r(NODES2027.meanCapricorn, ['Le Nœud Nord moyen entre en Capricorne', 'Mean North Node enters Capricorn'], ['0° Capricorne', '0° Capricorn']),
+    r(NODES2027.trueCapricorn, ['Le Nœud Nord vrai entre en Capricorne', 'True North Node enters Capricorn'], ['0° Capricorne', '0° Capricorn']),
+  ];
+}
+
+function supermoons2027Copy(locale: SkyLocale): SkyEventCopy {
+  const t = (iso: string) => bothIso(iso, locale);
+  const path = SKY_EVENT_PATHS.supermoons2027[locale];
+  const links = [link2027(locale), ...commonLinks(locale)];
+  if (locale === 'fr') {
+    return {
+      id: 'supermoons2027',
+      locale,
+      path,
+      title: 'Super Lune 2027 : dates, Lune bleue et Lune noire',
+      description: 'Super Lunes 2027 : la plus proche le 22 janvier (357 644 km), Lune bleue saisonnière le 20 mai, Lune noire le 31 août. Heures de Paris et UTC, 12 signes.',
+      h1: 'Super Lunes 2027 : dates, heures, Lune bleue et Lune noire',
+      breadcrumb: 'Super Lunes 2027',
+      answer: [
+        `La super Lune de 2027 est la Pleine Lune du ${t(SM2027.fullJan)}, à 357 644 km de la Terre : c’est la plus proche de l’année, et la seule qui passe sous les 360 000 km. Selon la définition la plus large, la Pleine Lune du ${t(SM2027.fullFeb)} compte aussi comme super Lune.`,
+        `En 2027, il n’y a pas de Lune bleue au sens « deux Pleines Lunes dans le même mois », mais il y a une Lune bleue saisonnière le ${t(SM2027.blueMay)}, et une Lune noire (deuxième Nouvelle Lune du mois) le ${t(SM2027.blackAug)}. Juste avant, la super Lune du ${t(SM2027.fullDec2026)} est la plus proche de 2026 et 2027 réunies.`,
+      ],
+      updated: 'Publié le 14 décembre 2026',
+      tableTitle: 'Le calendrier des super Lunes 2027',
+      tableCaption: 'Distances Terre-Lune au moment de la phase, éphéméride NASA JPL DE440',
+      cols: ['Lune', 'Heure de Paris', 'UTC', 'Distance et signe'],
+      rows: supermoonRows('fr'),
+      sections: [
+        {
+          h2: 'Combien de super Lunes en 2027 ? Tout dépend de la définition',
+          paragraphs: [
+            'Le terme « super Lune » n’est pas une définition astronomique officielle : il désigne une Pleine Lune (ou une Nouvelle Lune) qui a lieu quand la Lune est près de son périgée, son point le plus proche de la Terre. Selon le seuil retenu, 2027 compte une ou deux Pleines Lunes « super ».',
+            'Avec le seuil strict de 360 000 km, seule la Pleine Lune du 22 janvier est une super Lune. Avec un seuil fixe d’environ 361 900 km, utilisé par plusieurs calendriers astronomiques, c’est toujours la seule de 2027, et elle clôt une série de trois (24 novembre 2026, 24 décembre 2026, 22 janvier 2027). Avec la définition d’origine de l’astrologue Richard Nolle (une Pleine Lune à au moins 90 % du chemin vers le périgée de son orbite), la Pleine Lune du 21 février (le 20 en temps universel), à 363 306 km, compte aussi : la série monte alors à quatre.',
+            `Au moment de la super Lune du 22 janvier, la Lune est passée au périgée environ 14 heures plus tôt, le ${t(SM2027.perigeeJan)}, à 357 288 km : c’est le périgée le plus proche de 2027. À l’inverse, la Pleine Lune du ${t(SM2027.microJul)}, à 405 979 km, est la plus lointaine de l’année (micro Lune) : celle de janvier paraît environ 13,5 % plus large et près de 30 % plus lumineuse.`,
+          ],
+        },
+        {
+          h2: 'Super Nouvelles Lunes : juillet et août 2027',
+          paragraphs: [
+            `Les Nouvelles Lunes aussi peuvent être « super », même si on ne les voit pas. En 2027, deux passent sous les 360 000 km : le ${t(SM2027.newJul)} (358 804 km) et le ${t(SM2027.newAug)} (357 384 km). La seconde est la Nouvelle Lune de l’éclipse totale de Soleil du 2 août : la Lune, proche de la Terre, paraît assez grande pour masquer le Soleil pendant jusqu’à 6 min 23 s, l’une des plus longues totalités du siècle.`,
+            `La Nouvelle Lune du ${t(SM2027.blackAug)}, à 360 263 km, est aussi proche du périgée, et celle du 4 juin (364 260 km) entre dans la définition la plus large.`,
+          ],
+        },
+        {
+          h2: 'Lune bleue 2027 : oui, mais saisonnière',
+          paragraphs: [
+            'Il existe deux définitions de la Lune bleue. La plus répandue aujourd’hui, la deuxième Pleine Lune d’un même mois, ne se produit pas en 2027 : il y a exactement 12 Pleines Lunes, une par mois, en heure de Paris comme en temps universel. La prochaine Lune bleue mensuelle aura lieu le 31 décembre 2028.',
+            `La définition d’origine, saisonnière, désigne la troisième Pleine Lune d’une saison astronomique qui en compte quatre. Entre l’équinoxe du 20 mars et le solstice du 21 juin 2027, il y a quatre Pleines Lunes (22 mars, 20 avril, 20 mai et 19 juin) : la troisième, le ${t(SM2027.blueMay)}, est donc une Lune bleue saisonnière. Elle n’a rien de bleu : l’expression désigne seulement une Lune « en plus ».`,
+          ],
+        },
+        {
+          h2: 'Lune noire 2027 : le 31 août, et à ne pas confondre avec Lilith',
+          paragraphs: [
+            `En astronomie populaire, la Lune noire est la deuxième Nouvelle Lune d’un même mois. En 2027, août en compte deux : le 2 août, jour de l’éclipse totale, puis le ${t(SM2027.blackAug)}, à 8° Vierge, juste après la conjonction du Soleil et de Jupiter. Aucune saison de 2027 ne compte quatre Nouvelles Lunes, il n’y a donc pas de Lune noire saisonnière.`,
+            'En astrologie francophone, « Lune noire » désigne surtout Lilith, le point de l’apogée de l’orbite lunaire. Ce n’est pas la même chose : la Lilith moyenne passe du Capricorne au Verseau le 11 juin 2027 et y reste jusqu’en mars 2028. Votre thème astral gratuit indique où se trouve votre Lilith de naissance.',
+          ],
+        },
+        {
+          h2: 'Super Lune et astrologie : que dit la tradition ?',
+          paragraphs: [
+            'En astrologie, une Pleine Lune est un moment d’aboutissement et de prise de conscience ; une super Lune est lue comme une Pleine Lune au volume monté : émotions plus visibles, besoin de conclure plus pressant. Aucune étude n’a montré d’effet de la distance de la Lune sur le comportement humain ; l’effet réel et mesurable concerne les marées, plus fortes autour des super Lunes (pour les coefficients sur les côtes françaises, voir l’annuaire des marées du SHOM).',
+            'La super Lune du 22 janvier tombe à 2° Lion, face au Soleil en Verseau : l’axe des deux éclipses de Soleil de 2027. Elle se lit comme un premier bilan entre ce que vous voulez montrer de vous (Lion) et ce que vous voulez partager avec les autres (Verseau).',
+          ],
+        },
+      ],
+      signsTitle: 'Les super Lunes 2027 pour chaque signe',
+      signsIntro: 'Où tombent la super Lune du 22 janvier, la Lune bleue du 20 mai et la Lune noire du 31 août, selon votre signe solaire (maisons solaires). Avec votre heure de naissance, votre thème astral gratuit donne les maisons exactes.',
+      adviceTitle: 'Comment profiter des super Lunes 2027',
+      advice: [
+        'Pour l’observer, regardez la Lune à son lever : le 22 janvier, elle se lève à Paris vers 17 h 37, au nord-est, juste après le coucher du Soleil. Près de l’horizon, elle paraît plus grande (une illusion d’optique), ce qui rend les photos plus spectaculaires.',
+        'Une super Lune est un bon repère pour faire le point : notez ce qui a avancé depuis la Nouvelle Lune du 7 janvier, et ce que vous êtes prêt à laisser partir.',
+        'Pour la Lune noire du 31 août, préférez les intentions concrètes : un projet, une habitude, une demande précise à formuler dans les jours qui suivent.',
+        'Sur la côte, renseignez-vous sur les marées : les grandes marées qui suivent une super Lune peuvent surprendre les promeneurs.',
+        'Gardez du recul : la Lune ne décide de rien à votre place, et ces lectures ne remplacent pas un avis médical, juridique ou financier.',
+      ],
+      method: METHOD_MOON.fr,
+      faqTitle: 'Questions fréquentes',
+      faqs: [
+        { question: 'Quand est la super Lune de 2027 ?', answer: 'Le 22 janvier 2027 à 13 h 17, heure de Paris (12 h 17 UTC), à 357 644 km de la Terre. C’est la Pleine Lune la plus proche de l’année. Avec la définition la plus large, celle du 21 février à 0 h 24 (Paris) compte aussi.' },
+        { question: 'Y a-t-il une Lune bleue en 2027 ?', answer: 'Pas de Lune bleue mensuelle (deux Pleines Lunes dans le même mois) en 2027. En revanche, la Pleine Lune du 20 mai 2027 est une Lune bleue saisonnière : la troisième des quatre Pleines Lunes du printemps astronomique.' },
+        { question: 'Quand est la Lune noire en 2027 ?', answer: 'Le 31 août 2027 à 19 h 41, heure de Paris (17 h 41 UTC) : c’est la deuxième Nouvelle Lune d’août. En astrologie, « Lune noire » désigne aussi Lilith, qui entre en Verseau le 11 juin 2027.' },
+        { question: 'Quelle est la prochaine super Lune ?', answer: 'Le 24 décembre 2026 à 2 h 28, heure de Paris (1 h 28 UTC), à 356 738 km : la Pleine Lune la plus proche de 2026 et de 2027. Après celle du 22 janvier 2027, la suivante tombera le 12 janvier 2028.' },
+        { question: 'Une super Lune se voit-elle à l’œil nu ?', answer: 'Elle paraît un peu plus grande et plus lumineuse, mais la différence avec une Pleine Lune ordinaire est difficile à percevoir sans comparaison. Face à la micro Lune du 18 juillet 2027, celle de janvier est environ 13,5 % plus large.' },
+        { question: 'La super Lune a-t-elle un effet sur nous ?', answer: 'Aucune étude n’a établi d’effet sur le sommeil ou le comportement. L’effet mesurable concerne les marées, un peu plus fortes. En astrologie, elle est lue comme une Pleine Lune plus intense, un moment pour faire le point.' },
+      ],
+      ctaText: 'Une émotion qui monte avec la Pleine Lune, une décision à mûrir, une relation à clarifier ? Parlez-en de vive voix avec une Conseillère ou un Conseiller Callastral, à partir de votre thème astral réel. Les 3 premières minutes sont offertes, puis vous choisissez un pack à prix fixe si vous souhaitez continuer.',
+      ctaButton: '3 minutes offertes, sans carte',
+      linksTitle: 'Aller plus loin',
+      links,
+      related: { href: SKY_EVENT_PATHS.fullMoons2027.fr, label: SKY_EVENT_LABELS.fullMoons2027.fr },
+      home: 'Accueil',
+      disclaimer: DISCLAIMER.fr,
+    };
+  }
+  return {
+    id: 'supermoons2027',
+    locale,
+    path,
+    title: 'Supermoon 2027: Dates, Blue Moon and Black Moon',
+    description: 'Supermoons 2027: the closest on 22 January (357,644 km), a seasonal Blue Moon on 20 May and a Black Moon on 31 August. UTC and Paris times, 12 signs.',
+    h1: 'Supermoons 2027: dates, times, Blue Moon and Black Moon',
+    breadcrumb: 'Supermoons 2027',
+    answer: [
+      `The supermoon of 2027 is the Full Moon of ${t(SM2027.fullJan)}, 357,644 km from Earth: the closest Full Moon of the year and the only one under 360,000 km. Under the broadest definition, the Full Moon of ${t(SM2027.fullFeb)} also counts as a supermoon.`,
+      `There is no Blue Moon in 2027 in the sense of two Full Moons in one month, but there is a seasonal Blue Moon on ${t(SM2027.blueMay)}, and a Black Moon (second New Moon of a month) on ${t(SM2027.blackAug)}. Just before the year starts, the supermoon of ${t(SM2027.fullDec2026)} is the closest of 2026 and 2027 combined.`,
+    ],
+    updated: 'Published 14 December 2026',
+    tableTitle: 'The 2027 supermoon calendar',
+    tableCaption: 'Earth–Moon distance at the moment of each phase, NASA JPL DE440 ephemeris',
+    cols: ['Moon', 'Paris time', 'UTC', 'Distance and sign'],
+    rows: supermoonRows('en'),
+    sections: [
+      {
+        h2: 'How many supermoons in 2027? It depends on the definition',
+        paragraphs: [
+          '“Supermoon” is not an official astronomical term: it means a Full Moon (or New Moon) that happens while the Moon is near perigee, its closest point to Earth. Depending on the threshold, 2027 has one or two “super” Full Moons.',
+          'With the strict 360,000 km threshold, only the 22 January Full Moon is a supermoon. With a fixed cutoff of about 361,900 km, used by several astronomy calendars, it is still the only one of 2027, and it ends a run of three (24 November 2026, 24 December 2026, 22 January 2027). With the original definition by astrologer Richard Nolle (a Full Moon at least 90% of the way to the perigee of its orbit), the 20 February Full Moon, at 363,306 km, also counts and the run grows to four.',
+          `At the 22 January supermoon, the Moon passed perigee about 14 hours earlier, on ${t(SM2027.perigeeJan)}, at 357,288 km: the closest perigee of 2027. By contrast, the Full Moon of ${t(SM2027.microJul)}, at 405,979 km, is the farthest of the year (a micromoon): the January Moon looks about 13.5% wider and nearly 30% brighter.`,
+        ],
+      },
+      {
+        h2: 'Super New Moons: July and August 2027',
+        paragraphs: [
+          `New Moons can be “super” too, even though you cannot see them. In 2027 two come in under 360,000 km: ${t(SM2027.newJul)} (358,804 km) and ${t(SM2027.newAug)} (357,384 km). The second is the New Moon of the 2 August total solar eclipse: with the Moon so close, it looks large enough to cover the Sun for up to 6 min 23 s, one of the longest totalities of the century.`,
+          `The New Moon of ${t(SM2027.blackAug)}, at 360,263 km, is also near perigee, and the 4 June New Moon (364,260 km) fits the broadest definition.`,
+        ],
+      },
+      {
+        h2: 'Blue Moon 2027: yes, but a seasonal one',
+        paragraphs: [
+          'There are two definitions of a Blue Moon. The most common today, the second Full Moon in a calendar month, does not happen in 2027: there are exactly 12 Full Moons, one per month, in UTC as well as in Paris time. The next monthly Blue Moon is on 31 December 2028.',
+          `The original, seasonal definition is the third Full Moon of an astronomical season that has four. Between the 20 March equinox and the 21 June solstice 2027 there are four Full Moons (22 March, 20 April, 20 May and 19 June), so the third, on ${t(SM2027.blueMay)}, is a seasonal Blue Moon. It is not blue: the phrase only means an “extra” Moon.`,
+        ],
+      },
+      {
+        h2: 'Black Moon 2027: 31 August, not to be confused with Lilith',
+        paragraphs: [
+          `In popular astronomy a Black Moon is the second New Moon in one calendar month. In 2027 August has two: 2 August, the day of the total eclipse, then ${t(SM2027.blackAug)}, at 8° Virgo, right after the Sun–Jupiter conjunction. No season of 2027 has four New Moons, so there is no seasonal Black Moon.`,
+          'In astrology, “Black Moon” usually means Black Moon Lilith, the apogee point of the Moon’s orbit, which is something else: mean Lilith moves from Capricorn into Aquarius on 11 June 2027 and stays there until March 2028. Your free birth chart shows where your natal Lilith sits.',
+        ],
+      },
+      {
+        h2: 'Supermoons in astrology: what the tradition says',
+        paragraphs: [
+          'In astrology a Full Moon is a time of culmination and awareness; a supermoon is read as a Full Moon with the volume turned up: feelings more visible, a stronger need to wrap things up. No study has shown that the Moon’s distance affects human behaviour; the real, measurable effect is on tides, which are stronger around supermoons.',
+          'The 22 January supermoon falls at 2° Leo, opposite the Sun in Aquarius: the same axis as the two solar eclipses of 2027. It is read as a first review between what you want to show of yourself (Leo) and what you want to share with others (Aquarius).',
+        ],
+      },
+    ],
+    signsTitle: 'The 2027 supermoons for each sign',
+    signsIntro: 'Where the 22 January supermoon, the 20 May Blue Moon and the 31 August Black Moon fall for your Sun sign (solar houses). With your birth time, your free birth chart gives the exact houses.',
+    adviceTitle: 'How to make the most of the 2027 supermoons',
+    advice: [
+      'To see it, watch the Moon rise: on 22 January it rises in Paris around 17:37 local time, in the north-east, just after sunset. Near the horizon it looks bigger (an optical illusion), which makes photos more striking.',
+      'A supermoon is a good checkpoint: note what has moved since the New Moon of 7 January, and what you are ready to let go of.',
+      'For the Black Moon of 31 August, choose concrete intentions: a project, a habit, a clear request to make in the following days.',
+      'On the coast, check the tide tables: the big tides after a supermoon can catch walkers out.',
+      'Keep perspective: the Moon does not decide for you, and these readings do not replace medical, legal or financial advice.',
+    ],
+    method: METHOD_MOON.en,
+    faqTitle: 'Frequently asked questions',
+    faqs: [
+      { question: 'When is the supermoon in 2027?', answer: 'On 22 January 2027 at 12:17 UTC (13:17 Paris time), 357,644 km from Earth. It is the closest Full Moon of the year. Under the broadest definition, the Full Moon of 20 February at 23:24 UTC also counts.' },
+      { question: 'Is there a Blue Moon in 2027?', answer: 'There is no monthly Blue Moon (two Full Moons in one month) in 2027. However, the Full Moon of 20 May 2027 is a seasonal Blue Moon: the third of four Full Moons in the astronomical spring.' },
+      { question: 'When is the Black Moon in 2027?', answer: 'On 31 August 2027 at 17:41 UTC (19:41 Paris time), the second New Moon of August. In astrology “Black Moon” can also mean Lilith, which enters Aquarius on 11 June 2027.' },
+      { question: 'When is the next supermoon?', answer: 'On 24 December 2026 at 01:28 UTC (02:28 Paris time; the evening of 23 December in the Americas), at 356,738 km: the closest Full Moon of 2026 and 2027. After 22 January 2027, the next one is on 12 January 2028.' },
+      { question: 'Can you see the difference with the naked eye?', answer: 'It looks a little bigger and brighter, but the difference from an ordinary Full Moon is hard to notice without a comparison. Next to the micromoon of 18 July 2027, the January Moon is about 13.5% wider.' },
+      { question: 'Does a supermoon affect us?', answer: 'No study has found an effect on sleep or behaviour. The measurable effect is on tides, which are slightly stronger. In astrology it is read as a more intense Full Moon, a moment to take stock.' },
+    ],
+    ctaText: 'Feelings rising with the Full Moon, a decision to think through, a relationship to clarify? Talk it through out loud with a Callastral advisor, from your real birth chart. The first 3 minutes are free, then you choose a fixed-price pack if you want to continue.',
+    ctaButton: '3 free minutes, no card',
+    linksTitle: 'Go further',
+    links,
+    related: { href: SKY_EVENT_PATHS.fullMoons2027.en, label: SKY_EVENT_LABELS.fullMoons2027.en },
+    home: 'Home',
+    disclaimer: DISCLAIMER.en,
+  };
+}
+
+function lunarNodes2027Copy(locale: SkyLocale): SkyEventCopy {
+  const t = (iso: string) => bothIso(iso, locale);
+  const path = SKY_EVENT_PATHS.lunarNodes2027[locale];
+  const links = [link2027(locale), ...commonLinks(locale)];
+  if (locale === 'fr') {
+    return {
+      id: 'lunarNodes2027',
+      locale,
+      path,
+      title: 'Nœuds lunaires 2027 : Nœud Nord en Verseau toute l’année',
+      description: 'Nœuds lunaires 2027 : Nœud Nord en Verseau et Nœud Sud en Lion toute l’année, sans changement de signe. Éclipses, Pluton, retour nodal, 12 signes.',
+      h1: 'Nœuds lunaires 2027 : Nœud Nord en Verseau, Nœud Sud en Lion',
+      breadcrumb: 'Nœuds lunaires 2027',
+      answer: [
+        'En 2027, le Nœud Nord reste en Verseau et le Nœud Sud en Lion du 1er janvier au 31 décembre : les nœuds lunaires ne changent pas de signe de toute l’année. Le Nœud Nord moyen recule de 22°50′ à 3°31′ Verseau.',
+        `Il est entré en Verseau le ${t(NODES2027.meanAquarius)} (nœud moyen ; le nœud vrai dès le 27 juillet 2026) et passera en Capricorne le ${t(NODES2027.meanCapricorn)}. C’est pour cela que les deux éclipses de Soleil de 2027 tombent en Verseau (6 février) et en Lion (2 août).`,
+      ],
+      updated: 'Publié le 14 décembre 2026',
+      tableTitle: 'Le calendrier des nœuds lunaires 2026-2028',
+      tableCaption: 'Calculé avec l’éphéméride NASA JPL DE440 ; éclipses : catalogue de la NASA',
+      cols: ['Événement', 'Heure de Paris', 'UTC', 'Position'],
+      rows: nodeRows('fr'),
+      sections: [
+        {
+          h2: 'Que sont les nœuds lunaires ?',
+          paragraphs: [
+            'Les nœuds lunaires sont les deux points où l’orbite de la Lune croise le chemin apparent du Soleil (l’écliptique). Le Nœud Nord est le point où la Lune passe au nord de l’écliptique, le Nœud Sud est exactement en face. Ce ne sont pas des astres, mais des points géométriques bien réels : les éclipses ne peuvent se produire que lorsqu’une Nouvelle ou une Pleine Lune a lieu près de l’un d’eux.',
+            'Les nœuds reculent dans le zodiaque et en font le tour en 18,6 ans, soit environ un an et demi par signe. Le précédent passage du Nœud Nord en Verseau date de janvier 2008 à juillet 2009 ; avant, de mai 1989 à décembre 1990 et d’octobre 1970 à mai 1972.',
+          ],
+        },
+        {
+          h2: 'Nœud moyen ou nœud vrai : pourquoi deux dates',
+          paragraphs: [
+            'Le nœud moyen suit un mouvement lissé, toujours rétrograde. Le nœud vrai, lui, oscille autour : il recule la plupart du temps mais repart brièvement en avant plusieurs fois par an. Les deux restent à moins de 2° l’un de l’autre en 2027.',
+            `D’où deux dates d’entrée en Verseau : le ${t(NODES2027.trueAquarius)} pour le nœud vrai, le ${t(NODES2027.meanAquarius)} pour le nœud moyen. Pour la sortie, le nœud moyen passe en Capricorne le 7 mars 2028 et le nœud vrai le ${t(NODES2027.trueCapricorn)}. Les logiciels d’astrologie proposent les deux ; votre thème astral indique lequel est utilisé.`,
+          ],
+        },
+        {
+          h2: 'Les éclipses de 2027 sur l’axe Lion-Verseau',
+          paragraphs: [
+            `Deux fois par an, le Soleil passe sur l’axe des nœuds : ce sont les « saisons d’éclipses ». En 2027, le Soleil rejoint le Nœud Nord le ${t(NODES2027.sunNorth)}, encadré par l’éclipse annulaire du 6 février (17° Verseau) et l’éclipse de Lune pénombrale du 20 février. Il rejoint le Nœud Sud le ${t(NODES2027.sunSouth)}, au cœur de la saison qui réunit l’éclipse de Lune du 18 juillet, l’éclipse totale de Soleil du 2 août (9° Lion, visible en Espagne) et l’éclipse de Lune du 17 août.`,
+            'En astrologie, une éclipse près du Nœud Nord est lue comme une ouverture vers l’avenir, et une éclipse près du Nœud Sud comme un moment de détachement par rapport au passé.',
+          ],
+        },
+        {
+          h2: 'Ce que signifie le Nœud Nord en Verseau',
+          paragraphs: [
+            'Dans l’astrologie dite karmique ou évolutive, le Nœud Sud décrit le terrain connu, les réflexes faciles, et le Nœud Nord la direction de croissance. Avec le Nœud Sud en Lion et le Nœud Nord en Verseau, le mouvement de 2027 se lit ainsi : passer du besoin d’être reconnu personnellement à l’envie de contribuer à un projet commun, à un groupe, à une cause.',
+            `Deux rencontres marquent l’année. Jupiter, en Lion, passe sur le Nœud Sud le 1er mars, pendant sa rétrogradation, puis le 19 avril, après être reparti direct : une invitation à revoir la place que prennent la fierté et la reconnaissance. Puis Pluton, en Verseau jusqu’en 2044, rejoint le Nœud Nord le ${t(NODES2027.plutoNorth)} (le 16 novembre avec le nœud vrai) : une conjonction rare, lue comme un appel à transformer en profondeur notre façon de faire collectif.`,
+          ],
+        },
+        {
+          h2: 'Retour nodal et inversion nodale en 2027',
+          paragraphs: [
+            'Si votre Nœud Nord de naissance est en Verseau, vous vivez en 2027 votre retour nodal : c’est le cas des personnes nées entre le 16 octobre 1970 et le 5 mai 1972, entre le 28 mai 1989 et le 15 décembre 1990, et entre le 7 janvier 2008 et le 26 juillet 2009 (dates du nœud moyen). Le retour exact a lieu quand le nœud repasse sur votre degré.',
+            'Si votre Nœud Nord natal est en Lion, c’est l’inversion nodale : né entre le 5 février 1980 et le 25 août 1981, entre le 17 septembre 1998 et le 5 avril 2000, ou entre le 28 avril 2017 et le 16 novembre 2018. Ces deux configurations sont traditionnellement lues comme des carrefours de vie, à aborder sans fatalisme.',
+          ],
+        },
+      ],
+      signsTitle: 'Les nœuds lunaires 2027 pour chaque signe',
+      signsIntro: 'La maison solaire traversée par le Nœud Nord (Verseau) et le Nœud Sud (Lion) toute l’année, selon votre signe solaire. Votre thème astral gratuit donne aussi la position de vos nœuds de naissance.',
+      adviceTitle: 'Comment utiliser l’axe des nœuds en 2027',
+      advice: [
+        'Repérez dans votre thème la maison où tombe 10° à 20° Verseau : c’est là que le Nœud Nord passe la plus grande partie de 2027.',
+        'Autour des saisons d’éclipses (février, puis fin juillet à mi-août), évitez de tout décider dans l’urgence : laissez passer quelques jours après chaque éclipse.',
+        'Le Nœud Sud en Lion invite à lâcher un rôle qui ne vous ressemble plus ; le Nœud Nord en Verseau, à chercher des alliés plutôt qu’un public.',
+        'Si vous êtes en retour nodal ou en inversion nodale, notez les choix importants de l’année : ils sont souvent relus comme des tournants quelques années plus tard.',
+        'Gardez du recul : les nœuds décrivent des tendances symboliques, pas un destin, et ne remplacent pas un avis médical, juridique ou financier.',
+      ],
+      method: METHOD_NODES.fr,
+      faqTitle: 'Questions fréquentes',
+      faqs: [
+        { question: 'Les nœuds lunaires changent-ils de signe en 2027 ?', answer: 'Non. Le Nœud Nord reste en Verseau et le Nœud Sud en Lion toute l’année 2027. Le prochain changement a lieu le 7 mars 2028 (nœud moyen) ou le 26 mars 2028 (nœud vrai), quand le Nœud Nord passe en Capricorne et le Nœud Sud en Cancer.' },
+        { question: 'Où est le Nœud Nord en 2027 ?', answer: 'En Verseau, de 22°50′ le 1er janvier à 3°31′ le 31 décembre 2027 (nœud moyen). Le nœud vrai va de 21°27′ à 2°25′ Verseau.' },
+        { question: 'Depuis quand le Nœud Nord est-il en Verseau ?', answer: 'Depuis le 18 août 2026 à 21 h 24, heure de Paris (nœud moyen), ou le 27 juillet 2026 (nœud vrai). Avant, il était en Poissons.' },
+        { question: 'Quel est le lien entre les nœuds et les éclipses de 2027 ?', answer: 'Une éclipse se produit quand une Nouvelle ou une Pleine Lune tombe près d’un nœud. D’où l’éclipse annulaire du 6 février en Verseau, près du Nœud Nord, et l’éclipse totale du 2 août en Lion, près du Nœud Sud.' },
+        { question: 'Qui vit son retour nodal en 2027 ?', answer: 'Les personnes dont le Nœud Nord natal est en Verseau : nées entre octobre 1970 et mai 1972, entre mai 1989 et décembre 1990, ou entre janvier 2008 et juillet 2009.' },
+        { question: 'Quand Pluton rejoint-il le Nœud Nord ?', answer: 'Le 30 novembre 2027 à 11 h 41, heure de Paris, à 5°11′ Verseau avec le nœud moyen (le 16 novembre avec le nœud vrai).' },
+      ],
+      ctaText: 'Un carrefour de vie, un retour nodal, une question sur le sens de vos choix ? Parlez-en de vive voix avec une Conseillère ou un Conseiller Callastral, à partir de votre thème astral réel. Les 3 premières minutes sont offertes, puis vous choisissez un pack à prix fixe si vous souhaitez continuer.',
+      ctaButton: '3 minutes offertes, sans carte',
+      linksTitle: 'Aller plus loin',
+      links,
+      related: { href: SKY_EVENT_PATHS.eclipses2027.fr, label: SKY_EVENT_LABELS.eclipses2027.fr },
+      home: 'Accueil',
+      disclaimer: DISCLAIMER.fr,
+    };
+  }
+  return {
+    id: 'lunarNodes2027',
+    locale,
+    path,
+    title: 'Lunar Nodes 2027: North Node in Aquarius All Year',
+    description: 'Lunar nodes 2027: North Node in Aquarius and South Node in Leo all year, no sign change. Eclipses, Pluto on the North Node, nodal return dates, 12 signs.',
+    h1: 'Lunar nodes 2027: North Node in Aquarius, South Node in Leo',
+    breadcrumb: 'Lunar nodes 2027',
+    answer: [
+      'In 2027 the North Node stays in Aquarius and the South Node in Leo from 1 January to 31 December: the lunar nodes do not change sign all year. The mean North Node moves back from 22°50′ to 3°31′ Aquarius.',
+      `It entered Aquarius on ${t(NODES2027.meanAquarius)} (mean node; the true node on 27 July 2026) and moves into Capricorn on ${t(NODES2027.meanCapricorn)}. That is why both solar eclipses of 2027 fall in Aquarius (6 February) and Leo (2 August).`,
+    ],
+    updated: 'Published 14 December 2026',
+    tableTitle: 'The lunar nodes calendar 2026–2028',
+    tableCaption: 'Computed with the NASA JPL DE440 ephemeris; eclipses: NASA catalogue',
+    cols: ['Event', 'Paris time', 'UTC', 'Position'],
+    rows: nodeRows('en'),
+    sections: [
+      {
+        h2: 'What are the lunar nodes?',
+        paragraphs: [
+          'The lunar nodes are the two points where the Moon’s orbit crosses the Sun’s apparent path (the ecliptic). The North Node is where the Moon crosses to the north of the ecliptic; the South Node is exactly opposite. They are not bodies but very real geometric points: eclipses can only happen when a New or Full Moon falls near one of them.',
+          'The nodes move backwards through the zodiac and complete a full circle in 18.6 years, about a year and a half per sign. The previous North Node in Aquarius ran from January 2008 to July 2009; before that, May 1989 to December 1990 and October 1970 to May 1972.',
+        ],
+      },
+      {
+        h2: 'Mean node or true node: why two dates',
+        paragraphs: [
+          'The mean node follows a smoothed motion that is always retrograde. The true node wobbles around it: it moves backwards most of the time but briefly turns forward several times a year. In 2027 the two stay within 2° of each other.',
+          `Hence two dates for the move into Aquarius: ${t(NODES2027.trueAquarius)} for the true node and ${t(NODES2027.meanAquarius)} for the mean node. On the way out, the mean node enters Capricorn on 7 March 2028 and the true node on ${t(NODES2027.trueCapricorn)}. Astrology software offers both; your birth chart tells you which one it uses.`,
+        ],
+      },
+      {
+        h2: 'The 2027 eclipses on the Leo–Aquarius axis',
+        paragraphs: [
+          `Twice a year the Sun crosses the nodal axis: these are the “eclipse seasons”. In 2027 the Sun meets the North Node on ${t(NODES2027.sunNorth)}, between the annular eclipse of 6 February (17° Aquarius) and the penumbral lunar eclipse of 20 February. It meets the South Node on ${t(NODES2027.sunSouth)}, at the heart of the season that brings the lunar eclipse of 18 July, the total solar eclipse of 2 August (9° Leo, visible in Spain) and the lunar eclipse of 17 August.`,
+          'In astrology an eclipse near the North Node is read as an opening towards the future, and one near the South Node as a time of release from the past.',
+        ],
+      },
+      {
+        h2: 'What the North Node in Aquarius means',
+        paragraphs: [
+          'In karmic or evolutionary astrology, the South Node describes familiar ground and easy habits, and the North Node the direction of growth. With the South Node in Leo and the North Node in Aquarius, the 2027 movement reads as: from the need for personal recognition towards contributing to a shared project, a group or a cause.',
+          `Two meetings stand out. Jupiter, in Leo, crosses the South Node on 1 March, while retrograde, and again on 19 April, after turning direct: an invitation to review the room that pride and recognition take up. Then Pluto, in Aquarius until 2044, meets the North Node on ${t(NODES2027.plutoNorth)} (16 November with the true node): a rare conjunction, read as a call to deeply change how we do things together.`,
+        ],
+      },
+      {
+        h2: 'Nodal return and nodal opposition in 2027',
+        paragraphs: [
+          'If your natal North Node is in Aquarius, 2027 brings your nodal return: people born between 16 October 1970 and 5 May 1972, between 28 May 1989 and 15 December 1990, and between 7 January 2008 and 26 July 2009 (mean node dates). The exact return happens when the node crosses your natal degree.',
+          'If your natal North Node is in Leo, it is your nodal opposition: born between 5 February 1980 and 25 August 1981, between 17 September 1998 and 5 April 2000, or between 28 April 2017 and 16 November 2018. Both are traditionally read as life crossroads, to approach without fatalism.',
+        ],
+      },
+    ],
+    signsTitle: 'The lunar nodes in 2027 for each sign',
+    signsIntro: 'The solar house crossed by the North Node (Aquarius) and the South Node (Leo) all year, from your Sun sign. Your free birth chart also shows your natal nodes.',
+    adviceTitle: 'How to work with the nodal axis in 2027',
+    advice: [
+      'Find the house in your chart that holds 10° to 20° Aquarius: that is where the North Node spends most of 2027.',
+      'Around the eclipse seasons (February, then late July to mid-August), avoid rushing every decision: give it a few days after each eclipse.',
+      'The South Node in Leo invites you to drop a role that no longer fits; the North Node in Aquarius, to look for allies rather than an audience.',
+      'If you are in your nodal return or nodal opposition, note the big choices of the year: they are often seen as turning points a few years later.',
+      'Keep perspective: the nodes describe symbolic trends, not fate, and do not replace medical, legal or financial advice.',
+    ],
+    method: METHOD_NODES.en,
+    faqTitle: 'Frequently asked questions',
+    faqs: [
+      { question: 'Do the lunar nodes change sign in 2027?', answer: 'No. The North Node stays in Aquarius and the South Node in Leo for all of 2027. The next change is on 7 March 2028 (mean node) or 26 March 2028 (true node), when the North Node enters Capricorn and the South Node Cancer.' },
+      { question: 'Where is the North Node in 2027?', answer: 'In Aquarius, from 22°50′ on 1 January to 3°31′ on 31 December 2027 (mean node). The true node goes from 21°27′ to 2°25′ Aquarius.' },
+      { question: 'Since when has the North Node been in Aquarius?', answer: 'Since 18 August 2026 at 19:24 UTC (mean node), or 27 July 2026 (true node). Before that it was in Pisces.' },
+      { question: 'How are the nodes linked to the 2027 eclipses?', answer: 'An eclipse happens when a New or Full Moon falls near a node. Hence the annular eclipse of 6 February in Aquarius, near the North Node, and the total eclipse of 2 August in Leo, near the South Node.' },
+      { question: 'Who has a nodal return in 2027?', answer: 'People whose natal North Node is in Aquarius: born between October 1970 and May 1972, between May 1989 and December 1990, or between January 2008 and July 2009.' },
+      { question: 'When does Pluto meet the North Node?', answer: 'On 30 November 2027 at 10:41 UTC (11:41 Paris time), at 5°11′ Aquarius with the mean node (16 November with the true node).' },
+    ],
+    ctaText: 'A life crossroads, a nodal return, a question about where your choices are leading? Talk it through out loud with a Callastral advisor, from your real birth chart. The first 3 minutes are free, then you choose a fixed-price pack if you want to continue.',
+    ctaButton: '3 free minutes, no card',
+    linksTitle: 'Go further',
+    links,
+    related: { href: SKY_EVENT_PATHS.eclipses2027.en, label: SKY_EVENT_LABELS.eclipses2027.en },
+    home: 'Home',
+    disclaimer: DISCLAIMER.en,
   };
 }
