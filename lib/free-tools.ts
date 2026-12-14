@@ -17,8 +17,23 @@ export const MOON_PATHS: Record<ToolLang, string> = {
   it: '/it/luna-oggi',
 };
 
+/** FR et EN seulement : les autres langues n’ont pas cette page. */
+export const SKY_TONIGHT_PATHS = {
+  fr: '/fr/ciel-ce-soir',
+  en: '/en/sky-tonight',
+} as const;
+
 export const bigThreePath = (locale: ToolLang): string => BIG_THREE_PATHS[locale];
 export const moonPath = (locale: ToolLang): string => MOON_PATHS[locale];
+export const skyTonightPath = (locale: 'fr' | 'en'): string => SKY_TONIGHT_PATHS[locale];
+
+export function skyTonightAlternates(): Record<string, string> {
+  return {
+    fr: SKY_TONIGHT_PATHS.fr,
+    en: SKY_TONIGHT_PATHS.en,
+    'x-default': SKY_TONIGHT_PATHS.fr,
+  };
+}
 
 export type PhaseId =
   | 'new'

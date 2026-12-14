@@ -3,7 +3,7 @@ import { HUB_PATHS } from './alternatives.ts';
 import { AVIS_PATH } from './avis-callastral.ts';
 import { ascendantPath } from './ascendant-tool.ts';
 import { affiliatePath } from './affiliate.ts';
-import { bigThreePath, moonPath } from './free-tools.ts';
+import { bigThreePath, moonPath, skyTonightPath } from './free-tools.ts';
 import { COMMON as TOOL_COMMON } from './free-tools-copy.ts';
 import { getCopy } from './ascendant-copy.ts';
 import { GEO_PATHS } from './geo-pages.ts';
@@ -415,6 +415,7 @@ export function footerLinks(locale: Locale): TextLink[] {
     { href: ascendantPath(locale), label: getCopy(locale).h1 },
     { href: bigThreePath(locale), label: TOOL_COMMON[locale].bigThreeTool },
     { href: moonPath(locale), label: TOOL_COMMON[locale].moonTool },
+    ...(locale === 'fr' || locale === 'en' ? [{ href: skyTonightPath(locale), label: TOOL_COMMON[locale].skyTool }] : []),
     { href: affiliatePath(locale), label: TOOL_COMMON[locale].affiliateLink },
     ...(locale === 'fr' ? [{ href: '/fr/horoscope-2027', label: 'Horoscope 2027' }] : []),
     ...(locale === 'fr' ? [{ href: '/fr/calendrier-eclipses-2027', label: 'Éclipses 2027' }, { href: '/fr/mercure-retrograde-2027', label: 'Mercure rétrograde 2027' }, { href: '/fr/calendrier-pleines-lunes-2027', label: 'Pleines Lunes 2027' }, { href: '/fr/calendrier-nouvelles-lunes-2027', label: 'Nouvelles Lunes 2027' }, { href: '/fr/jupiter-en-vierge-2027', label: 'Jupiter en Vierge 2027' }, { href: '/fr/saturne-retrograde-2027', label: 'Saturne rétrograde 2027' }, { href: '/fr/uranus-en-gemeaux-2027', label: 'Uranus en Gémeaux 2027' }, { href: '/fr/neptune-en-belier-2027', label: 'Neptune en Bélier 2027' }, { href: '/fr/planetes-retrogrades-2027', label: 'Planètes rétrogrades 2027' }, { href: '/fr/venus-2027', label: 'Vénus 2027' }, { href: '/fr/equinoxes-solstices-2027', label: 'Équinoxes et solstices 2027' }] : []),

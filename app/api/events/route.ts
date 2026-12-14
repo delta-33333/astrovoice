@@ -106,7 +106,7 @@ export async function POST(request: NextRequest) {
   };
   const raw = body.metadata && typeof body.metadata === 'object' ? (body.metadata as Record<string, unknown>) : {};
   const metadata: Record<string, string> = {};
-  for (const key of ['slotId', 'source', 'label', 'mode', 'href']) {
+  for (const key of ['slotId', 'source', 'label', 'mode', 'href', 'cta']) {
     const value = str(raw[key], 80);
     if (value) metadata[key] = value;
   }

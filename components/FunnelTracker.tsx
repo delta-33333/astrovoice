@@ -24,7 +24,14 @@ export default function FunnelTracker() {
       if (!target) return;
       const href = target.getAttribute('href') || '';
       if (/^(https:\/\/callastral\.com)?\/[a-z]{2}\/(essai|free-trial|prueba|probe|prova)(\?|#|$)/.test(href) || (target.hasAttribute('data-cta') && target.tagName === 'A')) {
-        postEvent('cta_click', { metadata: { source: window.location.pathname.slice(0, 80), href: href.slice(0, 80), label: (target.getAttribute('data-cta') || target.textContent || '').trim().slice(0, 80) } });
+        const cta = (target.getAttribute('data-cta') || '').trim().slice(0, 80);
+        const metadata: Record<string, string> = {
+          source: window.location.pathname.slice(0, 80),
+          href: href.slice(0, 80),
+          label: (cta || target.textContent || '').trim().slice(0, 80),
+        };
+        if (cta) metadata.cta = cta;
+        postEvent('cta_click', { metadata });
       }
       if (target.getAttribute('data-funnel') === 'book' || /^\/book(\?|$)/.test(href)) {
         funnel('book_click', { from: window.location.pathname }, { log: true, metadata: { source: window.location.pathname.slice(0, 80) } });

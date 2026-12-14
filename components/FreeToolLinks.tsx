@@ -3,14 +3,15 @@ import { affiliatePath } from '@/lib/affiliate';
 import { ascendantPath } from '@/lib/ascendant-tool';
 import { couplePath } from '@/lib/couple-compat';
 import { COMMON } from '@/lib/free-tools-copy';
-import { bigThreePath, moonPath, type ToolLang } from '@/lib/free-tools';
+import { bigThreePath, moonPath, skyTonightPath, type ToolLang } from '@/lib/free-tools';
 
 /** Maillage interne entre outils gratuits. */
-export default function FreeToolLinks({ locale, current }: { locale: ToolLang; current: 'big-three' | 'moon' | 'affiliate' }) {
+export default function FreeToolLinks({ locale, current }: { locale: ToolLang; current: 'big-three' | 'moon' | 'affiliate' | 'sky' }) {
   const copy = COMMON[locale];
   const items: [string, string, string][] = [
     ['big-three', bigThreePath(locale), copy.bigThreeTool],
     ['moon', moonPath(locale), copy.moonTool],
+    ...(locale === 'fr' || locale === 'en' ? [['sky', skyTonightPath(locale), copy.skyTool] as [string, string, string]] : []),
     ['rising', ascendantPath(locale), copy.risingTool],
     ['compat', couplePath(locale), copy.compatTool],
     ['affiliate', affiliatePath(locale), copy.affiliateLink],
