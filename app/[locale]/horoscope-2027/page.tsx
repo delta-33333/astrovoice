@@ -78,6 +78,8 @@ export default async function Page(props: { params: Promise<{ locale: string }> 
           <li><Link href={SKY_EVENT_PATHS.retrogrades2027.fr} className="underline text-celestial-gold">Planètes rétrogrades 2027</Link> : toutes les rétrogradations de l’année, la fenêtre sans rétrograde du 13 avril au 8 mai.</li>
           <li><Link href={SKY_EVENT_PATHS.venus2027.fr} className="underline text-celestial-gold">Vénus 2027</Link> : pas de rétrograde cette année, ses dates dans chaque signe et ses rencontres avec Saturne, Jupiter et Mars.</li>
           <li><Link href={SKY_EVENT_PATHS.equinoxes2027.fr} className="underline text-celestial-gold">Équinoxes et solstices 2027</Link> : les heures exactes du printemps, de l’été, de l’automne et de l’hiver, et les dates des signes.</li>
+          <li><Link href={SKY_EVENT_PATHS.supermoons2027.fr} className="underline text-celestial-gold">Super Lunes 2027</Link> : la super Lune du 22 janvier, la Lune bleue saisonnière du 20 mai et la Lune noire du 31 août.</li>
+          <li><Link href={SKY_EVENT_PATHS.lunarNodes2027.fr} className="underline text-celestial-gold">Nœuds lunaires 2027</Link> : le Nœud Nord en Verseau toute l’année, le lien avec les éclipses et le retour nodal.</li>
           <li><Link href="/fr/horoscope-du-jour" className="underline text-celestial-gold">Horoscope du jour</Link> et <Link href="/fr/lune-aujourdhui" className="underline text-celestial-gold">la Lune aujourd’hui</Link> pour suivre le ciel au quotidien.</li>
         </ul>
       </section>
