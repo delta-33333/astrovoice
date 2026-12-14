@@ -145,3 +145,22 @@ test('Équinoxes et solstices 2027 et Vénus 2027 : heures calculées DE440', ()
     }
   }
 });
+
+test('Super Lunes 2027 et nœuds lunaires 2027 : heures calculées DE440', () => {
+  assert.match(skyEventCopy('supermoons2027', 'en').answer[0], /22 January, 13:17 Paris \(12:17 UTC\)/);
+  assert.match(skyEventCopy('supermoons2027', 'fr').answer[1], /20 mai, 12 h 59 Paris \(10 h 59 UTC\)/);
+  assert.match(skyEventCopy('supermoons2027', 'fr').answer[1], /31 août, 19 h 41 Paris \(17 h 41 UTC\)/);
+  assert.match(skyEventCopy('supermoons2027', 'en').answer[1], /24 December, 02:28 Paris \(01:28 UTC\)/);
+  assert.match(skyEventCopy('lunarNodes2027', 'en').answer[1], /18 August, 21:24 Paris \(19:24 UTC\)/);
+  assert.match(skyEventCopy('lunarNodes2027', 'fr').answer[1], /7 mars, 9 h 11 Paris \(8 h 11 UTC\)/);
+  assert.match(signRows('lunarNodes2027', 'fr')[10].text, /maison solaire 1 /);
+  assert.match(signRows('supermoons2027', 'en')[4].text, /1st solar house/);
+  for (const id of ['supermoons2027', 'lunarNodes2027'] as const) {
+    for (const locale of ['en', 'fr'] as const) {
+      const text = JSON.stringify([skyEventCopy(id, locale), signRows(id, locale)]);
+      assert.equal(text.includes('—'), false, `${id} ${locale} tiret cadratin`);
+      assert.equal(/1,99|per minute|par minute|AggregateRating|Astrology-API|undefined/i.test(text), false, `${id} ${locale} interdit`);
+      assert.equal(new Set(skyEventCopy(id, locale).rows.map((r) => r.label)).size, skyEventCopy(id, locale).rows.length, `${id} ${locale} libellés uniques`);
+    }
+  }
+});

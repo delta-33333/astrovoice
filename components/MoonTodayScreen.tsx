@@ -14,6 +14,9 @@ import { bigThreePath, hoursToNextSign, moonPath, moonPhase, type ToolLang } fro
 import { hreflangAlternates, isLocale, localeHomePath } from '@/lib/seo';
 import { appBaseUrl } from '@/lib/stripe';
 import { signByFrench, signPath } from '@/lib/zodiac/signs';
+import { SKY_EVENT_LABELS, SKY_EVENT_PATHS, type SkyEventId } from '@/lib/sky-events';
+
+const MOON_CALENDAR_IDS: SkyEventId[] = ['fullMoons2027', 'newMoons2027', 'supermoons2027', 'eclipses2027', 'lunarNodes2027'];
 
 const ZONE: Record<ToolLang, string> = { fr: 'Europe/Paris', en: 'UTC', es: 'Europe/Madrid', de: 'Europe/Berlin', it: 'Europe/Rome' };
 
@@ -131,6 +134,17 @@ export default async function MoonTodayScreen(props: { params: Promise<{ locale:
         </section>
 
         <FreeToolCta locale={locale} placement="moon-today" />
+
+        {locale === 'fr' || locale === 'en' ? (
+          <section className="mt-12">
+            <h2 className="font-[family-name:var(--font-cinzel)] text-2xl text-celestial-gold">{locale === 'fr' ? 'Le calendrier lunaire 2027' : 'The 2027 Moon calendar'}</h2>
+            <ul className="mt-3 list-disc pl-5 space-y-2 text-white/80">
+              {MOON_CALENDAR_IDS.map((id) => (
+                <li key={id}><Link href={SKY_EVENT_PATHS[id][locale]} className="underline">{SKY_EVENT_LABELS[id][locale]}</Link></li>
+              ))}
+            </ul>
+          </section>
+        ) : null}
 
         <section className="mt-12">
           <h2 className="font-[family-name:var(--font-cinzel)] text-2xl text-celestial-gold">{copy.weekTitle}</h2>

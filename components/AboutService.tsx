@@ -33,6 +33,8 @@ function aboutSkyLinks(locale: Locale): { title: string; links: { href: string; 
           { href: SKY_EVENT_PATHS.retrogrades2027.fr, label: 'planètes rétrogrades 2027' },
           { href: SKY_EVENT_PATHS.venus2027.fr, label: 'Vénus 2027' },
           { href: SKY_EVENT_PATHS.equinoxes2027.fr, label: 'équinoxes et solstices 2027' },
+          { href: SKY_EVENT_PATHS.supermoons2027.fr, label: 'super Lunes 2027' },
+          { href: SKY_EVENT_PATHS.lunarNodes2027.fr, label: 'nœuds lunaires 2027' },
           { href: SKY_EVENT_PATHS.eclipses2027.fr, label: 'éclipses 2027' },
         ],
       }
@@ -50,6 +52,8 @@ function aboutSkyLinks(locale: Locale): { title: string; links: { href: string; 
           { href: SKY_EVENT_PATHS.retrogrades2027.en, label: 'retrograde planets 2027' },
           { href: SKY_EVENT_PATHS.venus2027.en, label: 'Venus 2027' },
           { href: SKY_EVENT_PATHS.equinoxes2027.en, label: 'equinoxes and solstices 2027' },
+          { href: SKY_EVENT_PATHS.supermoons2027.en, label: 'supermoons 2027' },
+          { href: SKY_EVENT_PATHS.lunarNodes2027.en, label: 'lunar nodes 2027' },
           { href: '/fr/horoscope-2027', label: 'horoscope 2027 (in French)' },
           { href: SKY_EVENT_PATHS.eclipses2027.en, label: 'eclipses 2027' },
         ],
