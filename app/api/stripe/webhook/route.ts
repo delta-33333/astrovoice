@@ -5,6 +5,7 @@ import { cancelCheckoutReminder } from '@/lib/checkout-reminder';
 import { grantPrepaidCredits } from '@/lib/credits';
 import { fulfillCheckoutReport } from '@/lib/reports';
 import { getStripe } from '@/lib/stripe';
+import { constructStripeWebhookEvent } from '@/lib/stripe-webhook';
 import { syncChatSubscription } from '@/lib/chat-store';
 import { trackEvent } from '@/lib/events';
 import { noteUpcomingFullCharge, subscriptionIdFromInvoice, syncSubscription, syncSubscriptionById } from '@/lib/subscriptions';
@@ -22,6 +23,7 @@ const webhookSecret = process.env.STRIPE_WEBHOOK_SECRET || '';
 
 export async function POST(request: NextRequest) {
   const stripe = getStripe();
+  // Corps brut obligatoire pour la signature HMAC (ne pas passer par request.json()).
   const body = await request.text();
   const signature = request.headers.get('stripe-signature');
 
@@ -32,7 +34,8 @@ export async function POST(request: NextRequest) {
 
   let event: Stripe.Event;
   try {
-    event = stripe.webhooks.constructEvent(body, signature, webhookSecret);
+    // Workers (vinext) : SubtleCrypto async — constructEvent sync renvoie 400.
+    event = await constructStripeWebhookEvent(body, signature, webhookSecret);
   } catch (error) {
     console.error('Signature webhook invalide:', error);
     return NextResponse.json({ error: 'Signature invalide' }, { status: 400 });

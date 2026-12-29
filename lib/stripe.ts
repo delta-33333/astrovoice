@@ -21,6 +21,8 @@ export function getStripe(): Stripe | null {
     stripeClient = new Stripe(process.env.STRIPE_SECRET_KEY as string, {
       apiVersion: API_VERSION,
       typescript: true,
+      // Fetch HTTP : requis sur Cloudflare Workers (vinext) ; OK aussi sous Node/Vercel.
+      httpClient: Stripe.createFetchHttpClient(),
     });
     attachReferral(stripeClient);
   }

@@ -208,6 +208,7 @@ test('achat de pack sans compte : plus de mur /auth avant le paiement', () => {
   assert.match(book, /if \(authed \|\| !showLogin\) return;/);
   const webhook = fs.readFileSync('app/api/stripe/webhook/route.ts', 'utf8');
   assert.match(webhook, /attachGuestPrepaid/);
+  assert.match(webhook, /constructStripeWebhookEvent/);
 });
 
 test('accueil mobile : une seule action au premier écran, /en/essai redirigé, fonctions à Paris', () => {
